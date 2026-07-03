@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>OTP Verification - JLF Delivery</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Work+Sans:wght@300;400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-dim": "#d9dadb",
+                        "surface-container-highest": "#e1e3e4",
+                        "primary-container": "#1a3c6b",
+                        "outline": "#747780",
+                        "on-surface-variant": "#43474f",
+                        "on-primary": "#ffffff",
+                        "on-tertiary-fixed": "#002204",
+                        "secondary-fixed": "#ffdcc6",
+                        "surface-bright": "#f8f9fa",
+                        "on-secondary-fixed": "#311300",
+                        "secondary-container": "#fc820c",
+                        "inverse-primary": "#a9c7ff",
+                        "on-primary-fixed": "#001b3d",
+                        "surface-container-high": "#e7e8e9",
+                        "surface-tint": "#405f90",
+                        "surface-variant": "#e1e3e4",
+                        "on-error-container": "#93000a",
+                        "background": "#f8f9fa",
+                        "tertiary-fixed": "#a3f69c",
+                        "on-secondary-container": "#5e2c00",
+                        "inverse-on-surface": "#f0f1f2",
+                        "tertiary-container": "#00470e",
+                        "on-primary-fixed-variant": "#274776",
+                        "surface": "#f8f9fa",
+                        "secondary": "#964900",
+                        "on-tertiary-container": "#69b966",
+                        "tertiary": "#002e06",
+                        "error": "#ba1a1a",
+                        "on-background": "#191c1d",
+                        "secondary-fixed-dim": "#ffb786",
+                        "on-error": "#ffffff",
+                        "surface-container-low": "#f3f4f5",
+                        "surface-container": "#edeeef",
+                        "on-tertiary-fixed-variant": "#005312",
+                        "error-container": "#ffdad6",
+                        "outline-variant": "#c4c6d0",
+                        "tertiary-fixed-dim": "#88d982",
+                        "primary-fixed": "#d6e3ff",
+                        "on-surface": "#191c1d",
+                        "inverse-surface": "#2e3132",
+                        "on-tertiary": "#ffffff",
+                        "primary-fixed-dim": "#a9c7ff",
+                        "primary": "#002651",
+                        "on-secondary-fixed-variant": "#723600",
+                        "on-secondary": "#ffffff",
+                        "on-primary-container": "#89a7dd",
+                        "surface-container-lowest": "#ffffff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Plus Jakarta Sans"],
+                        "display": ["Plus Jakarta Sans"],
+                        "body": ["Work Sans"],
+                        "label": ["Work Sans"]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .otp-input:focus {
+            outline: none;
+            border-color: #fc820c;
+            box-shadow: 0 0 0 2px rgba(252, 130, 12, 0.1);
+        }
+        .asymmetric-bg {
+            clip-path: polygon(0 0, 100% 0, 100% 85%, 0% 100%);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface font-body text-on-surface selection:bg-secondary-container/30">
+<main class="min-h-screen flex flex-col items-center justify-start max-w-md mx-auto relative overflow-hidden bg-surface-container-lowest shadow-2xl">
+<!-- Top Visual Accent (Sophisticated Localism) -->
+<div class="absolute top-0 left-0 w-full h-64 bg-primary-container asymmetric-bg -z-10 opacity-5"></div>
+<!-- Header Navigation -->
+<header class="w-full px-6 pt-12 pb-8 flex items-center">
+<button class="w-12 h-12 flex items-center justify-center rounded-xl bg-surface-container-low text-primary hover:bg-surface-container-high transition-colors active:scale-95 duration-200">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+</header>
+<!-- Content Area -->
+<section class="w-full px-8 flex flex-col">
+<div class="mb-10">
+<h1 class="font-headline font-extrabold text-4xl text-primary tracking-tight leading-tight">
+                    Verify your number
+                </h1>
+<p class="mt-4 text-on-surface-variant text-body-lg">
+                    We've sent a 6-digit verification code to your phone number. Please enter it below to proceed.
+                </p>
+</div>
+<!-- OTP Input Grid -->
+<div class="grid grid-cols-6 gap-3 mb-10">
+<input class="otp-input w-full aspect-square text-center font-headline text-2xl font-bold rounded-xl border-2 border-primary-container text-primary bg-surface transition-all duration-200" maxlength="1" type="text" value="4"/>
+<input class="otp-input w-full aspect-square text-center font-headline text-2xl font-bold rounded-xl border-2 border-primary-container text-primary bg-surface transition-all duration-200" maxlength="1" type="text" value="2"/>
+<input class="otp-input w-full aspect-square text-center font-headline text-2xl font-bold rounded-xl border-2 border-primary-container text-primary bg-surface transition-all duration-200" maxlength="1" placeholder="" type="text"/>
+<input class="otp-input w-full aspect-square text-center font-headline text-2xl font-bold rounded-xl border-2 border-primary-container text-primary bg-surface transition-all duration-200" maxlength="1" placeholder="" type="text"/>
+<input class="otp-input w-full aspect-square text-center font-headline text-2xl font-bold rounded-xl border-2 border-primary-container text-primary bg-surface transition-all duration-200" maxlength="1" placeholder="" type="text"/>
+<input class="otp-input w-full aspect-square text-center font-headline text-2xl font-bold rounded-xl border-2 border-primary-container text-primary bg-surface transition-all duration-200" maxlength="1" placeholder="" type="text"/>
+</div>
+<!-- Timer & Actions -->
+<div class="flex flex-col items-center gap-6">
+<div class="flex items-center gap-3 py-2 px-4 rounded-full bg-surface-container-high border-outline-variant/10">
+<span class="material-symbols-outlined text-secondary-container text-lg" style="font-variation-settings: 'FILL' 1;">timer</span>
+<span class="font-label font-bold text-on-surface tracking-widest">04:59</span>
+</div>
+<div class="flex flex-col items-center gap-2">
+<p class="text-on-surface-variant text-sm">Didn't receive the code?</p>
+<button class="text-secondary font-bold text-lg hover:text-secondary-container transition-colors active:scale-95">
+                        Resend OTP
+                    </button>
+</div>
+</div>
+<!-- Primary Action -->
+<div class="mt-12 w-full">
+<button class="w-full h-16 bg-secondary-container text-on-secondary-container font-headline font-bold text-lg rounded-xl shadow-[0_12px_24px_rgba(252,130,12,0.15)] flex items-center justify-center gap-3 active:scale-[0.98] transition-all">
+                    Verify Code
+                    <span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</div>
+</section>
+<!-- Contextual Illustration/Visual Anchor -->
+<section class="mt-auto w-full p-8">
+<div class="relative w-full aspect-[16/9] rounded-2xl overflow-hidden grayscale opacity-40 mix-blend-multiply">
+<img alt="Abstract secure digital pattern" class="w-full h-full object-cover" data-alt="A high-contrast cinematic photograph showing a close-up of a modern digital screen displaying complex security encryption patterns. The lighting is low-key with sharp highlights, emphasizing a sophisticated technological atmosphere. Deep navy blue tones dominate the shadows, while subtle orange light leaks add a sense of urgency and movement. The composition is clean and minimalist, reflecting a premium digital infrastructure and urban connectivity." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBLDVR2A_SOAEma_Wf9OqBMbwvYFooRAmO7eMgYU43smPMD4IgSrXI4tk11W9bScaphWfikvXjaTBvl4F_zPAgNbCiTO6mrqzCuu7S64k5DB89BLr3b-efsGKgPlNwfmn-ZWm7J-0se0shzTc0kT3LeTwXECw9gNiTFRBKgLvE6UxfBc5jcfhgOxh5egjbBOE8yVVBecKn7Ucv4NyLGQ1XwXHEz0y9rsXnEQ2rhnRNGmXXLieHdc67MKKuB8sF6vCPWkWVRYa7btsoq"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-lowest via-transparent to-transparent"></div>
+</div>
+</section>
+</main>
+</body></html>

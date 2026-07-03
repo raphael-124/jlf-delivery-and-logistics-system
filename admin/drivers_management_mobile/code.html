@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@700;800&amp;family=Work+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-dim": "#d9dadb",
+                    "secondary-container": "#fc820c",
+                    "inverse-on-surface": "#f0f1f2",
+                    "tertiary-fixed": "#a3f69c",
+                    "surface-container": "#edeeef",
+                    "on-primary-container": "#89a7dd",
+                    "surface-container-low": "#f3f4f5",
+                    "inverse-surface": "#2e3132",
+                    "on-primary-fixed-variant": "#274776",
+                    "on-secondary-fixed-variant": "#723600",
+                    "background": "#f8f9fa",
+                    "surface-tint": "#405f90",
+                    "on-tertiary-fixed": "#002204",
+                    "primary": "#002651",
+                    "on-primary": "#ffffff",
+                    "surface-container-lowest": "#ffffff",
+                    "on-primary-fixed": "#001b3d",
+                    "surface-container-high": "#e7e8e9",
+                    "primary-container": "#1a3c6b",
+                    "on-tertiary-fixed-variant": "#005312",
+                    "on-surface": "#191c1d",
+                    "tertiary-container": "#00470e",
+                    "secondary": "#964900",
+                    "on-tertiary-container": "#69b966",
+                    "on-surface-variant": "#43474f",
+                    "on-error": "#ffffff",
+                    "surface": "#f8f9fa",
+                    "inverse-primary": "#a9c7ff",
+                    "error-container": "#ffdad6",
+                    "on-tertiary": "#ffffff",
+                    "surface-bright": "#f8f9fa",
+                    "secondary-fixed-dim": "#ffb786",
+                    "on-secondary": "#ffffff",
+                    "surface-variant": "#e1e3e4",
+                    "surface-container-highest": "#e1e3e4",
+                    "tertiary": "#002e06",
+                    "primary-fixed": "#d6e3ff",
+                    "on-error-container": "#93000a",
+                    "error": "#ba1a1a",
+                    "tertiary-fixed-dim": "#88d982",
+                    "primary-fixed-dim": "#a9c7ff",
+                    "outline-variant": "#c4c6d0",
+                    "on-secondary-container": "#5e2c00",
+                    "outline": "#747780",
+                    "on-background": "#191c1d",
+                    "secondary-fixed": "#ffdcc6",
+                    "on-secondary-fixed": "#311300"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Plus Jakarta Sans"],
+                    "display": ["Plus Jakarta Sans"],
+                    "body": ["Work Sans"],
+                    "label": ["Work Sans"]
+            }
+          }
+        }
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body { font-family: 'Work Sans', sans-serif; }
+        h1, h2, h3 { font-family: 'Plus Jakarta Sans', sans-serif; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background min-h-screen">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 flex justify-between items-center px-6 h-16 bg-[#002651] dark:bg-slate-950 text-white shadow-[0_12px_24px_rgba(26,60,107,0.08)]">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined cursor-pointer">menu</span>
+<span class="text-xl font-bold tracking-tight">Urban Pulse</span>
+</div>
+<div class="w-10 h-10 rounded-full overflow-hidden bg-surface-container-high">
+<img alt="User profile photo" class="w-full h-full object-cover" data-alt="A professional portrait of a tech administrator in a bright, modern office setting. The individual is smiling confidently, wearing a crisp white shirt. The background is softly blurred with hints of deep navy blue corporate branding and sleek glass partitions, maintaining a high-contrast, clean light-mode aesthetic consistent with a premium digital dashboard." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBdBpxCAmqc4E7LlRPHlxzu4suKint4YQ5ddhoQK-f8qkhUb1nHDNHH0XX5AeMYyD-o66eCxilldJmr_JQ91zARHLIT6kT01FfwmbC9zbDFwWbc1Guu8THSi8mwH1rmHuvHMIHNLXLXpHFteVC50s7usV1T6PeeAtvTeg3IqCGHrv5FJmtZXKHzDJjnABr-UGAuMV34fYIKD2u1XOVZ3iq0dBCmUxKBoKwluqHBuIEElgLcivHHBl1DUs3fhRPQYrbPj8GYu8JKNbSV"/>
+</div>
+</header>
+<!-- Main Content Canvas -->
+<main class="pt-20 pb-28 px-4 max-w-md mx-auto">
+<!-- Header Section -->
+<div class="mb-8">
+<h1 class="text-3xl font-extrabold text-primary tracking-tight mb-2">Drivers</h1>
+<p class="text-on-surface-variant font-body">Managing 128 active pulse points in Osun Central.</p>
+</div>
+<!-- Filter Chips -->
+<div class="flex gap-2 mb-8 overflow-x-auto pb-2 no-scrollbar">
+<button class="bg-primary text-white px-5 py-2 rounded-full text-sm font-semibold flex-shrink-0">All Drivers</button>
+<button class="bg-surface-container-highest text-primary px-5 py-2 rounded-full text-sm font-semibold flex-shrink-0">Online</button>
+<button class="bg-surface-container-highest text-primary px-5 py-2 rounded-full text-sm font-semibold flex-shrink-0">On Trip</button>
+<button class="bg-surface-container-highest text-primary px-5 py-2 rounded-full text-sm font-semibold flex-shrink-0">Offline</button>
+</div>
+<!-- Driver Cards List (Zebra/Tonal Separation) -->
+<div class="space-y-4">
+<!-- Card 1: Online -->
+<div class="bg-surface-container-lowest rounded-xl p-5 shadow-[0_12px_24px_rgba(26,60,107,0.04)] relative overflow-hidden group">
+<div class="flex items-start gap-4">
+<div class="relative">
+<div class="w-16 h-16 rounded-xl overflow-hidden bg-surface-container">
+<img alt="Driver Profile" class="w-full h-full object-cover" data-alt="A close-up studio portrait of a friendly African delivery driver in his 30s. He is wearing a professional navy blue polo shirt. The lighting is bright and airy, reflecting a clean and trustworthy atmosphere. The image uses a high-end editorial style with soft shadows, fitting perfectly into the sophisticated Urban Pulse design system." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCWJy8Xe8vm1pmTbs2zPE8MWDWdz4KyPdhYdEEH42iuKBKORB6OpRHYTTt5zTmL0mKm50enYsIgR9_S7kW9grxuMA3q_S1Kf5RLms8aj2dSU1Ofsd4MNl2B3_vqKG7iJw9Lyhck5a3au3TEDO-PNSYKGS1FzmVphUkeMHkCHXujZDCD-5IgL4ic269pv4m7U9jGgJj8GSVzt6h-0TzV_Hj-V9G9-Rj05BlrqDdKbdAdqc-wIfpay7VthU-gkydbRuekwK4JKvLxw3Vr"/>
+</div>
+<div class="absolute -bottom-1 -right-1 w-4 h-4 bg-green-500 border-2 border-white rounded-full">
+<div class="w-full h-full bg-green-500 rounded-full animate-ping opacity-75"></div>
+</div>
+</div>
+<div class="flex-1">
+<div class="flex justify-between items-start">
+<div>
+<h3 class="text-lg font-bold text-primary leading-tight">Ade Wale</h3>
+<div class="flex items-center gap-1 text-secondary-container mt-0.5">
+<span class="material-symbols-outlined text-[14px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="text-xs font-bold">4.9</span>
+</div>
+</div>
+<span class="bg-green-100 text-green-700 text-[10px] font-bold uppercase tracking-widest px-2 py-1 rounded">Online</span>
+</div>
+<div class="mt-3 flex items-center gap-3">
+<div class="flex items-center gap-1.5 px-2.5 py-1 bg-surface-container-low rounded-lg">
+<span class="material-symbols-outlined text-sm text-on-surface-variant">directions_car</span>
+<span class="text-xs font-semibold text-on-surface-variant">Toyota Corolla</span>
+</div>
+<div class="text-xs font-bold text-primary">₦42,500.00 <span class="font-normal text-on-surface-variant">today</span></div>
+</div>
+</div>
+</div>
+</div>
+<!-- Card 2: Busy -->
+<div class="bg-surface-container-low rounded-xl p-5 relative group">
+<div class="flex items-start gap-4 opacity-80">
+<div class="relative">
+<div class="w-16 h-16 rounded-xl overflow-hidden bg-surface-container">
+<img alt="Driver Profile" class="w-full h-full object-cover" data-alt="A sharp, cinematic portrait of a male driver looking directly at the camera. He has a warm expression and is dressed in professional attire. The background features a blurred urban landscape at dawn, with cool blue tones and orange street lights, echoing the Urban Pulse brand identity of Navy and Orange. High-quality editorial photography style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBSvjUu8mU29MZaHrbkBy3b5fvaBWIBBZFZ8DqtCvUWoMY8ShLVl5a90uvhrQ1OdWXupLQrRCGESXVlFkRkjQ0e1xuJQ48k12XxEvypKToLPfZbu2zr5f1xwGCL9aVDXFD7Ier4wFqfjtABmqygyBaZPs3Uzw-3WdBb5UKFBNXi3KhAJHKnX3lz67ySZt18sX0D0zn8jlcK7G8VtUWlP3x6euxJDstqfkUiyOnmfDlPV7Sl2qxyjoiANigR_QC17zIH-IyLAM0I-lpZ"/>
+</div>
+<div class="absolute -bottom-1 -right-1 w-4 h-4 bg-secondary-container border-2 border-white rounded-full"></div>
+</div>
+<div class="flex-1">
+<div class="flex justify-between items-start">
+<div>
+<h3 class="text-lg font-bold text-primary leading-tight">John Okafor</h3>
+<div class="flex items-center gap-1 text-secondary-container mt-0.5">
+<span class="material-symbols-outlined text-[14px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="text-xs font-bold">4.7</span>
+</div>
+</div>
+<span class="bg-orange-100 text-secondary-container text-[10px] font-bold uppercase tracking-widest px-2 py-1 rounded">On Trip</span>
+</div>
+<div class="mt-3 flex items-center gap-3">
+<div class="flex items-center gap-1.5 px-2.5 py-1 bg-white/50 rounded-lg">
+<span class="material-symbols-outlined text-sm text-on-surface-variant">moped</span>
+<span class="text-xs font-semibold text-on-surface-variant">Honda Shadow</span>
+</div>
+<div class="text-xs font-bold text-primary">₦12,800.00 <span class="font-normal text-on-surface-variant">today</span></div>
+</div>
+</div>
+</div>
+</div>
+<!-- Card 3: Online -->
+<div class="bg-surface-container-lowest rounded-xl p-5 shadow-[0_12px_24px_rgba(26,60,107,0.04)] relative">
+<div class="flex items-start gap-4">
+<div class="relative">
+<div class="w-16 h-16 rounded-xl overflow-hidden bg-surface-container">
+<img alt="Driver Profile" class="w-full h-full object-cover" data-alt="A portrait of a smiling female driver in a modern, brightly lit environment. She represents professional excellence, wearing a stylish navy uniform. The composition uses asymmetrical framing and vibrant orange accents in the background to create a sense of forward motion and digital energy, following the Urban Kineticism design guidelines." src="https://lh3.googleusercontent.com/aida-public/AB6AXuArTGPwrpeooYq4RKZslBKL2bircg4as7xvI-fBhSNRP3VM1QTrHM_FT-BvzL2T3hvxnJpGn54MiZvt16uLt_DgGToJHbfbPxIvGi_y0IR8y29ipvj9YfpKCyJqRPlfDcITA9fhp4iMir2L1cUkdIXB8xlcXUf8cOT9VW3cca8LK1qjfuiegCgYf6ZEnjbGKUxFbHb4fTOFam9nvNkBeUW62clrmWzvBGPj3I4XFja6VApnzow2tcPHGF3vGynVpGyy_FNaf-1HdHoa"/>
+</div>
+<div class="absolute -bottom-1 -right-1 w-4 h-4 bg-green-500 border-2 border-white rounded-full">
+<div class="w-full h-full bg-green-500 rounded-full animate-ping opacity-75"></div>
+</div>
+</div>
+<div class="flex-1">
+<div class="flex justify-between items-start">
+<div>
+<h3 class="text-lg font-bold text-primary leading-tight">Sarah Alabi</h3>
+<div class="flex items-center gap-1 text-secondary-container mt-0.5">
+<span class="material-symbols-outlined text-[14px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="text-xs font-bold">5.0</span>
+</div>
+</div>
+<span class="bg-green-100 text-green-700 text-[10px] font-bold uppercase tracking-widest px-2 py-1 rounded">Online</span>
+</div>
+<div class="mt-3 flex items-center gap-3">
+<div class="flex items-center gap-1.5 px-2.5 py-1 bg-surface-container-low rounded-lg">
+<span class="material-symbols-outlined text-sm text-on-surface-variant">local_shipping</span>
+<span class="text-xs font-semibold text-on-surface-variant">Van Transit</span>
+</div>
+<div class="text-xs font-bold text-primary">₦68,200.00 <span class="font-normal text-on-surface-variant">today</span></div>
+</div>
+</div>
+</div>
+</div>
+<!-- Card 4: Tonal Shift -->
+<div class="bg-surface-container-low rounded-xl p-5 relative">
+<div class="flex items-start gap-4 opacity-50">
+<div class="relative">
+<div class="w-16 h-16 rounded-xl overflow-hidden bg-surface-container">
+<img alt="Driver Profile" class="w-full h-full object-cover" data-alt="A focused studio headshot of a male driver with a clean, minimalist background. The lighting is dramatic, highlighting the texture and professional appearance of the subject. The image maintains the brand color palette of deep navy and bright white, evoking a sense of reliability and modern infrastructure." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCWR7u0OXOoxyyQRFmVTgRKAfEUUziNdBBT7su0-aFeQ5hUZwe9I7Ymn87gkkMr41oykyqsA6kEG03_muRyJ-uee5hbLJi7eouXiCq2xcKDdcv4-Pp5mYezmFb9RCyXTcYmqU5Ys_AWp_O7UP1-tlIF3TxcjltbIi9FCABJBusmZ7n7CPzHGTeVVHACeTgzidW2Lfz8zUs6NAu23gVw1Owb8bEGQHvwIIl_c0TgfCBm-uPCp1Loq6LPAIANTt8DQoERYUP_z06fEMQq"/>
+</div>
+<div class="absolute -bottom-1 -right-1 w-4 h-4 bg-slate-400 border-2 border-white rounded-full"></div>
+</div>
+<div class="flex-1">
+<div class="flex justify-between items-start">
+<div>
+<h3 class="text-lg font-bold text-primary leading-tight">Bayo Gboyega</h3>
+<div class="flex items-center gap-1 text-secondary-container mt-0.5">
+<span class="material-symbols-outlined text-[14px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="text-xs font-bold">4.2</span>
+</div>
+</div>
+<span class="bg-slate-200 text-slate-600 text-[10px] font-bold uppercase tracking-widest px-2 py-1 rounded">Offline</span>
+</div>
+<div class="mt-3 flex items-center gap-3">
+<div class="flex items-center gap-1.5 px-2.5 py-1 bg-white/50 rounded-lg">
+<span class="material-symbols-outlined text-sm text-on-surface-variant">electric_rickshaw</span>
+<span class="text-xs font-semibold text-on-surface-variant">Tricycle</span>
+</div>
+<div class="text-xs font-bold text-primary">₦0.00 <span class="font-normal text-on-surface-variant">today</span></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Add Driver Action (Floating Suppression Check: Only on Dashboard/Main) -->
+<div class="mt-8 flex justify-center">
+<button class="bg-secondary-container text-[#002651] px-8 py-4 rounded-xl font-bold flex items-center gap-2 shadow-xl active:scale-95 transition-all">
+<span class="material-symbols-outlined">person_add</span>
+                Onboard New Driver
+            </button>
+</div>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 w-full z-50 flex justify-around items-center px-4 pb-4 pt-2 bg-[#1A3C6B]/90 dark:bg-slate-900/90 backdrop-blur-xl rounded-t-[2rem] shadow-[0_-8px_20px_rgba(0,0,0,0.1)]">
+<div class="flex flex-col items-center justify-center text-white/70 px-5 py-2 hover:text-white transition-all">
+<span class="material-symbols-outlined">explore</span>
+<span class="text-[11px] font-semibold font-label">Home</span>
+</div>
+<div class="flex flex-col items-center justify-center text-white/70 px-5 py-2 hover:text-white transition-all">
+<span class="material-symbols-outlined">receipt_long</span>
+<span class="text-[11px] font-semibold font-label">Orders</span>
+</div>
+<div class="flex flex-col items-center justify-center bg-[#FC820C] text-[#002651] rounded-2xl px-5 py-2 scale-90 duration-200">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">directions_bike</span>
+<span class="text-[11px] font-semibold font-label">Drivers</span>
+</div>
+<div class="flex flex-col items-center justify-center text-white/70 px-5 py-2 hover:text-white transition-all">
+<span class="material-symbols-outlined">person</span>
+<span class="text-[11px] font-semibold font-label">Profile</span>
+</div>
+</nav>
+</body></html>

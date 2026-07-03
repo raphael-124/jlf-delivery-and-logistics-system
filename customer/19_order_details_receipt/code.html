@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Order Details - JLF Delivery</title>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Work+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "background": "#f8f9fa",
+                    "on-secondary-fixed": "#311300",
+                    "inverse-surface": "#2e3132",
+                    "surface-variant": "#e1e3e4",
+                    "surface-bright": "#f8f9fa",
+                    "secondary-fixed": "#ffdcc6",
+                    "secondary-fixed-dim": "#ffb786",
+                    "on-surface": "#191c1d",
+                    "outline-variant": "#c4c6d0",
+                    "on-tertiary-container": "#69b966",
+                    "on-secondary-container": "#5e2c00",
+                    "surface-tint": "#405f90",
+                    "primary": "#002651",
+                    "surface-container-low": "#f3f4f5",
+                    "surface-dim": "#d9dadb",
+                    "primary-container": "#1a3c6b",
+                    "on-error": "#ffffff",
+                    "tertiary-fixed": "#a3f69c",
+                    "primary-fixed-dim": "#a9c7ff",
+                    "on-surface-variant": "#43474f",
+                    "on-tertiary": "#ffffff",
+                    "tertiary": "#002e06",
+                    "surface-container-highest": "#e1e3e4",
+                    "surface": "#f8f9fa",
+                    "on-tertiary-fixed-variant": "#005312",
+                    "error": "#ba1a1a",
+                    "surface-container-lowest": "#ffffff",
+                    "on-error-container": "#93000a",
+                    "inverse-on-surface": "#f0f1f2",
+                    "surface-container": "#edeeef",
+                    "inverse-primary": "#a9c7ff",
+                    "error-container": "#ffdad6",
+                    "surface-container-high": "#e7e8e9",
+                    "tertiary-fixed-dim": "#88d982",
+                    "on-secondary": "#ffffff",
+                    "secondary": "#964900",
+                    "on-secondary-fixed-variant": "#723600",
+                    "on-primary-container": "#89a7dd",
+                    "tertiary-container": "#00470e",
+                    "on-primary": "#ffffff",
+                    "primary-fixed": "#d6e3ff",
+                    "on-tertiary-fixed": "#002204",
+                    "secondary-container": "#fc820c",
+                    "outline": "#747780",
+                    "on-background": "#191c1d",
+                    "on-primary-fixed-variant": "#274776",
+                    "on-primary-fixed": "#001b3d"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Plus Jakarta Sans"],
+                    "display": ["Plus Jakarta Sans"],
+                    "body": ["Work Sans"],
+                    "label": ["Work Sans"]
+            }
+          }
+        }
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .receipt-edge {
+            background-image: radial-gradient(circle, transparent, transparent 10px, #ffffff 10px);
+            background-size: 20px 20px;
+            background-position: bottom;
+            background-repeat: repeat-x;
+        }
+        .dotted-line {
+            background-image: linear-gradient(to right, #c4c6d0 33%, rgba(255,255,255,0) 0%);
+            background-position: bottom;
+            background-size: 8px 1px;
+            background-repeat: repeat-x;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background font-body min-h-screen pb-24">
+<!-- Top App Bar -->
+<header class="sticky top-0 w-full z-50 bg-primary-container dark:bg-primary shadow-[0_12px_24px_rgba(26,60,107,0.08)]">
+<div class="flex justify-between items-center px-6 h-16 w-full max-w-7xl mx-auto">
+<div class="flex items-center gap-4">
+<button class="active:scale-95 transition-transform text-on-primary">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<h1 class="font-headline text-headline-md tracking-tight font-extrabold text-on-primary">Order Details</h1>
+</div>
+<button class="active:scale-95 transition-transform text-on-primary">
+<span class="material-symbols-outlined">help_outline</span>
+</button>
+</div>
+</header>
+<main class="max-w-xl mx-auto px-4 py-8">
+<!-- Status Banner -->
+<div class="mb-8 p-4 bg-tertiary-fixed rounded-xl flex items-center gap-4 shadow-[0_12px_24px_rgba(26,60,107,0.04)]">
+<div class="bg-on-tertiary-fixed-variant rounded-full p-2">
+<span class="material-symbols-outlined text-white" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+</div>
+<div>
+<h2 class="font-headline font-bold text-on-tertiary-fixed">Order Delivered</h2>
+<p class="text-sm text-on-tertiary-fixed-variant opacity-80">Completed on Friday, Oct 24 • 2:45 PM</p>
+</div>
+</div>
+<!-- Receipt Card -->
+<div class="bg-surface-container-lowest rounded-t-xl shadow-[0_12px_24px_rgba(26,60,107,0.08)] overflow-hidden">
+<div class="p-8 pb-4">
+<div class="flex justify-between items-start mb-6">
+<div>
+<h3 class="font-headline text-2xl font-extrabold text-primary-container tracking-tighter">Mama Put Kitchen</h3>
+<p class="font-label text-sm text-outline">Order ID: #JLF-8829103</p>
+</div>
+<div class="w-16 h-16 rounded-xl overflow-hidden bg-surface-container">
+<img alt="Store Logo" class="w-full h-full object-cover" data-alt="A professional close-up shot of traditional Nigerian jollof rice with grilled chicken, presented with high-end editorial lighting. The image captures steam rising from the plate, set against a dark, textured tabletop that enhances the vibrant red and orange colors of the meal. The mood is authentic and premium, emphasizing local culinary excellence." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDbdstgdSnJa2qE5GZb22xkrllVHCkeIilI2qpvguviG0ROtmPd8FQJWr0KJRZj9601YyvXQLLBvpQieIrNwmZOZx6ZCLVdzWeLmjseDYtO357u_s9FOPoWnCrHzdnf25WaWD64HtfOJmSG8SkFlguGjQCnNVj268OeKfI9HaYdMU4y5IeWicEYPaFKavSBUK-vg9mJHpSXde_BMyinKXcOsTtxv0L9W5qU57LsJgolpuhJgjFTh69CP2CQEwgsr14hlwSmAjGyoJkJ"/>
+</div>
+</div>
+<div class="space-y-6">
+<!-- Items -->
+<div class="space-y-4">
+<div class="flex justify-between items-center group">
+<div class="flex gap-3 items-center">
+<span class="font-bold text-primary px-2 py-1 bg-primary-fixed rounded-lg text-xs">1x</span>
+<span class="font-medium text-on-surface">Party Jollof Rice (Large)</span>
+</div>
+<span class="font-headline font-bold text-on-surface">₦4,500</span>
+</div>
+<div class="flex justify-between items-center group">
+<div class="flex gap-3 items-center">
+<span class="font-bold text-primary px-2 py-1 bg-primary-fixed rounded-lg text-xs">2x</span>
+<span class="font-medium text-on-surface">Grilled Spicy Chicken Pellets</span>
+</div>
+<span class="font-headline font-bold text-on-surface">₦3,200</span>
+</div>
+<div class="flex justify-between items-center group">
+<div class="flex gap-3 items-center">
+<span class="font-bold text-primary px-2 py-1 bg-primary-fixed rounded-lg text-xs">1x</span>
+<span class="font-medium text-on-surface">Plantain (Dodo) Side</span>
+</div>
+<span class="font-headline font-bold text-on-surface">₦800</span>
+</div>
+</div>
+<div class="dotted-line w-full h-px mb-6"></div>
+<!-- Summary -->
+<div class="space-y-3">
+<div class="flex justify-between text-on-surface-variant">
+<span class="font-medium">Subtotal</span>
+<span class="font-headline">₦8,500</span>
+</div>
+<div class="flex justify-between text-on-surface-variant">
+<span class="font-medium">Delivery Fee</span>
+<span class="font-headline">₦1,200</span>
+</div>
+<div class="flex justify-between text-on-tertiary-fixed-variant">
+<span class="font-medium">Promo Discount</span>
+<span class="font-headline">-₦1,000</span>
+</div>
+<div class="flex justify-between pt-4 border-t-2 border-dashed border-surface-container">
+<span class="font-headline text-xl font-extrabold text-primary">Total Paid</span>
+<span class="font-headline text-2xl font-extrabold text-primary">₦8,700</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Receipt Teeth Visual -->
+<div class="h-4 w-full flex overflow-hidden">
+<div class="flex-none w-4 h-4 rounded-full bg-background -ml-2"></div>
+<div class="flex-grow flex justify-around">
+<div class="w-2 h-4 rounded-full bg-background -mt-2"></div>
+<div class="w-2 h-4 rounded-full bg-background -mt-2"></div>
+<div class="w-2 h-4 rounded-full bg-background -mt-2"></div>
+<div class="w-2 h-4 rounded-full bg-background -mt-2"></div>
+<div class="w-2 h-4 rounded-full bg-background -mt-2"></div>
+<div class="w-2 h-4 rounded-full bg-background -mt-2"></div>
+<div class="w-2 h-4 rounded-full bg-background -mt-2"></div>
+<div class="w-2 h-4 rounded-full bg-background -mt-2"></div>
+<div class="w-2 h-4 rounded-full bg-background -mt-2"></div>
+<div class="w-2 h-4 rounded-full bg-background -mt-2"></div>
+<div class="w-2 h-4 rounded-full bg-background -mt-2"></div>
+<div class="w-2 h-4 rounded-full bg-background -mt-2"></div>
+</div>
+<div class="flex-none w-4 h-4 rounded-full bg-background -mr-2"></div>
+</div>
+</div>
+<!-- Milestone Timeline -->
+<div class="mt-12 bg-surface-container-low rounded-xl p-8">
+<h3 class="font-headline font-bold text-primary mb-8 text-lg">Order Journey</h3>
+<div class="relative space-y-10">
+<!-- Line -->
+<div class="absolute left-3.5 top-2 bottom-2 w-0.5 bg-primary/10"></div>
+<!-- Steps -->
+<div class="relative flex items-center gap-6">
+<div class="w-7 h-7 rounded-full bg-primary flex items-center justify-center z-10 shadow-lg">
+<span class="material-symbols-outlined text-[14px] text-white" style="font-variation-settings: 'FILL' 1;">check</span>
+</div>
+<div>
+<p class="font-headline font-bold text-primary">Order Delivered</p>
+<p class="text-xs text-on-surface-variant font-medium">2:45 PM • Successfully delivered at doorstep</p>
+</div>
+</div>
+<div class="relative flex items-center gap-6">
+<div class="w-7 h-7 rounded-full bg-primary flex items-center justify-center z-10 shadow-lg">
+<span class="material-symbols-outlined text-[14px] text-white" style="font-variation-settings: 'FILL' 1;">check</span>
+</div>
+<div>
+<p class="font-headline font-bold text-primary">Picked Up</p>
+<p class="text-xs text-on-surface-variant font-medium">2:15 PM • Courier has collected your package</p>
+</div>
+</div>
+<div class="relative flex items-center gap-6">
+<div class="w-7 h-7 rounded-full bg-primary flex items-center justify-center z-10 shadow-lg">
+<span class="material-symbols-outlined text-[14px] text-white" style="font-variation-settings: 'FILL' 1;">check</span>
+</div>
+<div>
+<p class="font-headline font-bold text-primary">Confirmed</p>
+<p class="text-xs text-on-surface-variant font-medium">1:55 PM • Kitchen has started preparing your meal</p>
+</div>
+</div>
+<div class="relative flex items-center gap-6 opacity-60">
+<div class="w-7 h-7 rounded-full bg-primary flex items-center justify-center z-10 shadow-lg">
+<span class="material-symbols-outlined text-[14px] text-white" style="font-variation-settings: 'FILL' 1;">check</span>
+</div>
+<div>
+<p class="font-headline font-bold text-primary">Ordered</p>
+<p class="text-xs text-on-surface-variant font-medium">1:48 PM • Order received</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Action Button -->
+<div class="mt-8">
+<button class="w-full bg-secondary-container text-on-secondary-container h-[56px] rounded-xl font-headline font-extrabold flex items-center justify-center gap-3 active:scale-95 transition-all shadow-[0_8px_16px_rgba(252,130,12,0.2)]">
+<span class="material-symbols-outlined">restart_alt</span>
+                Re-order Items
+            </button>
+</div>
+</main>
+<!-- Bottom Navigation Bar (Hidden if task-focused, but here as specified in Shell Visibility & Relevance context for "Orders" tab mapping) -->
+<nav class="fixed bottom-0 left-0 w-full flex justify-around items-center px-4 py-3 bg-surface/90 backdrop-blur-md z-50 rounded-t-xl shadow-[0_-8px_20px_rgba(26,60,107,0.05)] md:hidden">
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-outline-variant px-6 py-2 hover:bg-surface-container-high transition-colors" href="#">
+<span class="material-symbols-outlined" data-icon="home_app_logo">home_app_logo</span>
+<span class="font-label text-label-md font-medium">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-secondary-container text-on-secondary-container rounded-xl px-6 py-2 transition-transform active:scale-90" href="#">
+<span class="material-symbols-outlined" data-icon="package_2" style="font-variation-settings: 'FILL' 1;">package_2</span>
+<span class="font-label text-label-md font-medium">Orders</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-outline-variant px-6 py-2 hover:bg-surface-container-high transition-colors" href="#">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+<span class="font-label text-label-md font-medium">Profile</span>
+</a>
+</nav>
+</body></html>

@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Checkout - JLF Delivery</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Work+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-dim": "#d9dadb",
+                        "surface-container-highest": "#e1e3e4",
+                        "primary-container": "#1a3c6b",
+                        "outline": "#747780",
+                        "on-surface-variant": "#43474f",
+                        "on-primary": "#ffffff",
+                        "on-tertiary-fixed": "#002204",
+                        "secondary-fixed": "#ffdcc6",
+                        "surface-bright": "#f8f9fa",
+                        "on-secondary-fixed": "#311300",
+                        "secondary-container": "#fc820c",
+                        "inverse-primary": "#a9c7ff",
+                        "on-primary-fixed": "#001b3d",
+                        "surface-container-high": "#e7e8e9",
+                        "surface-tint": "#405f90",
+                        "surface-variant": "#e1e3e4",
+                        "on-error-container": "#93000a",
+                        "background": "#f8f9fa",
+                        "tertiary-fixed": "#a3f69c",
+                        "on-secondary-container": "#5e2c00",
+                        "inverse-on-surface": "#f0f1f2",
+                        "tertiary-container": "#00470e",
+                        "on-primary-fixed-variant": "#274776",
+                        "surface": "#f8f9fa",
+                        "secondary": "#964900",
+                        "on-tertiary-container": "#69b966",
+                        "tertiary": "#002e06",
+                        "error": "#ba1a1a",
+                        "on-background": "#191c1d",
+                        "secondary-fixed-dim": "#ffb786",
+                        "on-error": "#ffffff",
+                        "surface-container-low": "#f3f4f5",
+                        "surface-container": "#edeeef",
+                        "on-tertiary-fixed-variant": "#005312",
+                        "error-container": "#ffdad6",
+                        "outline-variant": "#c4c6d0",
+                        "tertiary-fixed-dim": "#88d982",
+                        "primary-fixed": "#d6e3ff",
+                        "on-surface": "#191c1d",
+                        "inverse-surface": "#2e3132",
+                        "on-tertiary": "#ffffff",
+                        "primary-fixed-dim": "#a9c7ff",
+                        "primary": "#002651",
+                        "on-secondary-fixed-variant": "#723600",
+                        "on-secondary": "#ffffff",
+                        "on-primary-container": "#89a7dd",
+                        "surface-container-lowest": "#ffffff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Plus Jakarta Sans"],
+                        "display": ["Plus Jakarta Sans"],
+                        "body": ["Work Sans"],
+                        "label": ["Work Sans"]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .font-headline { font-family: 'Plus Jakarta Sans', sans-serif; }
+        .font-body { font-family: 'Work Sans', sans-serif; }
+        .font-label { font-family: 'Work Sans', sans-serif; }
+        .text-headline-md { font-size: 1.5rem; line-height: 2rem; }
+        .text-body-lg { font-size: 1.125rem; line-height: 1.75rem; }
+        .text-label-md { font-size: 0.875rem; line-height: 1.25rem; }
+        .pb-safe { padding-bottom: env(safe-area-inset-bottom); }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-surface font-body selection:bg-secondary-container/30">
+<!-- TopAppBar -->
+<header class="w-full top-0 sticky bg-primary-container dark:bg-primary z-50 flex justify-between items-center px-4 h-16 w-full z-50">
+<div class="flex items-center gap-3">
+<button class="text-on-primary hover:opacity-80 transition-opacity active:scale-95 transition-transform">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<h1 class="font-headline font-bold text-xl text-on-primary">Checkout</h1>
+</div>
+<div class="flex items-center gap-4">
+<div class="w-8 h-8 rounded-full overflow-hidden border border-on-primary/20">
+<img alt="user profile picture" class="w-full h-full object-cover" data-alt="A professional close-up portrait of a young Nigerian man with a friendly expression. The lighting is soft and cinematic, following a high-key light-mode aesthetic with subtle shadows. He is wearing a clean white shirt, and the background is a blurred urban setting in Osogbo, blending deep navy and warm orange tones into the bokeh effect." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAh5GSYH8S8X5-JiRTYhXfZMRbaeKCszNODWQwhVRwC7wXTGlS8_KKepH6dwDuMQDpDd9yuux-I1-Yhl8Npe9LMSQs2q6C76wLPQBHYXOfaAoEsii00uuySVseUnlZFO7R7BQLuhIHEIxFzHPoi1PqQxROjqo3EGKH_QtwhNvRs_stBV02SeCEr5SZ1h-QtN2ki5pNpN2tyOiIOpculwVj3c9NqkBearjsI3MIaq9Ps-C3DJ7b7V87dpeN-cj8lUB8CcZY7uxSPB_mm"/>
+</div>
+</div>
+</header>
+<main class="max-w-5xl mx-auto p-4 md:p-8 pb-32">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+<!-- Left Column: Delivery & Logistics -->
+<div class="lg:col-span-7 space-y-8">
+<!-- Delivery Location Section -->
+<section>
+<div class="flex items-center justify-between mb-4">
+<h2 class="font-headline font-bold text-xl text-primary">Delivery Address</h2>
+<button class="text-secondary font-bold text-sm hover:opacity-80 transition-opacity">Add New</button>
+</div>
+<div class="space-y-4">
+<!-- Map Snippet -->
+<div class="relative h-48 w-full rounded-xl overflow-hidden shadow-sm group">
+<img class="w-full h-full object-cover" data-alt="A sophisticated digital map visualization of a contemporary African city grid at sunset. The map uses a stylized navy blue and orange color palette consistent with the Urban Kineticism design system. Glowing lines represent major transit routes, and a bright orange marker indicates a specific delivery location. The lighting is vibrant yet clear, emphasizing premium navigation." data-location="Osogbo" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBsNG4GiObbyenpRdJheUyHh0u1kx4FsbEKXYd4NQBFCaHkTrRIhlrKTHIblXCwe7kFQLgXdfelpmj98fPzoPWSDXSSbT_N39PdArKSks5SMaMocBRMIPgm0jAYxE6jFX8UXzj8xQWkXi8yTxjYjWj_ECFROEY4n4w_5TTFIZsbtL5C-IIZwr5hZaXZXJQmicNzjuLIC5urWh_C4wQjrikmpi5VwRBMeICa5ooy_3fCFuAXhkOzvkIdSDY_5MQgxkQp5qpktCTmk2mM"/>
+<div class="absolute inset-0 bg-primary-container/10"></div>
+<div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2">
+<div class="bg-secondary-container text-on-secondary-container p-2 rounded-full shadow-lg">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">location_on</span>
+</div>
+</div>
+</div>
+<!-- Address Selection Cards (Bento Style) -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+<div class="p-4 rounded-xl bg-surface-container-lowest border-2 border-secondary-container shadow-[0_12px_24px_rgba(26,60,107,0.08)] cursor-pointer">
+<div class="flex justify-between items-start mb-2">
+<div class="bg-primary-container/10 p-2 rounded-lg">
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">home</span>
+</div>
+<span class="material-symbols-outlined text-secondary-container">check_circle</span>
+</div>
+<p class="font-headline font-bold text-primary">Home</p>
+<p class="text-on-surface-variant text-sm mt-1">12 Alekuwodo Street, Osogbo, Osun State</p>
+</div>
+<div class="p-4 rounded-xl bg-surface-container-low border-2 border-transparent hover:border-outline-variant/30 transition-all cursor-pointer">
+<div class="flex justify-between items-start mb-2">
+<div class="bg-surface-container-high p-2 rounded-lg">
+<span class="material-symbols-outlined text-on-surface-variant">work</span>
+</div>
+</div>
+<p class="font-headline font-bold text-on-surface">Office</p>
+<p class="text-on-surface-variant text-sm mt-1">Heritage Tower, Suite 402, CBD, Osogbo</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Delivery Time Selector -->
+<section>
+<h2 class="font-headline font-bold text-xl text-primary mb-4">Delivery Time</h2>
+<div class="bg-surface-container-low rounded-xl p-1 flex">
+<button class="flex-1 flex items-center justify-center gap-2 py-3 bg-surface-container-lowest text-primary font-bold rounded-lg shadow-sm transition-all">
+<span class="material-symbols-outlined">bolt</span>
+                            ASAP (25-35 min)
+                        </button>
+<button class="flex-1 flex items-center justify-center gap-2 py-3 text-on-surface-variant font-medium hover:text-primary transition-colors">
+<span class="material-symbols-outlined">schedule</span>
+                            Schedule
+                        </button>
+</div>
+</section>
+<!-- Payment Method Selector -->
+<section>
+<h2 class="font-headline font-bold text-xl text-primary mb-4">Payment Method</h2>
+<div class="space-y-3">
+<div class="flex items-center justify-between p-4 bg-surface-container-lowest rounded-xl shadow-sm border border-outline-variant/20 group cursor-pointer hover:bg-surface-bright transition-colors">
+<div class="flex items-center gap-4">
+<div class="w-12 h-8 bg-primary rounded flex items-center justify-center overflow-hidden">
+<span class="text-[10px] text-white font-bold tracking-tighter">VISA</span>
+</div>
+<div>
+<p class="font-bold text-primary">Visa ending in 4242</p>
+<p class="text-xs text-on-surface-variant">Expires 12/26</p>
+</div>
+</div>
+<div class="w-6 h-6 rounded-full border-2 border-secondary-container flex items-center justify-center">
+<div class="w-3 h-3 bg-secondary-container rounded-full"></div>
+</div>
+</div>
+<div class="flex items-center justify-between p-4 bg-surface-container-low rounded-xl border border-transparent cursor-pointer hover:bg-surface-container-high transition-colors">
+<div class="flex items-center gap-4">
+<div class="w-12 h-8 bg-surface-container-high rounded flex items-center justify-center">
+<span class="material-symbols-outlined text-primary">payments</span>
+</div>
+<p class="font-medium text-on-surface">Cash on Delivery</p>
+</div>
+<div class="w-6 h-6 rounded-full border-2 border-outline-variant"></div>
+</div>
+</div>
+</section>
+</div>
+<!-- Right Column: Order Summary -->
+<aside class="lg:col-span-5">
+<div class="sticky top-24 space-y-6">
+<div class="bg-surface-container-lowest rounded-2xl p-6 shadow-[0_12px_24px_rgba(26,60,107,0.08)]">
+<h2 class="font-headline font-bold text-xl text-primary mb-6">Order Summary</h2>
+<!-- Order Items (No Divider Mandate) -->
+<div class="space-y-4 mb-8">
+<div class="flex justify-between items-start">
+<div class="flex gap-4">
+<div class="w-16 h-16 rounded-xl overflow-hidden bg-surface-container">
+<img alt="Jollof Rice" class="w-full h-full object-cover" data-alt="A premium close-up shot of a steaming plate of authentic Nigerian Jollof rice, served with grilled chicken and fried plantains. The food is styled with high-end editorial food photography techniques, using warm, natural lighting that emphasizes textures and vibrant colors. The background is a clean, neutral surface that allows the rich orange hues of the rice to pop." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBGQ4tSYZ676KIHaTPhkwLt863KV9h2w9gqxYZDFXRZmn7WmC3ixIJUe8rRlx0qa55EuIiYmvNOuQDEXI9xD-PkR2rEGX3paQQcyIFQzUFLPfwTuDeVM3eEA7NARiKUoVPqvGFR5yQmAR-dszwLN0NCJ5eZ1RNDR0gFXQh2OsGEYRo1y2uKR3ij5lZiO1qDTWHn1RyTg0zASQFeaDXmgOGz6pRFCAes4gM5wQehqR_2QM9iJNgDVBHSOng5mNpZBAnyMszmpHvZzcNG"/>
+</div>
+<div>
+<p class="font-bold text-primary">Party Jollof Feast</p>
+<p class="text-sm text-on-surface-variant">2x Medium Portion</p>
+</div>
+</div>
+<p class="font-bold text-primary">₦6,400</p>
+</div>
+<div class="flex justify-between items-start py-2">
+<div class="flex gap-4">
+<div class="w-16 h-16 rounded-xl overflow-hidden bg-surface-container">
+<img alt="Moin Moin" class="w-full h-full object-cover" data-alt="An artisanal presentation of steamed Nigerian Moin Moin on a modern ceramic plate. The dish is beautifully garnished with fresh greens. The lighting is soft and diffused, creating an elegant light-mode atmosphere. The color palette incorporates deep blues from the background linens and warm secondary oranges from the food, creating a sophisticated and appetizing visual." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAR_87rhlgZ6YdRsLFccdVBgynuHJ8-Q33lquQ-9YMEdnq2aQMFllmu8P-vbsuggXs1a2aMlbco6QYdO4X4k-skXNtOx6Q1jrlP3G6dLc5FdkQbDUxMgqGCu3QK8GTo2VWxb2R1P_md2JtufKocElsRytNnbcCM2tOGFk4Oy-GIIqQOafeF7_ed5DjBSp1Yo0QF5UCy0JV1_cXZS-dykHRys8bZcp_A7wLAoxhRMzxjhAr3jQbsKvRhB4py96BO2sTY8lnPsc1iFJd5"/>
+</div>
+<div>
+<p class="font-bold text-primary">Garnished Moin Moin</p>
+<p class="text-sm text-on-surface-variant">1x Large</p>
+</div>
+</div>
+<p class="font-bold text-primary">₦1,200</p>
+</div>
+</div>
+<!-- Price Breakdown -->
+<div class="space-y-3 pt-6 border-t border-outline-variant/10">
+<div class="flex justify-between text-on-surface-variant">
+<span>Subtotal</span>
+<span>₦7,600</span>
+</div>
+<div class="flex justify-between text-on-surface-variant">
+<span>Delivery Fee</span>
+<span class="text-secondary font-bold">₦850</span>
+</div>
+<div class="flex justify-between text-on-surface-variant">
+<span>Service Fee</span>
+<span>₦150</span>
+</div>
+<div class="flex justify-between items-center pt-4 mt-2">
+<span class="font-headline font-extrabold text-lg text-primary">Total Amount</span>
+<span class="font-headline font-extrabold text-2xl text-primary">₦8,600</span>
+</div>
+</div>
+<!-- Checkout CTA -->
+<button class="w-full mt-8 bg-secondary-container text-on-secondary-container h-14 rounded-xl font-headline font-extrabold text-lg flex items-center justify-center gap-3 shadow-lg shadow-secondary-container/20 active:scale-[0.98] transition-all">
+                            Place Order — ₦8,600
+                            <span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</div>
+<!-- Safety Note -->
+<div class="bg-primary-container/5 rounded-xl p-4 flex gap-4 items-center">
+<div class="w-10 h-10 rounded-full bg-secondary-container/20 flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-secondary-container" style="font-variation-settings: 'FILL' 1;">shield_with_heart</span>
+</div>
+<p class="text-xs text-on-primary-fixed-variant font-medium">
+                            Your payment is secured with bank-grade encryption. We never share your card details with riders.
+                        </p>
+</div>
+</div>
+</aside>
+</div>
+</main>
+<!-- BottomNavBar (Hidden on desktop, shown on mobile) -->
+<nav class="md:hidden fixed bottom-0 w-full flex justify-around items-center px-6 py-3 pb-safe bg-primary-container/90 dark:bg-primary/95 backdrop-blur-md shadow-[0_-12px_24px_rgba(26,60,107,0.08)] z-50">
+<a class="flex flex-col items-center justify-center text-on-primary-fixed-variant hover:text-secondary-container transition-colors active:scale-90 transition-all duration-200" href="#">
+<span class="material-symbols-outlined">home</span>
+<span class="font-label text-label-md">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-secondary-container text-on-secondary-container rounded-xl px-4 py-1.5 active:scale-90 transition-all duration-200" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">package_2</span>
+<span class="font-label text-label-md">Orders</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-primary-fixed-variant hover:text-secondary-container transition-colors active:scale-90 transition-all duration-200" href="#">
+<span class="material-symbols-outlined">person</span>
+<span class="font-label text-label-md">Profile</span>
+</a>
+</nav>
+</body></html>

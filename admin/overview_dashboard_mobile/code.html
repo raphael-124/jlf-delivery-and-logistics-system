@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Admin Dashboard - Urban Kineticism</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Work+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "error": "#ba1a1a",
+                        "on-tertiary-fixed": "#002204",
+                        "inverse-on-surface": "#f0f1f2",
+                        "surface-tint": "#405f90",
+                        "primary-container": "#1a3c6b",
+                        "outline-variant": "#c4c6d0",
+                        "on-tertiary": "#ffffff",
+                        "background": "#f8f9fa",
+                        "on-surface-variant": "#43474f",
+                        "on-background": "#191c1d",
+                        "on-primary-container": "#89a7dd",
+                        "surface": "#f8f9fa",
+                        "on-primary": "#ffffff",
+                        "on-error-container": "#93000a",
+                        "surface-container": "#edeeef",
+                        "secondary": "#964900",
+                        "tertiary-fixed-dim": "#88d982",
+                        "surface-dim": "#d9dadb",
+                        "on-tertiary-fixed-variant": "#005312",
+                        "on-error": "#ffffff",
+                        "error-container": "#ffdad6",
+                        "surface-container-highest": "#e1e3e4",
+                        "on-primary-fixed": "#001b3d",
+                        "secondary-fixed": "#ffdcc6",
+                        "on-primary-fixed-variant": "#274776",
+                        "on-surface": "#191c1d",
+                        "on-tertiary-container": "#69b966",
+                        "on-secondary-fixed-variant": "#723600",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-container-low": "#f3f4f5",
+                        "secondary-fixed-dim": "#ffb786",
+                        "tertiary-fixed": "#a3f69c",
+                        "tertiary": "#002e06",
+                        "on-secondary-container": "#5e2c00",
+                        "on-secondary-fixed": "#311300",
+                        "surface-bright": "#f8f9fa",
+                        "on-secondary": "#ffffff",
+                        "tertiary-container": "#00470e",
+                        "surface-variant": "#e1e3e4",
+                        "outline": "#747780",
+                        "inverse-primary": "#a9c7ff",
+                        "primary-fixed": "#d6e3ff",
+                        "primary": "#002651",
+                        "primary-fixed-dim": "#a9c7ff",
+                        "inverse-surface": "#2e3132",
+                        "secondary-container": "#fc820c",
+                        "surface-container-high": "#e7e8e9"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Plus Jakarta Sans"],
+                        "display": ["Plus Jakarta Sans"],
+                        "body": ["Work Sans"],
+                        "label": ["Work Sans"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            font-family: 'Work Sans', sans-serif;
+        }
+        h1, h2, h3, h4 {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface flex justify-center items-start min-h-screen">
+<!-- Mobile Frame (iPhone 14 Pro style) -->
+<div class="relative w-[393px] min-h-[852px] bg-background shadow-[0_12px_24px_rgba(26,60,107,0.08)] overflow-hidden flex flex-col border-x border-outline-variant/20">
+<!-- Shared Top Bar Section -->
+<div class="flex items-center bg-surface p-4 pb-2 justify-between sticky top-0 z-50">
+<div class="flex size-12 shrink-0 items-center">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10 border-2 border-primary-container" data-alt="A professional headshot of a young Nigerian male executive with a confident smile, wearing a modern navy blue suit. The background is a softly blurred office setting with high-key lighting, maintaining a clean and premium light-mode aesthetic. The image is framed as a circular profile avatar with high-end photographic quality." style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCxmlAmEYdKBVIMWMLw5MxU1Tms-OZib855bQnyRzOuLsXY-vA1ezK28Jqj9K9jCj__R0oSXxsovW-tAI4sS868We4oURnsyBi7JKNyIoJuBKfIwKzO4g6maSaQdv7MZKyzKASOoRXwkOJrYwtJRibhKVlmov8E-AMpZIdsdpUUgrO6uRRCgx3RZ8CBkLlbwB4dWLCdrHtOkiawhQt-j560d3UK1Afq9ADbDGPzSUj4OFXFRfNfDAYYfIaNSG-5Ut2IdfNgby3u3O04");'>
+</div>
+</div>
+<div class="flex-1 px-2">
+<h2 class="text-primary text-lg font-bold leading-tight tracking-[-0.015em]">Admin Dashboard</h2>
+<p class="text-on-surface-variant text-xs font-medium">Osogbo Control Center</p>
+</div>
+<div class="flex w-12 items-center justify-end">
+<button class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-12 bg-transparent text-primary gap-2 text-base font-bold leading-normal tracking-[0.015em] min-w-0 p-0">
+<div class="text-primary" data-icon="Bell" data-size="24px" data-weight="regular">
+<span class="material-symbols-outlined">notifications</span>
+</div>
+</button>
+</div>
+</div>
+<!-- Main Content Area -->
+<div class="flex-1 overflow-y-auto px-4 py-4 space-y-6 pb-24">
+<!-- KPI Metric Cards: Vertical Stack -->
+<div class="space-y-4">
+<!-- Revenue Card -->
+<div class="flex flex-col gap-2 rounded-xl p-6 bg-surface-container-lowest border-l-4 border-secondary-container">
+<div class="flex justify-between items-start">
+<p class="text-on-surface-variant text-sm font-medium leading-normal font-label">Total Revenue</p>
+<span class="material-symbols-outlined text-secondary-container">payments</span>
+</div>
+<p class="text-primary tracking-tight text-3xl font-extrabold leading-tight">₦2,450,000</p>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-tertiary-container text-sm">trending_up</span>
+<p class="text-tertiary-container text-xs font-semibold leading-normal">+12.5% from last week</p>
+</div>
+</div>
+<!-- Active Drivers Card -->
+<div class="flex flex-col gap-2 rounded-xl p-6 bg-surface-container-lowest border-l-4 border-primary">
+<div class="flex justify-between items-start">
+<p class="text-on-surface-variant text-sm font-medium leading-normal font-label">Active Drivers</p>
+<span class="material-symbols-outlined text-primary">local_shipping</span>
+</div>
+<p class="text-primary tracking-tight text-3xl font-extrabold leading-tight">124</p>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-error text-sm">trending_down</span>
+<p class="text-error text-xs font-semibold leading-normal">-2.4% vs peak avg</p>
+</div>
+</div>
+<!-- Pending Orders Card -->
+<div class="flex flex-col gap-2 rounded-xl p-6 bg-surface-container-lowest border-l-4 border-primary">
+<div class="flex justify-between items-start">
+<p class="text-on-surface-variant text-sm font-medium leading-normal font-label">Pending Orders</p>
+<span class="material-symbols-outlined text-primary">pending_actions</span>
+</div>
+<p class="text-primary tracking-tight text-3xl font-extrabold leading-tight">45</p>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-tertiary-container text-sm">priority_high</span>
+<p class="text-tertiary-container text-xs font-semibold leading-normal">5 high priority requests</p>
+</div>
+</div>
+<!-- Completed Deliveries Card -->
+<div class="flex flex-col gap-2 rounded-xl p-6 bg-surface-container-lowest border-l-4 border-secondary-container">
+<div class="flex justify-between items-start">
+<p class="text-on-surface-variant text-sm font-medium leading-normal font-label">Completed Deliveries</p>
+<span class="material-symbols-outlined text-secondary-container">task_alt</span>
+</div>
+<p class="text-primary tracking-tight text-3xl font-extrabold leading-tight">892</p>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-tertiary-container text-sm">trending_up</span>
+<p class="text-tertiary-container text-xs font-semibold leading-normal">+18.2% monthly growth</p>
+</div>
+</div>
+</div>
+<!-- Live Driver Locations Widget -->
+<div class="space-y-3">
+<div class="flex justify-between items-end">
+<h3 class="text-primary text-xl font-extrabold leading-tight tracking-[-0.015em]">Live Driver Map</h3>
+<p class="text-secondary-container text-sm font-bold">Osun State</p>
+</div>
+<div class="relative w-full aspect-video bg-surface-container-high rounded-xl overflow-hidden shadow-sm">
+<div class="absolute inset-0 bg-center bg-no-repeat bg-cover" data-alt="A highly detailed navigation map of Osogbo, Osun State, Nigeria, rendered in a sleek, minimalist digital cartography style. The map uses a premium palette of deep navy for water and major roads, with soft grey and off-white for residential areas. Bright orange pulsating pin icons represent live driver locations, creating a sense of movement and urban energy against the clean light-mode background." data-location="Osun State, Nigeria" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuA9n2lA8EXRs0uQNcE1-tQcBaM9yLtLXlKiBIV3MhAAKi6OsjySxhdPu9xW_8CuE-uF6ECtLOalN3QnR4KIQ2i-St0Wu1iDu1-WgXdyURypwRO46fEpFE1fvCOYxN8dhOYJMPCCxERoYrJgb3iD_3E_7vIeZ1GJqEJzGu7VL_JzpHNkVXzmSJzlAz9NHHwazTYAsjT3FmSDbH0qjwgnK3pqthfRv0cEezty02qfLBhFfnHRYvhF9YGr5nIOcRRpD8xfhWMI25WOSDbG");'>
+</div>
+<!-- Map Overlays -->
+<div class="absolute top-3 left-3 bg-primary-container/90 backdrop-blur-md px-3 py-1.5 rounded-full flex items-center gap-2">
+<div class="size-2 rounded-full bg-secondary-container"></div>
+<span class="text-white text-[10px] font-bold uppercase tracking-wider">Live Tracking</span>
+</div>
+<button class="absolute bottom-3 right-3 bg-surface-container-lowest p-2 rounded-lg shadow-lg">
+<span class="material-symbols-outlined text-primary">my_location</span>
+</button>
+</div>
+</div>
+<!-- Orders per Hour Chart Summary -->
+<div class="bg-surface-container-lowest rounded-xl p-6 space-y-4">
+<div class="flex justify-between items-center">
+<h3 class="text-primary text-lg font-bold">Orders per Hour</h3>
+<div class="px-3 py-1 bg-surface-container rounded-full text-[10px] font-bold text-on-surface-variant">TODAY</div>
+</div>
+<!-- Simple Visual Representation of a Chart -->
+<div class="flex items-end justify-between h-32 gap-2 pt-2">
+<div class="w-full bg-primary-container/10 rounded-t-sm relative group h-[40%]">
+<div class="absolute bottom-0 w-full bg-primary-container rounded-t-sm h-full"></div>
+</div>
+<div class="w-full bg-primary-container/10 rounded-t-sm relative group h-[60%]">
+<div class="absolute bottom-0 w-full bg-primary-container rounded-t-sm h-full"></div>
+</div>
+<div class="w-full bg-primary-container/10 rounded-t-sm relative group h-[85%]">
+<div class="absolute bottom-0 w-full bg-secondary-container rounded-t-sm h-full"></div>
+</div>
+<div class="w-full bg-primary-container/10 rounded-t-sm relative group h-[55%]">
+<div class="absolute bottom-0 w-full bg-primary-container rounded-t-sm h-full"></div>
+</div>
+<div class="w-full bg-primary-container/10 rounded-t-sm relative group h-[95%]">
+<div class="absolute bottom-0 w-full bg-primary-container rounded-t-sm h-full"></div>
+</div>
+<div class="w-full bg-primary-container/10 rounded-t-sm relative group h-[70%]">
+<div class="absolute bottom-0 w-full bg-primary-container rounded-t-sm h-full"></div>
+</div>
+<div class="w-full bg-primary-container/10 rounded-t-sm relative group h-[45%]">
+<div class="absolute bottom-0 w-full bg-primary-container rounded-t-sm h-full"></div>
+</div>
+</div>
+<div class="flex justify-between text-[10px] font-bold text-on-surface-variant font-label px-1">
+<span>08:00</span>
+<span>10:00</span>
+<span>12:00</span>
+<span>14:00</span>
+<span>16:00</span>
+<span>18:00</span>
+<span>20:00</span>
+</div>
+</div>
+</div>
+<!-- Shared Bottom Navigation Bar -->
+<div class="absolute bottom-0 left-0 w-full bg-surface border-t border-outline-variant/20 z-50">
+<div class="flex gap-2 px-4 pb-6 pt-2">
+<a class="flex flex-1 flex-col items-center justify-center gap-1 rounded-full text-primary" href="#">
+<div class="flex h-8 items-center justify-center" data-icon="Layout" data-size="24px" data-weight="fill">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">dashboard</span>
+</div>
+<p class="text-xs font-bold leading-normal tracking-[0.015em]">Dashboard</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-on-surface-variant" href="#">
+<div class="flex h-8 items-center justify-center" data-icon="Truck" data-size="24px" data-weight="regular">
+<span class="material-symbols-outlined">local_shipping</span>
+</div>
+<p class="text-xs font-medium leading-normal tracking-[0.015em]">Drivers</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-on-surface-variant" href="#">
+<div class="flex h-8 items-center justify-center" data-icon="ClipboardText" data-size="24px" data-weight="regular">
+<span class="material-symbols-outlined">assignment</span>
+</div>
+<p class="text-xs font-medium leading-normal tracking-[0.015em]">Orders</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-on-surface-variant" href="#">
+<div class="flex h-8 items-center justify-center" data-icon="Gear" data-size="24px" data-weight="regular">
+<span class="material-symbols-outlined">settings</span>
+</div>
+<p class="text-xs font-medium leading-normal tracking-[0.015em]">Settings</p>
+</a>
+</div>
+</div>
+<!-- Device Notch / Indicator Overlay -->
+<div class="absolute top-0 left-1/2 -translate-x-1/2 w-32 h-6 bg-primary rounded-b-2xl z-[60]"></div>
+<div class="absolute bottom-2 left-1/2 -translate-x-1/2 w-24 h-1 bg-on-surface/20 rounded-full z-[60]"></div>
+</div>
+</body></html>

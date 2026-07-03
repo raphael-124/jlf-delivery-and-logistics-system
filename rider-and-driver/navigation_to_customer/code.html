@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>JIT Delivery - Customer Navigation</title>
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@700;800&amp;family=Work+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<!-- Icons -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-container": "#edeeef",
+                        "surface": "#f8f9fa",
+                        "tertiary-fixed-dim": "#88d982",
+                        "tertiary-container": "#00470e",
+                        "secondary-container": "#fc820c",
+                        "on-surface-variant": "#43474f",
+                        "on-background": "#191c1d",
+                        "error": "#ba1a1a",
+                        "primary-fixed": "#d6e3ff",
+                        "inverse-primary": "#a9c7ff",
+                        "tertiary": "#002e06",
+                        "inverse-surface": "#2e3132",
+                        "on-secondary-container": "#5e2c00",
+                        "secondary": "#964900",
+                        "surface-container-lowest": "#ffffff",
+                        "on-surface": "#191c1d",
+                        "surface-variant": "#e1e3e4",
+                        "surface-bright": "#f8f9fa",
+                        "on-secondary-fixed": "#311300",
+                        "on-tertiary-fixed": "#002204",
+                        "secondary-fixed": "#ffdcc6",
+                        "on-primary-fixed": "#001b3d",
+                        "on-tertiary-container": "#69b966",
+                        "on-primary-fixed-variant": "#274776",
+                        "primary-container": "#1a3c6b",
+                        "tertiary-fixed": "#a3f69c",
+                        "on-tertiary-fixed-variant": "#005312",
+                        "outline": "#747780",
+                        "on-secondary": "#ffffff",
+                        "on-secondary-fixed-variant": "#723600",
+                        "on-primary": "#ffffff",
+                        "on-error-container": "#93000a",
+                        "surface-container-highest": "#e1e3e4",
+                        "surface-container-high": "#e7e8e9",
+                        "error-container": "#ffdad6",
+                        "outline-variant": "#c4c6d0",
+                        "background": "#f8f9fa",
+                        "surface-container-low": "#f3f4f5",
+                        "primary": "#002651",
+                        "on-error": "#ffffff",
+                        "secondary-fixed-dim": "#ffb786",
+                        "on-tertiary": "#ffffff",
+                        "surface-tint": "#405f90",
+                        "surface-dim": "#d9dadb",
+                        "primary-fixed-dim": "#a9c7ff",
+                        "on-primary-container": "#89a7dd",
+                        "inverse-on-surface": "#f0f1f2"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Plus Jakarta Sans"],
+                        "display": ["Plus Jakarta Sans"],
+                        "body": ["Work Sans"],
+                        "label": ["Work Sans"]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .map-gradient-overlay {
+            background: linear-gradient(to bottom, rgba(26, 60, 107, 0.4) 0%, rgba(26, 60, 107, 0) 20%, rgba(26, 60, 107, 0) 70%, rgba(26, 60, 107, 0.6) 100%);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface font-body text-on-surface antialiased overflow-hidden">
+<!-- Top Navigation Header (Shared Component: TopAppBar) -->
+<header class="fixed top-0 left-0 w-full z-50 flex justify-between items-center px-6 py-4 bg-primary-container shadow-md">
+<div class="flex items-center gap-4">
+<button class="text-on-primary-container transition-transform active:scale-95">
+<span class="material-symbols-outlined text-2xl">menu</span>
+</button>
+<h1 class="font-headline text-headline-md font-bold tracking-tight text-on-primary-container">JIT Delivery</h1>
+</div>
+<div class="flex items-center gap-2">
+<div class="w-2 h-2 rounded-full bg-tertiary-fixed-dim animate-pulse"></div>
+<span class="font-label text-label-md font-medium text-on-primary-container">ONLINE</span>
+</div>
+</header>
+<!-- Main Navigation Canvas -->
+<main class="relative h-screen w-full">
+<!-- Full Screen Map Integration -->
+<div class="absolute inset-0 z-0 bg-surface-container-high">
+<img class="w-full h-full object-cover filter contrast-[1.1] saturate-[0.8]" data-alt="A detailed aerial satellite map view of Osogbo, Nigeria, showing a dense network of urban streets and intersections. A prominent, glowing blue route line highlights a path through the city infrastructure. The lighting is bright and clear, reflecting a high-noon daylight aesthetic with sharp details of buildings and lush green tropical vegetation scattered between structures, maintaining a premium digital navigation interface look." data-location="Osogbo, Nigeria" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCdgR60b7Yy44nzq6bDUcqCF6tXuSWdp38EwhpIOIeHH5ikHQY2e6RkUyejGV_BQIpvq_zA8tCe3R2For8_Kp4IXki1EM6v2Qy9T5L1lnVe7UnKa5AvlTFtoJz5AcuLwe8lZQd_lM6vzFiTDG2-XeFovs4FgYk3-O2Ce5a45WTTph6gUPS0NKtUCYXCrdEkt6OqhmmQkCV3Gf6oWtOZm6_CtgkRzbhxqEU-T1OttRzAvkK1fhOSZLOM5_FhdUSirw1PSOrL83Yiyhbf"/>
+<div class="absolute inset-0 map-gradient-overlay pointer-events-none"></div>
+</div>
+<!-- Floating Waypoint Indicator (Turn-by-Turn Style) -->
+<div class="absolute top-24 left-6 right-6 z-10">
+<div class="bg-primary-container/90 backdrop-blur-md rounded-xl p-4 flex items-center gap-4 shadow-lg border-l-4 border-secondary-container">
+<div class="bg-secondary-container text-on-secondary-container rounded-lg p-2 flex items-center justify-center">
+<span class="material-symbols-outlined text-3xl">turn_right</span>
+</div>
+<div>
+<p class="font-headline text-headline-sm font-bold text-on-primary text-white">450m</p>
+<p class="font-body text-body-md text-on-primary-container opacity-90">Turn right onto Alekuwodo Road</p>
+</div>
+</div>
+</div>
+<!-- SOS Floating Action Button (Safety Priority) -->
+<div class="absolute right-6 bottom-72 z-10">
+<button class="w-14 h-14 rounded-full bg-error shadow-xl flex items-center justify-center text-white active:scale-90 transition-transform">
+<span class="material-symbols-outlined text-2xl" style="font-variation-settings: 'FILL' 1;">emergency_home</span>
+</button>
+</div>
+<!-- Customer Delivery Card (Primary Action Shell) -->
+<section class="absolute bottom-6 left-6 right-6 z-20">
+<div class="bg-surface-container-lowest rounded-3xl shadow-[0_12px_24px_rgba(26,60,107,0.15)] overflow-hidden">
+<!-- Card Header with Contact Actions -->
+<div class="px-6 py-5 flex items-center justify-between bg-surface-container-low">
+<div class="flex items-center gap-4">
+<div class="relative">
+<img class="w-12 h-12 rounded-full object-cover" data-alt="A professional and friendly portrait of a Nigerian man in his late 20s, smiling warmly. He is outdoors with soft, natural morning light illuminating his face. The background is a blurred urban setting in Osogbo. The photography style is high-end editorial, with a shallow depth of field and vibrant, warm skin tones that fit perfectly into a premium logistics application interface." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAbZi5S9Dr2fjHPjWn0NUvdnIQ_zSCrbkJ72MEoqpYOY3mIaN-blCWn_rgDDphjdfa47gpxaO7NhgIUEbyxvQB15n2tQgq5i3t83Eelbok5-5FkIEdrJdwxp_166vzPeNYKri47wuVz-LhBX4WZ2jXUEncKk9WpatvkSNqNGha9m35m191sUoNhT5F8dUJzJvyg_U0skwgLMRfbfZ4u7DmA0m2P_844ZyAwzBHyZ-Bb_kLTJK2ce2D04HWPFpxduEpNC_3gw2z0kJkA"/>
+<div class="absolute -bottom-1 -right-1 w-4 h-4 bg-tertiary-fixed-dim rounded-full border-2 border-white"></div>
+</div>
+<div>
+<h2 class="font-headline text-title-lg font-bold text-primary">Aremu Babatunde</h2>
+<p class="font-label text-label-md text-on-surface-variant flex items-center gap-1">
+<span class="material-symbols-outlined text-sm">verified</span>
+                                Premium Customer
+                            </p>
+</div>
+</div>
+<div class="flex gap-2">
+<button class="w-12 h-12 rounded-xl bg-primary-container text-on-primary-container flex items-center justify-center transition-colors hover:bg-primary">
+<span class="material-symbols-outlined">chat</span>
+</button>
+<button class="w-12 h-12 rounded-xl bg-primary-container text-on-primary-container flex items-center justify-center transition-colors hover:bg-primary">
+<span class="material-symbols-outlined">call</span>
+</button>
+</div>
+</div>
+<!-- Delivery Details -->
+<div class="p-6">
+<div class="flex justify-between items-start mb-6">
+<div class="space-y-1">
+<p class="font-label text-label-sm uppercase tracking-wider text-on-surface-variant opacity-70">Delivery Address</p>
+<p class="font-headline text-headline-sm font-bold text-primary leading-tight">12, Odi-Olowo St., Osogbo</p>
+</div>
+<div class="text-right">
+<p class="font-label text-label-sm uppercase tracking-wider text-on-surface-variant opacity-70">ETA</p>
+<p class="font-headline text-headline-sm font-bold text-secondary-container">08:42 mins</p>
+</div>
+</div>
+<!-- Visual Progress/Divider alternative -->
+<div class="h-1 w-full bg-surface-container-high rounded-full overflow-hidden mb-8">
+<div class="h-full bg-secondary-container w-3/4 rounded-full"></div>
+</div>
+<!-- Main CTA -->
+<button class="w-full h-[60px] bg-secondary-container text-on-secondary-container font-headline text-title-md font-bold rounded-xl flex items-center justify-center gap-3 transition-transform active:scale-[0.98] shadow-lg shadow-secondary-container/20">
+<span class="material-symbols-outlined">check_circle</span>
+                        ARRIVED AT CUSTOMER
+                    </button>
+</div>
+</div>
+</section>
+</main>
+<!-- Navigation Drawer (Shared Component Logic - Hidden by Default) -->
+<div class="fixed inset-0 z-[60] bg-primary-container/40 backdrop-blur-sm hidden" id="drawer">
+<div class="h-full w-80 bg-surface shadow-2xl flex flex-col p-6 space-y-2">
+<div class="flex items-center gap-4 mb-8">
+<img class="w-16 h-16 rounded-2xl object-cover" data-alt="A portrait of a professional delivery agent named Aremu Babatunde, wearing a clean, branded navy blue polo shirt. He is looking confidently at the camera against a neutral studio background. The lighting is soft and even, highlighting professional trustworthiness. The image is crisp and optimized for a user profile section within a modern, high-end logistics mobile application." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDStA0LMN2OLHJHPZtrbJBL1hWOqSyB04931nPQYxG5-QoxNNpq_f-hr_udzDmuvwlibY-BYOa0d7SdPdvMljRViFIRsX_WKtEmI0XxYZBhp42JsCj8DPKOq5Wv9b8KuYVh5LppUWCifUX-3_UERldffIqwiv7XGEleYPLz_G2quSftxsLG6KoYISGD2c9_b6n6YJxJO8qVgjg6ynKw8G1nNuOycEl7sO6d90V3ol6WI-QM6woMUYOrW9pTCkMLwwPRLDO2VL1CVC8o"/>
+<div>
+<h3 class="font-headline text-title-lg font-bold text-primary">Aremu Babatunde</h3>
+<p class="font-body text-body-sm text-on-surface-variant">ID: #OS-99281</p>
+</div>
+</div>
+<nav class="space-y-1">
+<a class="flex items-center gap-4 p-3 text-on-surface-variant hover:bg-surface-container-high rounded-lg transition-colors" href="#">
+<span class="material-symbols-outlined">motorcycle</span>
+<span class="font-body text-body-lg">Vehicle Info</span>
+</a>
+<a class="flex items-center gap-4 p-3 text-on-surface-variant hover:bg-surface-container-high rounded-lg transition-colors" href="#">
+<span class="material-symbols-outlined">support_agent</span>
+<span class="font-body text-body-lg">Support</span>
+</a>
+<a class="flex items-center gap-4 p-3 text-on-surface-variant hover:bg-surface-container-high rounded-lg transition-colors" href="#">
+<span class="material-symbols-outlined">gavel</span>
+<span class="font-body text-body-lg">Legal</span>
+</a>
+<a class="flex items-center gap-4 p-3 text-on-surface-variant hover:bg-surface-container-high rounded-lg transition-colors" href="#">
+<span class="material-symbols-outlined">security</span>
+<span class="font-body text-body-lg">Safety Tips</span>
+</a>
+<div class="pt-8 mt-auto">
+<a class="flex items-center gap-4 p-3 text-error hover:bg-error-container rounded-lg transition-colors" href="#">
+<span class="material-symbols-outlined">logout</span>
+<span class="font-body text-body-lg font-bold">Logout</span>
+</a>
+</div>
+</nav>
+</div>
+</div>
+<!-- Bottom Navigation (Shared Component: BottomNavBar) -->
+<!-- Note: Following "Linear/Transactional" rule - Nav Bar is suppressed for focused navigation screen -->
+</body></html>

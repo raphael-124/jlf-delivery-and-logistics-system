@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Address Management - JLF Delivery</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Work+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-dim": "#d9dadb",
+                    "surface-container-highest": "#e1e3e4",
+                    "primary-container": "#1a3c6b",
+                    "outline": "#747780",
+                    "on-surface-variant": "#43474f",
+                    "on-primary": "#ffffff",
+                    "on-tertiary-fixed": "#002204",
+                    "secondary-fixed": "#ffdcc6",
+                    "surface-bright": "#f8f9fa",
+                    "on-secondary-fixed": "#311300",
+                    "secondary-container": "#fc820c",
+                    "inverse-primary": "#a9c7ff",
+                    "on-primary-fixed": "#001b3d",
+                    "surface-container-high": "#e7e8e9",
+                    "surface-tint": "#405f90",
+                    "surface-variant": "#e1e3e4",
+                    "on-error-container": "#93000a",
+                    "background": "#f8f9fa",
+                    "tertiary-fixed": "#a3f69c",
+                    "on-secondary-container": "#5e2c00",
+                    "inverse-on-surface": "#f0f1f2",
+                    "tertiary-container": "#00470e",
+                    "on-primary-fixed-variant": "#274776",
+                    "surface": "#f8f9fa",
+                    "secondary": "#964900",
+                    "on-tertiary-container": "#69b966",
+                    "tertiary": "#002e06",
+                    "error": "#ba1a1a",
+                    "on-background": "#191c1d",
+                    "secondary-fixed-dim": "#ffb786",
+                    "on-error": "#ffffff",
+                    "surface-container-low": "#f3f4f5",
+                    "surface-container": "#edeeef",
+                    "on-tertiary-fixed-variant": "#005312",
+                    "error-container": "#ffdad6",
+                    "outline-variant": "#c4c6d0",
+                    "tertiary-fixed-dim": "#88d982",
+                    "primary-fixed": "#d6e3ff",
+                    "on-surface": "#191c1d",
+                    "inverse-surface": "#2e3132",
+                    "on-tertiary": "#ffffff",
+                    "primary-fixed-dim": "#a9c7ff",
+                    "primary": "#002651",
+                    "on-secondary-fixed-variant": "#723600",
+                    "on-secondary": "#ffffff",
+                    "on-primary-container": "#89a7dd",
+                    "surface-container-lowest": "#ffffff"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Plus Jakarta Sans"],
+                    "display": ["Plus Jakarta Sans"],
+                    "body": ["Work Sans"],
+                    "label": ["Work Sans"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .fill-icon {
+            font-variation-settings: 'FILL' 1;
+        }
+        body {
+            font-family: 'Work Sans', sans-serif;
+            background-color: #f8f9fa;
+        }
+        h1, h2, h3 {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-surface min-h-screen pb-24">
+<!-- TopAppBar -->
+<header class="w-full top-0 sticky bg-primary-container dark:bg-primary z-50">
+<div class="flex justify-between items-center px-4 h-16 w-full max-w-7xl mx-auto">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-surface-container-highest flex items-center justify-center overflow-hidden">
+<img alt="user profile picture" class="w-full h-full object-cover" data-alt="A professional high-resolution close-up portrait of a Nigerian delivery professional wearing a clean branded navy blue uniform. The background is a soft-focus urban setting in Osogbo, illuminated by warm, natural golden hour sunlight. The image has a premium, modern editorial photography style with vibrant skin tones and sharp clarity." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCcZIVjGAIrYbBj2CmYCaaEC8CX62Brzqx5cMIoPlg4Yg2PXQMT5vDiiV-pUJg17YGUTN1pzClt_lq0-1Ou-bovNFELQw74ZVIkcJjSCYoXGUinmWOnZtt-eu2qEKodkzEcH0qu9-E51ykXIj-uZsPTUK1ColIcihoxHOCxYhgiQ_564DLoVUqvnfAIRDjyr3vaVGcMLYAx8orlsaObvbPdbebFWjE0hYV4XFTL31p5jQROpQiuDYJlPtRTmmpmXJZu7h6p7VmMM1NV"/>
+</div>
+<h1 class="font-headline font-bold text-xl text-on-primary">JLF Delivery</h1>
+</div>
+<button class="text-on-primary hover:opacity-80 transition-opacity active:scale-95 transition-transform">
+<span class="material-symbols-outlined">notifications</span>
+</button>
+</div>
+</header>
+<main class="max-w-7xl mx-auto px-4 py-8">
+<!-- Main Heading -->
+<div class="mb-8">
+<h2 class="text-display-lg font-extrabold text-primary tracking-tight">My Addresses</h2>
+<p class="text-on-surface-variant font-body mt-1">Manage your delivery locations for faster checkout</p>
+</div>
+<!-- Address List Section - Asymmetric Bento Layout -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+<!-- Home Address Card -->
+<div class="bg-surface-container-lowest p-6 rounded-xl shadow-[0_12px_24px_rgba(26,60,107,0.08)] group hover:bg-primary-container transition-all duration-300">
+<div class="flex justify-between items-start mb-4">
+<div class="p-3 bg-secondary-container rounded-lg text-on-secondary-container">
+<span class="material-symbols-outlined fill-icon" style="font-variation-settings: 'FILL' 1;">home</span>
+</div>
+<span class="text-label-md font-bold text-secondary-container bg-secondary-fixed px-3 py-1 rounded-full">Primary</span>
+</div>
+<h3 class="text-headline-sm font-bold text-primary group-hover:text-on-primary mb-2">Home</h3>
+<p class="text-body-lg text-on-surface-variant group-hover:text-on-primary-container leading-relaxed mb-6">
+                    Plot 12, Heritage Estate Phase 2, Ring Road, Osogbo, Osun State
+                </p>
+<div class="flex items-center gap-4">
+<button class="text-primary font-bold group-hover:text-secondary-container text-sm flex items-center gap-1">
+<span class="material-symbols-outlined text-sm">edit</span> Edit
+                    </button>
+<button class="text-outline font-bold group-hover:text-on-primary-container text-sm flex items-center gap-1">
+<span class="material-symbols-outlined text-sm">delete</span> Remove
+                    </button>
+</div>
+</div>
+<!-- Work Address Card -->
+<div class="bg-surface-container-lowest p-6 rounded-xl shadow-[0_12px_24px_rgba(26,60,107,0.08)] group hover:bg-primary-container transition-all duration-300">
+<div class="flex justify-between items-start mb-4">
+<div class="p-3 bg-surface-container-high rounded-lg text-primary">
+<span class="material-symbols-outlined fill-icon" style="font-variation-settings: 'FILL' 1;">work</span>
+</div>
+</div>
+<h3 class="text-headline-sm font-bold text-primary group-hover:text-on-primary mb-2">Work</h3>
+<p class="text-body-lg text-on-surface-variant group-hover:text-on-primary-container leading-relaxed mb-6">
+                    Innovation Hub, 4th Floor, Ogo-Oluwa Complex, Osogbo
+                </p>
+<div class="flex items-center gap-4">
+<button class="text-primary font-bold group-hover:text-secondary-container text-sm flex items-center gap-1">
+<span class="material-symbols-outlined text-sm">edit</span> Edit
+                    </button>
+<button class="text-outline font-bold group-hover:text-on-primary-container text-sm flex items-center gap-1">
+<span class="material-symbols-outlined text-sm">delete</span> Remove
+                    </button>
+</div>
+</div>
+<!-- Other Address Card -->
+<div class="bg-surface-container-lowest p-6 rounded-xl shadow-[0_12px_24px_rgba(26,60,107,0.08)] group hover:bg-primary-container transition-all duration-300">
+<div class="flex justify-between items-start mb-4">
+<div class="p-3 bg-surface-container-high rounded-lg text-primary">
+<span class="material-symbols-outlined fill-icon" style="font-variation-settings: 'FILL' 1;">location_on</span>
+</div>
+</div>
+<h3 class="text-headline-sm font-bold text-primary group-hover:text-on-primary mb-2">Mom's Place</h3>
+<p class="text-body-lg text-on-surface-variant group-hover:text-on-primary-container leading-relaxed mb-6">
+                    No 45, Ayetoro Street, Near Old Garage, Osogbo
+                </p>
+<div class="flex items-center gap-4">
+<button class="text-primary font-bold group-hover:text-secondary-container text-sm flex items-center gap-1">
+<span class="material-symbols-outlined text-sm">edit</span> Edit
+                    </button>
+<button class="text-outline font-bold group-hover:text-on-primary-container text-sm flex items-center gap-1">
+<span class="material-symbols-outlined text-sm">delete</span> Remove
+                    </button>
+</div>
+</div>
+</div>
+</main>
+<!-- FAB -->
+<button class="fixed bottom-24 right-6 w-16 h-16 bg-secondary-container text-on-secondary-container rounded-xl shadow-[0_12px_24px_rgba(252,130,12,0.3)] flex items-center justify-center active:scale-90 transition-all duration-200 z-[70]">
+<span class="material-symbols-outlined text-3xl">add</span>
+</button>
+<!-- Bottom Sheet (Overlay Mockup) -->
+<div class="fixed inset-0 bg-primary/40 backdrop-blur-sm z-[80] flex flex-col justify-end">
+<div class="bg-surface rounded-t-[2.5rem] w-full max-w-2xl mx-auto h-[795px] overflow-hidden flex flex-col shadow-2xl">
+<!-- Sheet Header -->
+<div class="p-6 flex items-center justify-between">
+<div class="flex items-center gap-4">
+<button class="p-2 hover:bg-surface-container rounded-full">
+<span class="material-symbols-outlined">close</span>
+</button>
+<h2 class="text-headline-md font-bold text-primary">Add New Address</h2>
+</div>
+<button class="text-secondary font-bold">Clear All</button>
+</div>
+<div class="flex-1 overflow-y-auto px-6 pb-24">
+<!-- Map Picker Mockup -->
+<div class="w-full h-64 rounded-2xl overflow-hidden relative mb-8">
+<img alt="Map Location Picker" class="w-full h-full object-cover" data-alt="A detailed digital map interface displaying the street layout of Osogbo, Nigeria. The map uses a premium dark navy and gray aesthetic with thin neon orange highlighting for major roads. A large orange location pin is centered over a suburban residential area, with soft ambient light highlighting the interface elements. Professional UI design aesthetic." data-location="Osogbo" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDx-6Vl56j7otk6plO5qSKKfoQGLnskfYfOuK4eY3osXigTTWeT-pGRZOwKAnMgPJx7azrrGho_ZufC0A7Nqz3-WphV5Vc4k5d21ChfAYR9utC2EdCwKGxrbyPQ9BVlIC846AR-GaOv13J_Y2ROcT0QmA2qGbm_OHYpMZMfWmvDT0CdjN5TNlhsQUPFC5NM9VhxfFQYXR-PhX49gwThiGqbzqICEP_JrcvMtG7Bcd7_m11E8_TpimzRr74OnCLZMRFWTs7JCnmTQIYG"/>
+<div class="absolute inset-0 flex items-center justify-center pointer-events-none">
+<div class="relative">
+<span class="material-symbols-outlined text-secondary-container text-5xl fill-icon" style="font-variation-settings: 'FILL' 1;">location_on</span>
+<div class="absolute -bottom-1 left-1/2 -translate-x-1/2 w-4 h-1 bg-black/20 rounded-full blur-sm"></div>
+</div>
+</div>
+<button class="absolute bottom-4 right-4 bg-surface p-3 rounded-xl shadow-lg flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">my_location</span>
+</button>
+</div>
+<!-- Form Fields -->
+<div class="space-y-6">
+<div class="space-y-2">
+<label class="text-label-md font-bold text-on-surface-variant flex items-center gap-2">
+<span class="material-symbols-outlined text-sm">label</span> Address Label
+                        </label>
+<div class="flex gap-2">
+<button class="px-5 py-2.5 rounded-full bg-secondary-container text-on-secondary-container font-bold text-sm border-2 border-secondary-container">Home</button>
+<button class="px-5 py-2.5 rounded-full bg-surface-container text-primary font-bold text-sm border-2 border-transparent">Work</button>
+<button class="px-5 py-2.5 rounded-full bg-surface-container text-primary font-bold text-sm border-2 border-transparent">Other</button>
+</div>
+</div>
+<div class="space-y-2">
+<label class="text-label-md font-bold text-on-surface-variant">Street Name &amp; Number</label>
+<input class="w-full bg-surface-container-high border-none rounded-xl py-4 px-5 text-primary font-body focus:ring-2 focus:ring-secondary-container transition-all" type="text" value="Plot 12, Heritage Estate Phase 2"/>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<div class="space-y-2">
+<label class="text-label-md font-bold text-on-surface-variant">Area / District</label>
+<input class="w-full bg-surface-container-high border-none rounded-xl py-4 px-5 text-primary font-body focus:ring-2 focus:ring-secondary-container transition-all" type="text" value="Ring Road"/>
+</div>
+<div class="space-y-2">
+<label class="text-label-md font-bold text-on-surface-variant">City</label>
+<input class="w-full bg-surface-container-high border-none rounded-xl py-4 px-5 text-primary font-body focus:ring-2 focus:ring-secondary-container transition-all" type="text" value="Osogbo"/>
+</div>
+</div>
+<div class="space-y-2">
+<label class="text-label-md font-bold text-on-surface-variant">Delivery Note (Optional)</label>
+<textarea class="w-full bg-surface-container-high border-none rounded-xl py-4 px-5 text-primary font-body focus:ring-2 focus:ring-secondary-container transition-all h-24" placeholder="e.g. Blue gate, ring the bell twice"></textarea>
+</div>
+</div>
+</div>
+<!-- Sticky Save Button -->
+<div class="p-6 bg-surface border-t border-outline-variant/10">
+<button class="w-full bg-secondary-container text-on-secondary-container py-5 rounded-xl text-headline-sm font-bold flex items-center justify-center gap-3 active:scale-95 transition-transform shadow-[0_12px_24px_rgba(252,130,12,0.2)]">
+                    Save Address
+                </button>
+</div>
+</div>
+</div>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 w-full flex justify-around items-center px-6 py-3 pb-safe bg-primary-container/90 dark:bg-primary/95 z-50 backdrop-blur-md shadow-[0_-12px_24px_rgba(26,60,107,0.08)]">
+<a class="flex flex-col items-center justify-center text-on-primary-fixed-variant hover:text-secondary-container transition-colors active:scale-90 duration-200" href="#">
+<span class="material-symbols-outlined">home</span>
+<span class="font-label text-label-md">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-primary-fixed-variant hover:text-secondary-container transition-colors active:scale-90 duration-200" href="#">
+<span class="material-symbols-outlined">package_2</span>
+<span class="font-label text-label-md">Orders</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-secondary-container text-on-secondary-container rounded-xl px-4 py-1.5 active:scale-90 duration-200" href="#">
+<span class="material-symbols-outlined fill-icon" style="font-variation-settings: 'FILL' 1;">person</span>
+<span class="font-label text-label-md">Profile</span>
+</a>
+</nav>
+</body></html>

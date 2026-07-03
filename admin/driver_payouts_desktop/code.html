@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Driver Payouts - JLF Logistics Admin</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Work+Sans:wght@300;400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-dim": "#d9dadb",
+                        "secondary-container": "#fc820c",
+                        "inverse-on-surface": "#f0f1f2",
+                        "tertiary-fixed": "#a3f69c",
+                        "surface-container": "#edeeef",
+                        "on-primary-container": "#89a7dd",
+                        "surface-container-low": "#f3f4f5",
+                        "inverse-surface": "#2e3132",
+                        "on-primary-fixed-variant": "#274776",
+                        "on-secondary-fixed-variant": "#723600",
+                        "background": "#f8f9fa",
+                        "surface-tint": "#405f90",
+                        "on-tertiary-fixed": "#002204",
+                        "primary": "#002651",
+                        "on-primary": "#ffffff",
+                        "surface-container-lowest": "#ffffff",
+                        "on-primary-fixed": "#001b3d",
+                        "surface-container-high": "#e7e8e9",
+                        "primary-container": "#1a3c6b",
+                        "on-tertiary-fixed-variant": "#005312",
+                        "on-surface": "#191c1d",
+                        "tertiary-container": "#00470e",
+                        "on-secondary": "#ffffff",
+                        "surface-variant": "#e1e3e4",
+                        "surface-container-highest": "#e1e3e4",
+                        "tertiary": "#002e06",
+                        "primary-fixed": "#d6e3ff",
+                        "on-error-container": "#93000a",
+                        "error": "#ba1a1a",
+                        "tertiary-fixed-dim": "#88d982",
+                        "primary-fixed-dim": "#a9c7ff",
+                        "outline-variant": "#c4c6d0",
+                        "on-secondary-container": "#5e2c00",
+                        "outline": "#747780",
+                        "on-background": "#191c1d",
+                        "secondary-fixed": "#ffdcc6",
+                        "on-secondary-fixed": "#311300"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Plus Jakarta Sans"],
+                        "display": ["Plus Jakarta Sans"],
+                        "body": ["Work Sans"],
+                        "label": ["Work Sans"]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body { font-family: 'Work Sans', sans-serif; }
+        h1, h2, h3, .font-headline { font-family: 'Plus Jakarta Sans', sans-serif; }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+        .glass-panel { backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); }
+    </style>
+</head>
+<body class="bg-background text-on-background min-h-screen">
+<!-- SideNavBar (Authority Source: JSON & Design System) -->
+<aside class="fixed left-0 top-0 h-screen w-64 hidden lg:flex flex-col bg-primary-container shadow-[12px_0_24px_rgba(26,60,107,0.08)] py-6 z-50">
+<div class="px-6 mb-10">
+<h1 class="text-2xl font-headline font-bold text-on-primary">JLF Delivery</h1>
+<p class="text-on-primary-container text-xs opacity-80 uppercase tracking-widest mt-1">Osogbo Logistics Hub</p>
+</div>
+<nav class="flex-1 space-y-2">
+<a class="flex items-center gap-3 text-on-primary-container hover:text-white px-4 py-3 mx-2 hover:bg-primary/50 transition-colors duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="dashboard">dashboard</span>
+<span class="font-label text-label-md">Dashboard</span>
+</a>
+<a class="flex items-center gap-3 text-on-primary-container hover:text-white px-4 py-3 mx-2 hover:bg-primary/50 transition-colors duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="local_shipping">local_shipping</span>
+<span class="font-label text-label-md">Shipments</span>
+</a>
+<a class="flex items-center gap-3 text-on-primary-container hover:text-white px-4 py-3 mx-2 hover:bg-primary/50 transition-colors duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="garage">garage</span>
+<span class="font-label text-label-md">Fleet</span>
+</a>
+<a class="flex items-center gap-3 text-on-primary-container hover:text-white px-4 py-3 mx-2 hover:bg-primary/50 transition-colors duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="person_pin_circle">person_pin_circle</span>
+<span class="font-label text-label-md">Drivers</span>
+</a>
+<!-- Active Navigation State: Finances -->
+<a class="flex items-center gap-3 bg-secondary-container text-on-secondary-container rounded-xl px-4 py-3 mx-2 scale-95 transition-transform duration-150" href="#">
+<span class="material-symbols-outlined" data-icon="payments" style="font-variation-settings: 'FILL' 1;">payments</span>
+<span class="font-label text-label-md font-bold">Finances</span>
+</a>
+<a class="flex items-center gap-3 text-on-primary-container hover:text-white px-4 py-3 mx-2 hover:bg-primary/50 transition-colors duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="settings">settings</span>
+<span class="font-label text-label-md">Settings</span>
+</a>
+</nav>
+<div class="mt-auto px-2 space-y-1">
+<button class="w-full mb-4 flex items-center justify-center gap-2 bg-error text-white rounded-xl py-3 text-sm font-bold shadow-lg">
+<span class="material-symbols-outlined" data-icon="emergency">emergency</span>
+                Emergency SOS
+            </button>
+<a class="flex items-center gap-3 text-on-primary-container hover:text-white px-4 py-2 hover:bg-primary/50 transition-colors duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="contact_support">contact_support</span>
+<span class="text-sm">Support</span>
+</a>
+<a class="flex items-center gap-3 text-on-primary-container hover:text-white px-4 py-2 hover:bg-primary/50 transition-colors duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="logout">logout</span>
+<span class="text-sm">Logout</span>
+</a>
+</div>
+</aside>
+<!-- Main Content Canvas -->
+<main class="lg:pl-64 min-h-screen flex flex-col">
+<!-- TopNavBar (Authority Source: JSON) -->
+<header class="sticky top-0 z-40 flex justify-between items-center w-full px-6 py-4 bg-surface-container-low">
+<div class="flex items-center gap-4">
+<span class="text-xl font-headline font-black text-primary">JLF Logistics Admin</span>
+</div>
+<div class="flex items-center gap-6">
+<div class="hidden md:flex items-center bg-surface-container-high px-4 py-2 rounded-full min-w-[300px]">
+<span class="material-symbols-outlined text-outline mr-2" data-icon="search">search</span>
+<input class="bg-transparent border-none focus:ring-0 text-sm w-full font-body" placeholder="Search payout records..." type="text"/>
+</div>
+<div class="flex items-center gap-4">
+<button class="text-on-surface-variant hover:text-secondary transition-colors relative">
+<span class="material-symbols-outlined" data-icon="notifications">notifications</span>
+<span class="absolute top-0 right-0 w-2 h-2 bg-secondary-container rounded-full border-2 border-surface-container-low"></span>
+</button>
+<button class="text-on-surface-variant hover:text-secondary transition-colors">
+<span class="material-symbols-outlined" data-icon="help_outline">help_outline</span>
+</button>
+<div class="h-10 w-10 rounded-full overflow-hidden border-2 border-primary">
+<img alt="Admin" data-alt="A professional portrait of a West African logistics administrator with a warm and focused expression. He is wearing a modern business-casual outfit against a soft-focus office background that glows with natural Nigerian sunlight. The lighting is bright and high-key, emphasizing a reliable and authoritative atmosphere consistent with the deep navy and orange brand palette." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD9PwSg8gPZrtgmKpGeeekwl7m7cAUTqXwIbmK66VSTgggtGoCqdvXZsCdvFa4YsF4zTnSvNTKJEawKK04nLQrPDW9PIvx7BD0gnS6HS3ihS6g2Fr0o3BwKVnR5Lsjl-B9rIR9tk35GMDmRZh8DXzRZ3dSE-KzFUJaoP4kt5GJ9tf3WPpH0WWQzrNT6ZMHY-QwGokzQMoJF7jUthIvEnd1eAam0BbT-xKug5YWaFmcBg2oEtt-Zip1qYHELqDI6p3aRngIAJh4tA03K"/>
+</div>
+</div>
+</div>
+</header>
+<!-- Page Content -->
+<div class="p-6 lg:p-10 max-w-[1440px] mx-auto w-full flex-1">
+<div class="flex flex-col md:flex-row md:items-end justify-between mb-8 gap-4">
+<div>
+<h2 class="text-headline-md font-headline font-bold text-primary mb-1">Payouts to Drivers</h2>
+<p class="text-on-surface-variant text-body-lg">Manage weekly earnings and settlement batches for the Osogbo fleet.</p>
+</div>
+<div class="flex gap-3">
+<button class="flex items-center gap-2 border-2 border-primary text-primary px-6 py-3 rounded-xl font-bold hover:bg-primary hover:text-white transition-all">
+<span class="material-symbols-outlined" data-icon="history">history</span>
+                        Payout History
+                    </button>
+<button class="flex items-center gap-2 bg-secondary-container text-on-secondary-container px-8 py-3 rounded-xl font-bold shadow-lg hover:scale-105 transition-all">
+<span class="material-symbols-outlined" data-icon="check_circle" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+                        Bulk Approve All
+                    </button>
+</div>
+</div>
+<!-- Summary Banner (Bento Style) -->
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-6 mb-10">
+<div class="lg:col-span-2 relative overflow-hidden bg-primary-container rounded-xl p-8 text-white shadow-xl flex justify-between items-center group">
+<div class="relative z-10">
+<span class="text-on-primary-container text-sm font-label uppercase tracking-widest">Total Pending Owed</span>
+<h3 class="text-4xl md:text-5xl font-headline font-extrabold mt-2 tracking-tight">₦4,280,500.00</h3>
+<div class="flex items-center gap-4 mt-6">
+<div class="flex items-center gap-1 text-on-tertiary-container bg-tertiary-container/30 px-3 py-1 rounded-full text-sm">
+<span class="material-symbols-outlined text-sm" data-icon="trending_up">trending_up</span>
+                                12.5% vs last week
+                            </div>
+<span class="text-on-primary-container text-sm">284 Drivers Pending</span>
+</div>
+</div>
+<div class="absolute -right-10 -bottom-10 opacity-10 group-hover:scale-110 transition-transform duration-700">
+<span class="material-symbols-outlined text-[200px]" data-icon="payments">payments</span>
+</div>
+</div>
+<div class="bg-surface-container-lowest rounded-xl p-8 border-l-4 border-secondary-container shadow-[12px_12px_24px_rgba(26,60,107,0.04)]">
+<span class="text-on-surface-variant text-sm font-label uppercase tracking-widest">Next Auto-Payout</span>
+<h4 class="text-2xl font-headline font-bold text-primary mt-2">Friday, 18:00</h4>
+<p class="text-on-surface-variant mt-4 text-sm font-body leading-relaxed">System is set to auto-process all approved earnings in 2 days, 4 hours.</p>
+<button class="text-secondary font-bold text-sm mt-6 flex items-center gap-1 hover:underline">
+                        Modify Schedule <span class="material-symbols-outlined text-sm" data-icon="arrow_forward">arrow_forward</span>
+</button>
+</div>
+</div>
+<!-- Drivers Table (Authority Source: Content Needs) -->
+<div class="bg-surface-container-lowest rounded-xl shadow-[12px_12px_24px_rgba(26,60,107,0.06)] overflow-hidden">
+<div class="px-8 py-6 border-b-4 border-background flex justify-between items-center bg-white">
+<h3 class="text-xl font-headline font-bold text-primary">Pending Settlements</h3>
+<div class="flex gap-4">
+<button class="flex items-center gap-2 text-on-surface-variant hover:text-primary transition-colors font-bold text-sm">
+<span class="material-symbols-outlined" data-icon="filter_list">filter_list</span>
+                            Filter
+                        </button>
+<button class="flex items-center gap-2 text-on-surface-variant hover:text-primary transition-colors font-bold text-sm">
+<span class="material-symbols-outlined" data-icon="download">download</span>
+                            Export
+                        </button>
+</div>
+</div>
+<div class="overflow-x-auto">
+<table class="w-full text-left border-collapse">
+<thead>
+<tr class="bg-surface-container-low text-on-surface-variant font-label text-xs uppercase tracking-widest">
+<th class="px-8 py-4">Driver</th>
+<th class="px-6 py-4">Bank</th>
+<th class="px-6 py-4 text-center">Account Number</th>
+<th class="px-6 py-4 text-right">Amount</th>
+<th class="px-6 py-4 text-center">Status</th>
+<th class="px-8 py-4 text-right">Actions</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-surface-container text-body-lg">
+<!-- Driver Row 1 -->
+<tr class="hover:bg-surface-container-low transition-colors group">
+<td class="px-8 py-6">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-full bg-primary-fixed flex items-center justify-center text-primary font-bold">OO</div>
+<div>
+<p class="font-bold text-primary">Olumide Owolabi</p>
+<p class="text-xs text-on-surface-variant">ID: DRV-9021</p>
+</div>
+</div>
+</td>
+<td class="px-6 py-6">
+<span class="font-medium text-on-surface">GTBank</span>
+</td>
+<td class="px-6 py-6 text-center font-mono text-sm tracking-wider">0124458992</td>
+<td class="px-6 py-6 text-right font-bold text-primary">₦84,200.00</td>
+<td class="px-6 py-6 text-center">
+<span class="bg-secondary-container/10 text-on-secondary-container px-3 py-1 rounded-full text-xs font-bold border border-secondary-container/20">Pending Approval</span>
+</td>
+<td class="px-8 py-6 text-right">
+<div class="flex items-center justify-end gap-2 opacity-0 group-hover:opacity-100 transition-opacity">
+<button class="p-2 text-on-surface-variant hover:text-error transition-colors" title="Manual Override">
+<span class="material-symbols-outlined" data-icon="edit_note">edit_note</span>
+</button>
+<button class="p-2 bg-primary text-white rounded-lg hover:bg-secondary-container transition-colors shadow-sm">
+<span class="material-symbols-outlined" data-icon="check" style="font-variation-settings: 'wght' 700;">check</span>
+</button>
+</div>
+</td>
+</tr>
+<!-- Driver Row 2 (Zebra Striping via Designer Intent) -->
+<tr class="bg-surface-container-low/30 hover:bg-surface-container-low transition-colors group">
+<td class="px-8 py-6">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-full bg-on-tertiary-fixed-variant flex items-center justify-center text-white font-bold">AA</div>
+<div>
+<p class="font-bold text-primary">Ayo Adeyemi</p>
+<p class="text-xs text-on-surface-variant">ID: DRV-8834</p>
+</div>
+</div>
+</td>
+<td class="px-6 py-6 text-on-surface">Zenith Bank</td>
+<td class="px-6 py-6 text-center font-mono text-sm tracking-wider">2039948210</td>
+<td class="px-6 py-6 text-right font-bold text-primary">₦126,000.00</td>
+<td class="px-6 py-6 text-center">
+<span class="bg-error/10 text-error px-3 py-1 rounded-full text-xs font-bold border border-error/20">Action Required</span>
+</td>
+<td class="px-8 py-6 text-right">
+<div class="flex items-center justify-end gap-2 opacity-0 group-hover:opacity-100 transition-opacity">
+<button class="p-2 text-on-surface-variant hover:text-error transition-colors">
+<span class="material-symbols-outlined" data-icon="edit_note">edit_note</span>
+</button>
+<button class="p-2 bg-primary text-white rounded-lg hover:bg-secondary-container transition-colors shadow-sm">
+<span class="material-symbols-outlined" data-icon="check" style="font-variation-settings: 'wght' 700;">check</span>
+</button>
+</div>
+</td>
+</tr>
+<!-- Driver Row 3 -->
+<tr class="hover:bg-surface-container-low transition-colors group">
+<td class="px-8 py-6">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-full bg-secondary-fixed text-on-secondary-fixed flex items-center justify-center font-bold">BI</div>
+<div>
+<p class="font-bold text-primary">Blessing Ibrahim</p>
+<p class="text-xs text-on-surface-variant">ID: DRV-1102</p>
+</div>
+</div>
+</td>
+<td class="px-6 py-6 text-on-surface">Access Bank</td>
+<td class="px-6 py-6 text-center font-mono text-sm tracking-wider">0032991004</td>
+<td class="px-6 py-6 text-right font-bold text-primary">₦52,750.00</td>
+<td class="px-6 py-6 text-center">
+<span class="bg-secondary-container/10 text-on-secondary-container px-3 py-1 rounded-full text-xs font-bold border border-secondary-container/20">Pending Approval</span>
+</td>
+<td class="px-8 py-6 text-right">
+<div class="flex items-center justify-end gap-2 opacity-0 group-hover:opacity-100 transition-opacity">
+<button class="p-2 text-on-surface-variant hover:text-error transition-colors">
+<span class="material-symbols-outlined" data-icon="edit_note">edit_note</span>
+</button>
+<button class="p-2 bg-primary text-white rounded-lg hover:bg-secondary-container transition-colors shadow-sm">
+<span class="material-symbols-outlined" data-icon="check" style="font-variation-settings: 'wght' 700;">check</span>
+</button>
+</div>
+</td>
+</tr>
+<!-- Driver Row 4 -->
+<tr class="bg-surface-container-low/30 hover:bg-surface-container-low transition-colors group">
+<td class="px-8 py-6">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-full bg-primary text-white flex items-center justify-center font-bold">FS</div>
+<div>
+<p class="font-bold text-primary">Fatima Sani</p>
+<p class="text-xs text-on-surface-variant">ID: DRV-4491</p>
+</div>
+</div>
+</td>
+<td class="px-6 py-6 text-on-surface">UBA</td>
+<td class="px-6 py-6 text-center font-mono text-sm tracking-wider">1023349001</td>
+<td class="px-6 py-6 text-right font-bold text-primary">₦210,000.00</td>
+<td class="px-6 py-6 text-center">
+<span class="bg-secondary-container/10 text-on-secondary-container px-3 py-1 rounded-full text-xs font-bold border border-secondary-container/20">Pending Approval</span>
+</td>
+<td class="px-8 py-6 text-right">
+<div class="flex items-center justify-end gap-2 opacity-0 group-hover:opacity-100 transition-opacity">
+<button class="p-2 text-on-surface-variant hover:text-error transition-colors">
+<span class="material-symbols-outlined" data-icon="edit_note">edit_note</span>
+</button>
+<button class="p-2 bg-primary text-white rounded-lg hover:bg-secondary-container transition-colors shadow-sm">
+<span class="material-symbols-outlined" data-icon="check" style="font-variation-settings: 'wght' 700;">check</span>
+</button>
+</div>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="px-8 py-6 bg-surface-container-low text-on-surface-variant flex justify-between items-center text-sm">
+<p>Showing 1-4 of 284 pending payments</p>
+<div class="flex gap-2">
+<button class="w-10 h-10 flex items-center justify-center rounded-lg border-2 border-outline-variant hover:bg-white transition-all">
+<span class="material-symbols-outlined" data-icon="chevron_left">chevron_left</span>
+</button>
+<button class="w-10 h-10 flex items-center justify-center rounded-lg bg-primary text-white font-bold">1</button>
+<button class="w-10 h-10 flex items-center justify-center rounded-lg border-2 border-outline-variant hover:bg-white transition-all">2</button>
+<button class="w-10 h-10 flex items-center justify-center rounded-lg border-2 border-outline-variant hover:bg-white transition-all">3</button>
+<button class="w-10 h-10 flex items-center justify-center rounded-lg border-2 border-outline-variant hover:bg-white transition-all">
+<span class="material-symbols-outlined" data-icon="chevron_right">chevron_right</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Asymmetric Utility Section -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8 mt-12">
+<div class="bg-white p-8 rounded-xl shadow-lg border-t-8 border-primary">
+<h4 class="text-xl font-headline font-bold text-primary flex items-center gap-2 mb-4">
+<span class="material-symbols-outlined text-secondary" data-icon="account_balance">account_balance</span>
+                        Manual Batch Override
+                    </h4>
+<p class="text-on-surface-variant text-body-lg mb-6 leading-relaxed">Need to pause the entire payout cycle or trigger an emergency early disbursement? Use the manual controls below.</p>
+<div class="flex gap-4">
+<button class="flex-1 bg-surface-container-highest text-primary font-bold py-3 rounded-xl hover:bg-error/10 hover:text-error transition-all">
+                            Pause All Processing
+                        </button>
+<button class="flex-1 border-2 border-secondary text-secondary font-bold py-3 rounded-xl hover:bg-secondary hover:text-white transition-all">
+                            Instant Disbursement
+                        </button>
+</div>
+</div>
+<div class="relative rounded-xl overflow-hidden shadow-2xl group cursor-pointer">
+<img alt="Finance Tracking" class="absolute inset-0 w-full h-full object-cover group-hover:scale-110 transition-transform duration-1000" data-alt="A professional workspace featuring high-end logistics planning charts and a sleek digital tablet displaying financial performance data. The scene is illuminated with golden afternoon sunlight streaming through a large window, creating a mood of successful growth and precision. The aesthetic is clean and modern, highlighting the sophisticated navy and orange color accents of the logistics firm." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBQGoMrJqk5D83Jupde32c21Tis07lVgqoLVg5HaH9kkpc_hws44ScEfuUXGkQnVncXW3oJbpBH_KKg5EHpFx3ta-f8JGde_l9ZSPSO5s2zn_x6TcxMgEVAwao_EXkknYcAfkGvtKpwj4PvP-c1r09qxoOis3wUKQtXvdtv4VCMED-VoDGSxi9HVbIqj-9GQU-YSQ9XNGqAAeT_qHCztFwMKfLVeiecMzcu-GpXcRYumDtgU0rNvcTy4qfgQ0Z-pbLOGzvcMP5Q3qN2"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/90 via-primary/40 to-transparent p-8 flex flex-col justify-end">
+<h4 class="text-2xl font-headline font-bold text-white mb-2">View Financial Report</h4>
+<p class="text-on-primary-container text-body-lg max-w-xs">Download detailed driver performance and commission breakdowns for Q3.</p>
+<div class="mt-4 flex items-center gap-2 text-secondary-container font-bold">
+                            Open Dashboard <span class="material-symbols-outlined" data-icon="north_east">north_east</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Footer Area -->
+<footer class="p-8 text-on-surface-variant text-sm border-t border-surface-container-high bg-white">
+<div class="max-w-[1440px] mx-auto flex flex-col md:flex-row justify-between items-center gap-4">
+<p>© 2024 JLF Logistics Hub • Osogbo, Nigeria</p>
+<div class="flex gap-8">
+<a class="hover:text-primary" href="#">System Health: <span class="text-on-tertiary-container font-bold">Active</span></a>
+<a class="hover:text-primary" href="#">Privacy Protocol</a>
+<a class="hover:text-primary" href="#">Admin Logs</a>
+</div>
+</div>
+</footer>
+</main>
+<!-- BottomNavBar (Authority Source: JSON) - Hidden on Web as per design rules -->
+<nav class="fixed bottom-0 w-full lg:hidden z-50 rounded-t-xl bg-primary-container/90 backdrop-blur-xl shadow-2xl flex justify-around items-center px-4 py-3">
+<a class="flex flex-col items-center justify-center text-on-primary-container p-2" href="#">
+<span class="material-symbols-outlined" data-icon="home">home</span>
+<span class="text-label-md font-label mt-1">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-primary-container p-2" href="#">
+<span class="material-symbols-outlined" data-icon="package_2">package_2</span>
+<span class="text-label-md font-label mt-1">Orders</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-secondary-container text-on-secondary-container rounded-xl p-2 scale-90 transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="map" style="font-variation-settings: 'FILL' 1;">map</span>
+<span class="text-label-md font-label mt-1">Map</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-primary-container p-2" href="#">
+<span class="material-symbols-outlined" data-icon="menu">menu</span>
+<span class="text-label-md font-label mt-1">Menu</span>
+</a>
+</nav>
+</body></html>

@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&amp;family=Work+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-dim": "#d9dadb",
+                    "surface-container-highest": "#e1e3e4",
+                    "primary-container": "#1a3c6b",
+                    "outline": "#747780",
+                    "on-surface-variant": "#43474f",
+                    "on-primary": "#ffffff",
+                    "on-tertiary-fixed": "#002204",
+                    "secondary-fixed": "#ffdcc6",
+                    "surface-bright": "#f8f9fa",
+                    "on-secondary-fixed": "#311300",
+                    "secondary-container": "#fc820c",
+                    "inverse-primary": "#a9c7ff",
+                    "on-primary-fixed": "#001b3d",
+                    "surface-container-high": "#e7e8e9",
+                    "surface-tint": "#405f90",
+                    "surface-variant": "#e1e3e4",
+                    "on-error-container": "#93000a",
+                    "background": "#f8f9fa",
+                    "tertiary-fixed": "#a3f69c",
+                    "on-secondary-container": "#5e2c00",
+                    "inverse-on-surface": "#f0f1f2",
+                    "tertiary-container": "#00470e",
+                    "on-primary-fixed-variant": "#274776",
+                    "surface": "#f8f9fa",
+                    "secondary": "#964900",
+                    "on-tertiary-container": "#69b966",
+                    "tertiary": "#002e06",
+                    "error": "#ba1a1a",
+                    "on-background": "#191c1d",
+                    "secondary-fixed-dim": "#ffb786",
+                    "on-error": "#ffffff",
+                    "surface-container-low": "#f3f4f5",
+                    "surface-container": "#edeeef",
+                    "on-tertiary-fixed-variant": "#005312",
+                    "error-container": "#ffdad6",
+                    "outline-variant": "#c4c6d0",
+                    "tertiary-fixed-dim": "#88d982",
+                    "primary-fixed": "#d6e3ff",
+                    "on-surface": "#191c1d",
+                    "inverse-surface": "#2e3132",
+                    "on-tertiary": "#ffffff",
+                    "primary-fixed-dim": "#a9c7ff",
+                    "primary": "#002651",
+                    "on-secondary-fixed-variant": "#723600",
+                    "on-secondary": "#ffffff",
+                    "on-primary-container": "#89a7dd",
+                    "surface-container-lowest": "#ffffff"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Plus Jakarta Sans"],
+                    "display": ["Plus Jakarta Sans"],
+                    "body": ["Work Sans"],
+                    "label": ["Work Sans"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body { font-family: 'Work Sans', sans-serif; }
+        h1, h2, h3 { font-family: 'Plus Jakarta Sans', sans-serif; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface min-h-screen pb-40">
+<!-- TopAppBar from JSON -->
+<header class="w-full top-0 sticky bg-primary-container dark:bg-primary z-50 flex justify-between items-center px-4 h-16 w-full">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full overflow-hidden bg-surface-container-high active:scale-95 transition-transform">
+<img alt="user profile picture" class="w-full h-full object-cover" data-alt="A professional close-up portrait of a young Nigerian man with a friendly expression, captured in soft, natural morning light. The background is a blurred urban setting with hints of modern architecture and warm tones, reflecting a premium and trustworthy service atmosphere. The lighting is bright and high-contrast, aligning with a sophisticated light-mode UI design." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC50T-1tsq3gCv4igm3EOstGZvEKJURyz2u89uSMuXLQ_buvGXMsjjh3ZgEcmhY5Zp_OUSv32Zk1Ys5lUOzCXgzKvtsZbBdGe2KSGRu8wpGeiVZuxruFWQaRMnTyPS57ipF4Qy-Ecge0dDvsfU1oPNQeuCSuTBkdcfEVSTw1EABnMxUYRMDuHyDiTKLAQgQ0ab-igkD9z-OaF0bI6pI1yPf23t-ZJCKw5MnBdYh3ll5JTD91YSSlyfRslnlImuX6q8rGje3-HYOaYw1"/>
+</div>
+<span class="font-headline font-bold text-xl text-on-primary">JLF Delivery</span>
+</div>
+<button class="text-on-primary dark:text-on-primary hover:opacity-80 transition-opacity active:scale-95 transition-transform">
+<span class="material-symbols-outlined" data-icon="notifications">notifications</span>
+</button>
+</header>
+<main class="max-w-2xl mx-auto px-4 py-8">
+<!-- Title Section -->
+<div class="mb-8">
+<h1 class="text-3xl font-extrabold tracking-tight text-primary">Your Cart</h1>
+<p class="text-on-surface-variant font-medium mt-1">Check your items before processing payment</p>
+</div>
+<!-- Cart Items List (The "No Divider" Mandate) -->
+<section class="space-y-4">
+<!-- Item 1 -->
+<div class="bg-surface-container-lowest p-5 rounded-xl flex gap-4 shadow-[0_12px_24px_rgba(26,60,107,0.04)] items-center">
+<div class="w-24 h-24 rounded-lg overflow-hidden flex-shrink-0 bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="A vibrant, delicious wood-fired pizza with fresh basil leaves, melting mozzarella, and rich red tomato sauce, presented on a rustic wooden board. The lighting is warm and directional, emphasizing the texture of the crust and the steam rising from the pizza. The visual style is premium editorial food photography with high clarity." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAKVKZZ51p7KCMW3sxi4MKhbKXuTNqY-xDer_U7EHK2NkY_vlSBJbO6KVQXzur643TxcSIGVhde9hUpYPGNVAS4xqlsre23BNFjq5HMH1WxKSkWGhxs0QiYVheuDKHaEcElOborNlSzBoIrNvn-ChJxhj654VfAbzHXgZEWxJWAYhm7LNpmlTa5erNguvlfKj-Fe3G8r3V_TfiEZOq_8HxUvcvUcPYHEvh7M9lsBpAZ-E_qFWmP2TxM4VHvC_Cyz1sZNs22CfLzfpfE"/>
+</div>
+<div class="flex-grow">
+<div class="flex justify-between items-start">
+<h3 class="font-bold text-lg text-primary leading-tight">Margherita Special</h3>
+<button class="text-error hover:opacity-70 transition-opacity">
+<span class="material-symbols-outlined" data-icon="delete">delete</span>
+</button>
+</div>
+<p class="text-label-md text-on-surface-variant mb-3">Extra Cheese, Spicy Pepperoni</p>
+<div class="flex justify-between items-center">
+<span class="text-xl font-bold text-primary">₦5,400</span>
+<div class="flex items-center gap-4 bg-surface-container-low px-3 py-2 rounded-lg">
+<button class="w-8 h-8 flex items-center justify-center bg-surface-container-highest rounded-full text-primary hover:bg-surface-dim transition-colors">
+<span class="material-symbols-outlined text-[18px]" data-icon="remove">remove</span>
+</button>
+<span class="font-bold text-primary">2</span>
+<button class="w-8 h-8 flex items-center justify-center bg-primary text-on-primary rounded-full hover:opacity-90 transition-opacity">
+<span class="material-symbols-outlined text-[18px]" data-icon="add">add</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Item 2 -->
+<div class="bg-surface-container-lowest p-5 rounded-xl flex gap-4 shadow-[0_12px_24px_rgba(26,60,107,0.04)] items-center">
+<div class="w-24 h-24 rounded-lg overflow-hidden flex-shrink-0 bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="A refreshing, tall glass of sparkling tropical fruit punch with layers of citrus orange and deep red berries, garnished with a sprig of mint and a lime slice. The glass has condensation droplets on the outside, suggesting it is ice-cold. Shot against a bright, airy background in a sophisticated, minimalist cafe setting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBtqVaqTtsEmCBX2m-6xZvzt6S6Ccp2D2SDZgD7TD6bLr3P0vD-k4UlQG7PPM50N6c4aE1r-ddg9WyFrIkIZYklIS7nXtnwJ5HPKmVD8lVfqix4NaivgiZjGg4joVpVUp0OGiui6--vzWXTzcFOT2lRpX3gKqIf_AsRPY_UBIHI-USJPVnOGtaQoRbOkvOpaQcdgXH4Dm2Eu6-3BPVXvuiJcxECmNxt1cdespOemcY1jqODV25-QYUoBi5jjLAnf8G3FV6MJ3x7rojA"/>
+</div>
+<div class="flex-grow">
+<div class="flex justify-between items-start">
+<h3 class="font-bold text-lg text-primary leading-tight">Tropical Sunset Fizz</h3>
+<button class="text-error hover:opacity-70 transition-opacity">
+<span class="material-symbols-outlined" data-icon="delete">delete</span>
+</button>
+</div>
+<p class="text-label-md text-on-surface-variant mb-3">Large, Low Ice</p>
+<div class="flex justify-between items-center">
+<span class="text-xl font-bold text-primary">₦2,100</span>
+<div class="flex items-center gap-4 bg-surface-container-low px-3 py-2 rounded-lg">
+<button class="w-8 h-8 flex items-center justify-center bg-surface-container-highest rounded-full text-primary hover:bg-surface-dim transition-colors">
+<span class="material-symbols-outlined text-[18px]" data-icon="remove">remove</span>
+</button>
+<span class="font-bold text-primary">1</span>
+<button class="w-8 h-8 flex items-center justify-center bg-primary text-on-primary rounded-full hover:opacity-90 transition-opacity">
+<span class="material-symbols-outlined text-[18px]" data-icon="add">add</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Financial Breakdown -->
+<section class="mt-12 bg-surface-container-low p-6 rounded-xl space-y-4">
+<div class="flex justify-between items-center">
+<span class="text-on-surface-variant font-medium">Subtotal</span>
+<span class="font-bold text-primary">₦12,900</span>
+</div>
+<div class="flex justify-between items-center">
+<span class="text-on-surface-variant font-medium">Delivery Fee</span>
+<span class="font-bold text-primary">₦800</span>
+</div>
+<div class="flex justify-between items-center text-on-tertiary-fixed-variant">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[20px]" data-icon="loyalty">loyalty</span>
+<span class="font-medium">Promo Discount (JULY20)</span>
+</div>
+<span class="font-bold">-₦1,500</span>
+</div>
+<!-- Tonal divider (4px gap/shift instead of line) -->
+<div class="h-[2px] bg-outline-variant/20 my-2"></div>
+<div class="flex justify-between items-center">
+<span class="text-xl font-extrabold text-primary">Total Amount</span>
+<span class="text-2xl font-black text-primary">₦12,200</span>
+</div>
+</section>
+<!-- Promo Code Input -->
+<div class="mt-6 flex gap-3">
+<div class="relative flex-grow">
+<input class="w-full bg-surface-container-highest border-none rounded-xl h-14 px-5 text-on-surface placeholder:text-on-surface-variant focus:ring-2 focus:ring-secondary transition-all" placeholder="Promo code" type="text"/>
+</div>
+<button class="px-6 h-14 bg-primary text-on-primary font-bold rounded-xl hover:bg-primary-container transition-colors active:scale-95">Apply</button>
+</div>
+</main>
+<!-- Bottom Action Bar (Transactional Suppression of Nav) -->
+<div class="fixed bottom-0 left-0 right-0 p-6 bg-surface-container-lowest/80 backdrop-blur-xl z-[60] shadow-[0_-12px_24px_rgba(26,60,107,0.08)]">
+<div class="max-w-2xl mx-auto flex flex-col gap-4">
+<!-- Safety Disclaimer -->
+<div class="flex items-center gap-2 justify-center text-on-secondary-fixed-variant">
+<span class="material-symbols-outlined text-[16px]" data-icon="shield" style="font-variation-settings: 'FILL' 1;">shield</span>
+<span class="text-xs font-bold uppercase tracking-widest">Secure Checkout via Paystack</span>
+</div>
+<button class="w-full h-16 bg-secondary-container text-on-secondary-container font-extrabold text-lg rounded-xl flex items-center justify-center gap-3 active:scale-95 transition-all duration-200">
+                Proceed to Checkout
+                <span class="material-symbols-outlined" data-icon="arrow_forward">arrow_forward</span>
+</button>
+</div>
+</div>
+</body></html>

@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Urban Pulse - Pending Applications</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Work+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-dim": "#d9dadb",
+                    "secondary-container": "#fc820c",
+                    "inverse-on-surface": "#f0f1f2",
+                    "tertiary-fixed": "#a3f69c",
+                    "surface-container": "#edeeef",
+                    "on-primary-container": "#89a7dd",
+                    "surface-container-low": "#f3f4f5",
+                    "inverse-surface": "#2e3132",
+                    "on-primary-fixed-variant": "#274776",
+                    "on-secondary-fixed-variant": "#723600",
+                    "background": "#f8f9fa",
+                    "surface-tint": "#405f90",
+                    "on-tertiary-fixed": "#002204",
+                    "primary": "#002651",
+                    "on-primary": "#ffffff",
+                    "surface-container-lowest": "#ffffff",
+                    "on-primary-fixed": "#001b3d",
+                    "surface-container-high": "#e7e8e9",
+                    "primary-container": "#1a3c6b",
+                    "on-tertiary-fixed-variant": "#005312",
+                    "on-surface": "#191c1d",
+                    "tertiary-container": "#00470e",
+                    "secondary": "#964900",
+                    "on-tertiary-container": "#69b966",
+                    "on-surface-variant": "#43474f",
+                    "on-error": "#ffffff",
+                    "surface": "#f8f9fa",
+                    "inverse-primary": "#a9c7ff",
+                    "error-container": "#ffdad6",
+                    "on-tertiary": "#ffffff",
+                    "surface-bright": "#f8f9fa",
+                    "secondary-fixed-dim": "#ffb786",
+                    "on-secondary": "#ffffff",
+                    "surface-variant": "#e1e3e4",
+                    "surface-container-highest": "#e1e3e4",
+                    "tertiary": "#002e06",
+                    "primary-fixed": "#d6e3ff",
+                    "on-error-container": "#93000a",
+                    "error": "#ba1a1a",
+                    "tertiary-fixed-dim": "#88d982",
+                    "primary-fixed-dim": "#a9c7ff",
+                    "outline-variant": "#c4c6d0",
+                    "on-secondary-container": "#5e2c00",
+                    "outline": "#747780",
+                    "on-background": "#191c1d",
+                    "secondary-fixed": "#ffdcc6",
+                    "on-secondary-fixed": "#311300"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Plus Jakarta Sans"],
+                    "display": ["Plus Jakarta Sans"],
+                    "body": ["Work Sans"],
+                    "label": ["Work Sans"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body { font-family: 'Work Sans', sans-serif; }
+        h1, h2, h3 { font-family: 'Plus Jakarta Sans', sans-serif; }
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface-dim flex justify-center items-center min-h-screen">
+<!-- iPhone 14 Pro Frame Wrapper -->
+<div class="relative w-[393px] h-[852px] bg-background rounded-[3.5rem] shadow-[0_0_0_12px_#111,0_0_0_14px_#333] overflow-hidden border-[8px] border-black">
+<!-- Top Status Bar Mock -->
+<div class="absolute top-0 w-full h-12 flex justify-between items-center px-8 z-[60]">
+<span class="text-white text-sm font-bold">9:41</span>
+<div class="flex gap-1">
+<span class="material-symbols-outlined text-white text-xs">signal_cellular_4_bar</span>
+<span class="material-symbols-outlined text-white text-xs">wifi</span>
+<span class="material-symbols-outlined text-white text-xs">battery_full</span>
+</div>
+</div>
+<!-- Dynamic Notch Area -->
+<div class="absolute top-2 left-1/2 -translate-x-1/2 w-32 h-8 bg-black rounded-full z-[60]"></div>
+<!-- TopAppBar Shared Component -->
+<header class="fixed top-0 w-[377px] z-50 flex justify-between items-center px-6 h-16 bg-[#002651] dark:bg-slate-950 shadow-[0_12px_24px_rgba(26,60,107,0.08)]">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-white cursor-pointer">menu</span>
+<h1 class="text-xl font-bold tracking-tight text-white">Urban Pulse</h1>
+</div>
+<div class="w-10 h-10 rounded-full bg-primary-container border-2 border-secondary-container overflow-hidden">
+<img alt="Admin" class="w-full h-full object-cover" data-alt="A professional headshot of a middle-aged administrative professional with a confident smile. He is wearing a sharp, dark business suit against a neutral, high-key studio background that matches the clean light-mode aesthetic of the application. The lighting is soft and even, highlighting premium details." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB7z0iWZjB17giczv34CYQWeG85sCqpyEviPCNvGyfk3Re4BRsPlfVP9GKbGVid8hLHsKLJZDtEKRLl_1e-nsv2T1YdBnSMJVzJmZZNAQKqmVZqi9UaXtelB42zZiodG9gL9zEa1ukffe-p1E6uhTxmP08lKzWRdlgrNpmye1DnRtdpDoY1uypbCAM5zSfgMRVyYCinN2T92t5vs4a4TS2qFiRnSVTvJvP2KvbNaoQNsLNHqImsauGqUHDWV4zRgnnj3-ZyMZvnNRgw"/>
+</div>
+</header>
+<!-- Main Content Canvas -->
+<main class="h-full w-full pt-20 pb-24 overflow-y-auto no-scrollbar bg-background">
+<!-- Page Header Section -->
+<section class="px-6 py-4">
+<div class="flex justify-between items-end mb-6">
+<div>
+<p class="text-secondary font-semibold label-md uppercase tracking-wider mb-1">Queue Management</p>
+<h2 class="text-3xl font-extrabold text-primary leading-tight">Pending<br/>Applications</h2>
+</div>
+<div class="bg-primary-container text-white px-4 py-2 rounded-xl flex items-center gap-2">
+<span class="text-2xl font-bold">12</span>
+<span class="text-xs uppercase font-medium opacity-70">Total</span>
+</div>
+</div>
+<!-- Quick Filters Asymmetric Layout -->
+<div class="flex gap-2 mb-8">
+<button class="bg-secondary-container text-on-secondary-container px-4 py-2 rounded-full font-bold text-sm shadow-lg shadow-secondary-container/20">All</button>
+<button class="bg-white text-primary border border-outline-variant/30 px-4 py-2 rounded-full font-medium text-sm">Background Check</button>
+<button class="bg-white text-primary border border-outline-variant/30 px-4 py-2 rounded-full font-medium text-sm">Verification</button>
+</div>
+<!-- Applications List -->
+<div class="space-y-4">
+<!-- Applicant Card 1 (In Review) -->
+<div class="group bg-surface-container-lowest p-5 rounded-3xl transition-all duration-300 hover:shadow-[0_12px_24px_rgba(26,60,107,0.08)] relative overflow-hidden">
+<div class="absolute top-0 right-0 w-24 h-24 bg-secondary-container/5 rounded-bl-[4rem] -mr-4 -mt-4 transition-transform group-hover:scale-110"></div>
+<div class="flex items-start gap-4">
+<div class="relative">
+<img alt="Applicant" class="w-14 h-14 rounded-2xl object-cover" data-alt="Close-up portrait of a young West African woman with a bright, professional smile, looking directly at the camera. She has a minimalist and clean aesthetic suitable for a high-end delivery app profile. The background is a soft, blurred urban environment with warm, sunny lighting and navy blue accents." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDEbYZIf9DjY0ClNnN42hEgydtz7_Qi9oq2CT5Sreax7JrGkmAYXpIDX_j3HLpvRTxM9dedJPsmUIh9Gkm2MB_57AjwvDUPkH2Ed9G_XZ8UYoheKOKUe8ULEQ5iq0C0gl7GXbY5I3ZGufCsTUzfgU405mQ4AfL0xybYHA6NWinJ1jwgwifo-_OA3LcaSv73sdEhhANsqDJW6VExVOTJAfcB0AvjVqIXsg2DyKnjiV0m7ZODSZUGhdherhonK6g1rUhA_6BcoovTXahV"/>
+<div class="absolute -bottom-1 -right-1 w-6 h-6 bg-secondary-container rounded-full flex items-center justify-center border-2 border-white">
+<span class="material-symbols-outlined text-[14px] text-white" style="font-variation-settings: 'FILL' 1;">verified_user</span>
+</div>
+</div>
+<div class="flex-1">
+<h3 class="text-primary font-bold text-lg">Amara Okafor</h3>
+<p class="text-outline text-sm mb-3">Lagos Island Hub • 2h ago</p>
+<div class="flex items-center gap-2">
+<span class="px-3 py-1 bg-surface-container-high text-primary text-xs font-bold rounded-lg flex items-center gap-1">
+<span class="material-symbols-outlined text-xs">history</span>
+                                        Under Review
+                                    </span>
+</div>
+</div>
+<button class="w-10 h-10 rounded-xl bg-surface-container flex items-center justify-center text-primary hover:bg-primary hover:text-white transition-colors">
+<span class="material-symbols-outlined">chevron_right</span>
+</button>
+</div>
+</div>
+<!-- Applicant Card 2 (Action Needed) -->
+<div class="group bg-surface-container-lowest p-5 rounded-3xl transition-all duration-300 hover:shadow-[0_12px_24px_rgba(26,60,107,0.08)] relative overflow-hidden border-l-4 border-secondary-container">
+<div class="flex items-start gap-4">
+<div class="relative">
+<img alt="Applicant" class="w-14 h-14 rounded-2xl object-cover" data-alt="A portrait of a confident Nigerian man in his late 20s, wearing a clean, modern white polo shirt. He stands against a vibrant orange and navy blue abstract background that reflects the Urban Kineticism design system. The lighting is bright and high-contrast, symbolizing reliability and speed for a driver application profile." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBx2GHR9B-X5xoB-mpUAqbwE__6OLXbly6kVbNzFOr4z3KcDK7Y0J7iOUqOu7owF0tt5oBzlosn3AUhVBfhxpL-n0BUWBhvYGitypve4u-bngAMcg_cNxPwCfkkS9bTmxp4C2avcwmeiFJUGbdLhfuefRo6IB2OkzSaZQ66rg0zqds-Pp9qyQQ7wZqzjlHivYcWkpCjiiYP00FqwyFCQ2VXoNv-OglpxL96SMW_TlLwz2rrBCTUQ_Ml0RtRL9hoSwW1AC91CdaO1342"/>
+<div class="absolute -bottom-1 -right-1 w-6 h-6 bg-error rounded-full flex items-center justify-center border-2 border-white">
+<span class="material-symbols-outlined text-[14px] text-white" style="font-variation-settings: 'FILL' 1;">error</span>
+</div>
+</div>
+<div class="flex-1">
+<h3 class="text-primary font-bold text-lg">Bamidele Segun</h3>
+<p class="text-outline text-sm mb-3">Ikeja Main Hub • 5h ago</p>
+<div class="flex items-center gap-2">
+<span class="px-3 py-1 bg-error-container text-on-error-container text-xs font-bold rounded-lg flex items-center gap-1">
+<span class="material-symbols-outlined text-xs">gpp_maybe</span>
+                                        Manual Review
+                                    </span>
+</div>
+</div>
+<button class="w-10 h-10 rounded-xl bg-secondary-container text-white flex items-center justify-center shadow-lg shadow-secondary-container/20">
+<span class="material-symbols-outlined">priority_high</span>
+</button>
+</div>
+</div>
+<!-- Applicant Card 3 (New) -->
+<div class="group bg-surface-container-lowest p-5 rounded-3xl transition-all duration-300 hover:shadow-[0_12px_24px_rgba(26,60,107,0.08)] relative overflow-hidden">
+<div class="flex items-start gap-4">
+<div class="relative">
+<img alt="Applicant" class="w-14 h-14 rounded-2xl object-cover" data-alt="A studio portrait of a friendly young woman with natural hair, posing against a light grey background. She is wearing a modern teal top that contrasts beautifully with her skin tone. The lighting is soft and professional, capturing a clear and trustworthy image for a delivery service application, maintaining a sophisticated localism vibe." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB7eT6GJm3yzS105H-0T3LoNn1iUFqd6qChyTHEWKIDNIOjqPX9huLoU8RGYzDi7HqTdj0KIkHdTyX-MOsfB1r3S39zl7dnwFMeV5-zQ4mUB-KzQfjS2rvTX8zgnShJAeQHq7j9jiC4aWp-yCS2TXuFTpSx4Q1Xejj2eTBi-LlW0M5s2Zzo_tRgw_xfdR0Fui6l9VLEHyHLtEARJ2zavsfIOSxyA0f87KwHB30up_-7dUCiI1wkYX9QqkaAhyqXYN-BJKlrdpiawKsu"/>
+<div class="absolute -bottom-1 -right-1 w-6 h-6 bg-surface-container-high rounded-full flex items-center justify-center border-2 border-white">
+<span class="material-symbols-outlined text-[14px] text-outline" style="font-variation-settings: 'FILL' 1;">new_releases</span>
+</div>
+</div>
+<div class="flex-1">
+<h3 class="text-primary font-bold text-lg">Chidi Nwosu</h3>
+<p class="text-outline text-sm mb-3">Surulere Hub • 1d ago</p>
+<div class="flex items-center gap-2">
+<span class="px-3 py-1 bg-surface-container-high text-primary text-xs font-bold rounded-lg flex items-center gap-1">
+<span class="material-symbols-outlined text-xs">fiber_new</span>
+                                        Pending
+                                    </span>
+</div>
+</div>
+<button class="w-10 h-10 rounded-xl bg-surface-container flex items-center justify-center text-primary hover:bg-primary hover:text-white transition-colors">
+<span class="material-symbols-outlined">chevron_right</span>
+</button>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Bottom Sheet Review Flow Overlay (Multi-step simulation) -->
+<div class="fixed inset-0 z-[100] bg-primary/40 backdrop-blur-sm flex items-end">
+<div class="w-[377px] bg-white rounded-t-[2.5rem] shadow-[0_-12px_40px_rgba(0,0,0,0.2)] pt-2 pb-10 px-6 transform transition-transform">
+<!-- Bottom Sheet Handle -->
+<div class="w-12 h-1.5 bg-surface-container-highest rounded-full mx-auto mt-2 mb-6"></div>
+<!-- Review Step Header -->
+<div class="flex justify-between items-center mb-6">
+<div>
+<span class="text-secondary font-bold text-xs uppercase tracking-tighter">Step 2 of 3</span>
+<h3 class="text-2xl font-black text-primary">Verify Credentials</h3>
+</div>
+<button class="w-10 h-10 rounded-full bg-surface-container-low flex items-center justify-center">
+<span class="material-symbols-outlined text-primary">close</span>
+</button>
+</div>
+<!-- Review Content (License & Identity) -->
+<div class="space-y-6 mb-8">
+<div class="bg-surface-container-low rounded-2xl p-4">
+<div class="flex justify-between items-center mb-3">
+<span class="text-xs font-bold text-outline uppercase">Driver's License</span>
+<span class="text-xs font-bold text-on-tertiary-container bg-tertiary-fixed px-2 py-0.5 rounded">MATCHED</span>
+</div>
+<div class="aspect-video w-full rounded-xl overflow-hidden mb-3 border-2 border-dashed border-outline-variant/50">
+<img alt="License" class="w-full h-full object-cover grayscale opacity-80" data-alt="A clear, professional photograph of a generic identification card resting on a dark navy surface. The card features a clear photo, text fields, and holographic security marks. The lighting is directed and dramatic, highlighting the texture and authenticity of the document in a way that feels premium and secure for a background check interface." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDb0wp7mFVWJnG9_9Om8wR2vfS1LGdcCWJ3Ss0JMnv4U-pmNUlbFXOIIX-hKoAx2lub4Dc3i0pnNB1nz8Ils8th3LjxUvr-kHdLM3KM9hznzn7nbeyQsa5ZPd30L7eNyAp6IyouA26YXYZeLSF1o5FAw42Sx4VAbJKegUY6sV_UQPZriKOxf9LTP-u9m9TfGdeJMJYtYh2sxMiLlqvCgaY7nV9Bh7bV4mpinl4naJACSk507rI9WAKYq_n7CzD0iS8E4qYTannVAVlR"/>
+</div>
+<div class="flex items-center gap-3">
+<div class="w-2 h-2 rounded-full bg-secondary-container"></div>
+<span class="text-sm font-semibold text-primary">DL No: LAG-92041-A</span>
+</div>
+</div>
+<div class="flex gap-4">
+<div class="flex-1 bg-surface-container-low rounded-2xl p-4">
+<span class="text-[10px] font-bold text-outline uppercase block mb-1">Face Match</span>
+<div class="flex items-center gap-2">
+<span class="text-lg font-bold text-primary">98%</span>
+<span class="material-symbols-outlined text-on-tertiary-container" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+</div>
+</div>
+<div class="flex-1 bg-surface-container-low rounded-2xl p-4">
+<span class="text-[10px] font-bold text-outline uppercase block mb-1">Expiry Date</span>
+<div class="flex items-center gap-2">
+<span class="text-sm font-bold text-primary">12 Oct 2026</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Actions -->
+<div class="flex gap-3">
+<button class="flex-1 bg-surface-container-low text-primary font-bold py-4 rounded-2xl transition-all active:scale-95">Flag Issue</button>
+<button class="flex-[2] bg-secondary-container text-on-secondary-container font-bold py-4 rounded-2xl shadow-xl shadow-secondary-container/20 transition-all active:scale-95 flex items-center justify-center gap-2">
+                        Next Step
+                        <span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+<!-- NavigationDrawer (Suppressed for transactional view, but shell rules apply) -->
+<!-- BottomNavBar Shared Component -->
+<nav class="fixed bottom-0 w-[377px] z-50 flex justify-around items-center px-4 pb-4 pt-2 bg-[#1A3C6B]/90 dark:bg-slate-900/90 backdrop-blur-xl rounded-t-[2rem] shadow-[0_-8px_20px_rgba(0,0,0,0.1)]">
+<a class="flex flex-col items-center justify-center text-white/70 px-5 py-2 hover:text-white transition-all" href="#">
+<span class="material-symbols-outlined">explore</span>
+<span class="text-[11px] font-semibold font-label">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-white/70 px-5 py-2 hover:text-white transition-all" href="#">
+<span class="material-symbols-outlined">receipt_long</span>
+<span class="text-[11px] font-semibold font-label">Orders</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-[#FC820C] text-[#002651] rounded-2xl px-5 py-2 scale-90 duration-200" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">payments</span>
+<span class="text-[11px] font-semibold font-label">Earnings</span>
+</a>
+<a class="flex flex-col items-center justify-center text-white/70 px-5 py-2 hover:text-white transition-all" href="#">
+<span class="material-symbols-outlined">person</span>
+<span class="text-[11px] font-semibold font-label">Profile</span>
+</a>
+</nav>
+<!-- Home Indicator -->
+<div class="absolute bottom-1.5 left-1/2 -translate-x-1/2 w-32 h-1.5 bg-white/30 rounded-full z-[60]"></div>
+</div>
+</body></html>

@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>JLF Delivery - Store Details</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Work+Sans:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-dim": "#d9dadb",
+                        "surface-container-highest": "#e1e3e4",
+                        "primary-container": "#1a3c6b",
+                        "outline": "#747780",
+                        "on-surface-variant": "#43474f",
+                        "on-primary": "#ffffff",
+                        "on-tertiary-fixed": "#002204",
+                        "secondary-fixed": "#ffdcc6",
+                        "surface-bright": "#f8f9fa",
+                        "on-secondary-fixed": "#311300",
+                        "secondary-container": "#fc820c",
+                        "inverse-primary": "#a9c7ff",
+                        "on-primary-fixed": "#001b3d",
+                        "surface-container-high": "#e7e8e9",
+                        "surface-tint": "#405f90",
+                        "surface-variant": "#e1e3e4",
+                        "on-error-container": "#93000a",
+                        "background": "#f8f9fa",
+                        "tertiary-fixed": "#a3f69c",
+                        "on-secondary-container": "#5e2c00",
+                        "inverse-on-surface": "#f0f1f2",
+                        "tertiary-container": "#00470e",
+                        "on-primary-fixed-variant": "#274776",
+                        "surface": "#f8f9fa",
+                        "secondary": "#964900",
+                        "on-tertiary-container": "#69b966",
+                        "tertiary": "#002e06",
+                        "error": "#ba1a1a",
+                        "on-background": "#191c1d",
+                        "secondary-fixed-dim": "#ffb786",
+                        "on-error": "#ffffff",
+                        "surface-container-low": "#f3f4f5",
+                        "surface-container": "#edeeef",
+                        "on-tertiary-fixed-variant": "#005312",
+                        "error-container": "#ffdad6",
+                        "outline-variant": "#c4c6d0",
+                        "tertiary-fixed-dim": "#88d982",
+                        "primary-fixed": "#d6e3ff",
+                        "on-surface": "#191c1d",
+                        "inverse-surface": "#2e3132",
+                        "on-tertiary": "#ffffff",
+                        "primary-fixed-dim": "#a9c7ff",
+                        "primary": "#002651",
+                        "on-secondary-fixed-variant": "#723600",
+                        "on-secondary": "#ffffff",
+                        "on-primary-container": "#89a7dd",
+                        "surface-container-lowest": "#ffffff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Plus Jakarta Sans"],
+                        "display": ["Plus Jakarta Sans"],
+                        "body": ["Work Sans"],
+                        "label": ["Work Sans"]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            display: inline-block;
+            vertical-align: middle;
+        }
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-surface font-body selection:bg-secondary-container/30">
+<!-- Top Navigation Shell (Contextual: Task-Focused) -->
+<nav class="sticky top-0 w-full z-50 bg-primary-container h-16 flex justify-between items-center px-4">
+<div class="flex items-center gap-4">
+<button class="w-10 h-10 flex items-center justify-center rounded-full bg-surface-container-lowest/10 text-on-primary hover:opacity-80 transition-opacity active:scale-95 transition-transform">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<span class="font-headline font-bold text-xl text-on-primary">JLF Delivery</span>
+</div>
+<div class="flex items-center gap-2">
+<button class="w-10 h-10 flex items-center justify-center rounded-full bg-surface-container-lowest/10 text-on-primary hover:opacity-80 transition-opacity active:scale-95 transition-transform">
+<span class="material-symbols-outlined">favorite</span>
+</button>
+<button class="w-10 h-10 flex items-center justify-center rounded-full bg-surface-container-lowest/10 text-on-primary hover:opacity-80 transition-opacity active:scale-95 transition-transform">
+<span class="material-symbols-outlined">share</span>
+</button>
+</div>
+</nav>
+<main class="pb-32">
+<!-- Hero Section -->
+<section class="relative h-64 w-full">
+<img class="w-full h-full object-cover" data-alt="A vibrant, cinematic shot of a modern Nigerian restaurant kitchen where steam rises from gourmet traditional dishes. The lighting is warm and dramatic, highlighting deep navy and rich orange tones in the decor. High-end food styling showcases locally sourced ingredients with professional editorial photography precision, emphasizing a luxurious and sophisticated dining atmosphere." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAqzTlzrHqmvEyjRap20E7OaMhTb1vcNrcfRQE9NXjCmVORJ8bK3HVtaAOYMm8U7NYotTUsUaTvFcrn91gwuwPTahPNb-gcKNPAmxd8dOZh9OscQi4AbIrrEXSjJYAUHoZSkwh8eQuJ6uvNqexLaY9tKCLmOY5ULRjX6gqpwCs7JPFanCKHcjS6jspnB5WpYDkNeiEJXFZhdfae1H0zo9wNrEOLmOMho_LNQIs2EojtrwFwjJKsC9kiG76-w30qR3RGVuC7Cj_e1Y-b"/>
+<div class="absolute inset-0 bg-gradient-to-t from-background via-transparent to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-6 w-full">
+<div class="inline-flex items-center gap-2 px-3 py-1 bg-secondary-container rounded-full text-on-secondary-container font-bold mb-3 shadow-lg">
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">stars</span>
+<span class="text-label-md font-label uppercase tracking-wider">Top Rated</span>
+</div>
+<h1 class="font-display font-extrabold text-3xl text-primary tracking-tight">Osun Kitchen &amp; Grill</h1>
+</div>
+</section>
+<!-- Store Meta Badges -->
+<section class="px-6 flex flex-wrap gap-3 mb-8">
+<div class="flex items-center gap-2 bg-surface-container-low px-4 py-2 rounded-xl">
+<span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-label font-bold text-primary">4.8 (500+)</span>
+</div>
+<div class="flex items-center gap-2 bg-surface-container-low px-4 py-2 rounded-xl">
+<span class="material-symbols-outlined text-secondary">schedule</span>
+<span class="font-label font-bold text-primary">25-35 min</span>
+</div>
+<div class="flex items-center gap-2 bg-surface-container-low px-4 py-2 rounded-xl">
+<span class="material-symbols-outlined text-secondary">delivery_dining</span>
+<span class="font-label font-bold text-primary">₦850.00</span>
+</div>
+</section>
+<!-- Menu Tabs -->
+<nav class="sticky top-16 bg-background z-40 px-6 overflow-x-auto no-scrollbar py-2">
+<ul class="flex gap-4 border-b-0">
+<li class="shrink-0">
+<a class="px-6 py-2.5 bg-primary text-on-primary rounded-full font-bold text-label-md inline-block" href="#popular">Popular</a>
+</li>
+<li class="shrink-0">
+<a class="px-6 py-2.5 bg-surface-container text-on-surface-variant rounded-full font-bold text-label-md inline-block hover:bg-surface-container-high transition-colors" href="#swallow">Swallow Items</a>
+</li>
+<li class="shrink-0">
+<a class="px-6 py-2.5 bg-surface-container text-on-surface-variant rounded-full font-bold text-label-md inline-block hover:bg-surface-container-high transition-colors" href="#rice">Rice Dishes</a>
+</li>
+<li class="shrink-0">
+<a class="px-6 py-2.5 bg-surface-container text-on-surface-variant rounded-full font-bold text-label-md inline-block hover:bg-surface-container-high transition-colors" href="#drinks">Chilled Drinks</a>
+</li>
+</ul>
+</nav>
+<!-- Item List (Bento-inspired Grid) -->
+<section class="px-6 mt-8 space-y-6">
+<h2 class="font-headline font-bold text-xl text-primary flex items-center gap-2">
+<span class="w-2 h-8 bg-secondary-container rounded-full"></span>
+                Popular Items
+            </h2>
+<!-- Menu Item 1 -->
+<div class="group relative bg-surface-container-lowest rounded-xl p-4 flex gap-4 transition-all hover:shadow-[0_12px_24px_rgba(26,60,107,0.08)] active:scale-[0.98]">
+<div class="w-24 h-24 rounded-xl overflow-hidden shrink-0">
+<img class="w-full h-full object-cover" data-alt="A professional top-down food photography shot of a steaming plate of Jollof rice garnished with fried plantains and charcoal-grilled chicken. The scene is set on a dark navy textured background with subtle orange fabric accents. Soft cinematic side lighting emphasizes the rich textures and deep colors of the West African cuisine, maintaining a sophisticated and appetizing aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDequoRLhjG0njs67HCrZffFuwFon6pr5LxuCzEdVJeoHYVez8QtNer-WQpCqzmAUWc7ou1AJZxKO-eXSTVZZ_YsJEsbIQr8iizs730RkMEZzJXORqWIUNTknRfX0OEjQ4NZPNa-zERDxI2J8hZU-bJnePIv0J33Wfs-v3MuiCGYFuzyFJK3lKQsEE9FDdrpoWVn4v9q6lBd48_c80vGc5-TGN9sahG4Sfg4zIK8NOu06flqWnqSLcfq2-FRzJL_1f1qLjyJXSiQ9ta"/>
+</div>
+<div class="flex-1 flex flex-col justify-between">
+<div>
+<h3 class="font-headline font-bold text-primary">Signature Jollof Rice</h3>
+<p class="text-on-surface-variant text-body-sm line-clamp-2 mt-1">Authentic firewood smoked jollof rice served with spicy grilled chicken and plantain.</p>
+</div>
+<div class="flex items-center justify-between mt-2">
+<span class="font-headline font-extrabold text-primary text-lg">₦4,500.00</span>
+<button class="w-10 h-10 bg-secondary-container text-on-secondary-container rounded-xl flex items-center justify-center active:scale-90 transition-all">
+<span class="material-symbols-outlined">add</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Menu Item 2 -->
+<div class="group relative bg-surface-container-lowest rounded-xl p-4 flex gap-4 transition-all hover:shadow-[0_12px_24px_rgba(26,60,107,0.08)] active:scale-[0.98]">
+<div class="w-24 h-24 rounded-xl overflow-hidden shrink-0">
+<img class="w-full h-full object-cover" data-alt="A gourmet close-up of a rich Pounded Yam and Egusi soup bowl, with visible textures of crushed melon seeds and vibrant green vegetables. The lighting is bright and modern, casting soft shadows on a minimalist white stone surface. The styling is contemporary African editorial, utilizing a clean layout with deep navy and orange visual cues to suggest luxury and authenticity." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDYxPjDmh4iiyxg_yJQyYaIntClrhwycN8CIsXY4zjr_qPeAclyCvTcef-2fTarM_IKs6k2tuU9XwY9DuQU2kNdDmITmy9S6xWgzRUvjVaJ-DWt904fb7I69xYFWySkDbEqy2N6UpZofRBVJDbV7Pfj_XOj3A2j-aDr0tD6rsimgrDYdsMgwwtHW7PQeD7mPQOWV0M1eH0-9qFLNsQ0PkCUJsqTVXY-RoARyOgS9__R5tn5RSgbqUD6WATWFB7eeSCzAHbJB55o3bYn"/>
+</div>
+<div class="flex-1 flex flex-col justify-between">
+<div>
+<h3 class="font-headline font-bold text-primary">Special Egusi Soup</h3>
+<p class="text-on-surface-variant text-body-sm line-clamp-2 mt-1">Rich melon seed soup with choice of goat meat or stockfish. Served with soft pounded yam.</p>
+</div>
+<div class="flex items-center justify-between mt-2">
+<span class="font-headline font-extrabold text-primary text-lg">₦5,200.00</span>
+<button class="w-10 h-10 bg-secondary-container text-on-secondary-container rounded-xl flex items-center justify-center active:scale-90 transition-all">
+<span class="material-symbols-outlined">add</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Menu Item 3 -->
+<div class="group relative bg-surface-container-lowest rounded-xl p-4 flex gap-4 transition-all hover:shadow-[0_12px_24px_rgba(26,60,107,0.08)] active:scale-[0.98]">
+<div class="w-24 h-24 rounded-xl overflow-hidden shrink-0">
+<img class="w-full h-full object-cover" data-alt="Gourmet spicy peppered snails served on a bed of fresh greens and sliced onions. The lighting is moody and dramatic with high contrast, highlighting the glossy textures of the dish. The background is a deep navy blue, consistent with a premium and authoritative brand identity. The shot is captured with a shallow depth of field to focus on the intricate food details." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBQCrpZQyUz4XM-JudPZ68bXidi0UL1aZl5J0KUtku408pXFmLQGXIL-nV6I1_0NP-soZGaIkhM8Xw5qIvxLOi6bHEu5xYEYwy-K3oIbnPfAGER-KEUErHknxsMh7kGtR_rIcGgnIVWVWfMGYZc7cvr7mDVgAB-JXmZqZe2B2nKCedDxZJdVJdXZV8QdPolVlXuKJRk47JVUrchQ3mObV3V2mkzaqy8aYqWj267k8RnaTpGzrbmWoFqqQKhmKFt9kudoyW6A-9Xlkl8"/>
+</div>
+<div class="flex-1 flex flex-col justify-between">
+<div>
+<h3 class="font-headline font-bold text-primary">Peppered Snails</h3>
+<p class="text-on-surface-variant text-body-sm line-clamp-2 mt-1">Large forest snails slow-cooked in a spicy habanero and onion sauce.</p>
+</div>
+<div class="flex items-center justify-between mt-2">
+<span class="font-headline font-extrabold text-primary text-lg">₦6,800.00</span>
+<div class="flex items-center gap-3 bg-surface-container px-2 py-1 rounded-xl">
+<button class="text-primary font-bold"><span class="material-symbols-outlined text-sm">remove</span></button>
+<span class="font-bold text-primary">1</span>
+<button class="text-primary font-bold"><span class="material-symbols-outlined text-sm">add</span></button>
+</div>
+</div>
+</div>
+</div>
+<!-- Menu Item 4 -->
+<div class="group relative bg-surface-container-lowest rounded-xl p-4 flex gap-4 transition-all hover:shadow-[0_12px_24px_rgba(26,60,107,0.08)] active:scale-[0.98]">
+<div class="w-24 h-24 rounded-xl overflow-hidden shrink-0">
+<img class="w-full h-full object-cover" data-alt="A refreshing, ice-cold hibiscus tea mocktail (Zobo) in a crystalline tall glass with mint leaves and a slice of orange. The setting is bright and sunny, mimicking high-glare Nigerian sunlight. The background is a clean, minimalist white surface that makes the deep red of the drink pop. The overall aesthetic is fresh, high-end, and extremely clear." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA6-JlBlU3zFGXP5BYN1C_gY4HdOTZL5esKvT5h-tjtpKQ9y2Wpgsy44Mz_Kx7QXyVPrOwJTia-UhV-Yt_3iHmDXa5izgAKopuNRM9RCbVeq4W1CWvOJPMMiZAAuNJQBI8qU-wIaKP9zsXudbSwvY7ZUwuJewONm9jd2UMg-RvGhzLIarE-gYzeyuKZcy07QOc5sPtTeAfbhpYt_SStLPKnFrm4_1ONiZjAWTXaroda96CT4AXhtFWy_EeQ64VefHpQDhLn3X7qqp0i"/>
+</div>
+<div class="flex-1 flex flex-col justify-between">
+<div>
+<h3 class="font-headline font-bold text-primary">Artisanal Zobo</h3>
+<p class="text-on-surface-variant text-body-sm line-clamp-2 mt-1">Chilled hibiscus tea infused with ginger, cloves, and natural honey.</p>
+</div>
+<div class="flex items-center justify-between mt-2">
+<span class="font-headline font-extrabold text-primary text-lg">₦1,200.00</span>
+<button class="w-10 h-10 bg-secondary-container text-on-secondary-container rounded-xl flex items-center justify-center active:scale-90 transition-all">
+<span class="material-symbols-outlined">add</span>
+</button>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Sticky Cart Bar (CRITICAL SHELL COMPONENT) -->
+<div class="fixed bottom-0 w-full z-50 p-6 pointer-events-none">
+<div class="max-w-md mx-auto pointer-events-auto">
+<button class="w-full bg-primary-container/95 backdrop-blur-md rounded-2xl h-16 px-6 flex items-center justify-between shadow-[0_-12px_24px_rgba(26,60,107,0.2)] active:scale-95 transition-transform">
+<div class="flex items-center gap-4">
+<div class="relative">
+<span class="material-symbols-outlined text-on-primary text-2xl">shopping_cart</span>
+<span class="absolute -top-2 -right-2 bg-secondary-container text-on-secondary-container text-[10px] font-bold w-5 h-5 rounded-full flex items-center justify-center">1</span>
+</div>
+<div class="text-left">
+<p class="text-on-primary-container text-label-md font-bold uppercase tracking-widest leading-none">View Cart</p>
+<p class="text-on-primary font-headline font-extrabold text-lg">₦6,800.00</p>
+</div>
+</div>
+<div class="flex items-center gap-2 text-on-primary">
+<span class="font-bold">Checkout</span>
+<span class="material-symbols-outlined">chevron_right</span>
+</div>
+</button>
+</div>
+</div>
+</body></html>

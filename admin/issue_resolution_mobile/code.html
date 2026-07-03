@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Flagged Orders | Urban Pulse Admin</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@700;800&amp;family=Work+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-background": "#191c1d",
+                        "outline-variant": "#c4c6d0",
+                        "inverse-primary": "#a9c7ff",
+                        "on-surface-variant": "#43474f",
+                        "tertiary": "#002e06",
+                        "inverse-surface": "#2e3132",
+                        "secondary-fixed-dim": "#ffb786",
+                        "on-error": "#ffffff",
+                        "surface-variant": "#e1e3e4",
+                        "secondary-container": "#fc820c",
+                        "surface-tint": "#405f90",
+                        "tertiary-fixed-dim": "#88d982",
+                        "primary-container": "#1a3c6b",
+                        "on-tertiary-fixed": "#002204",
+                        "on-secondary": "#ffffff",
+                        "primary-fixed": "#d6e3ff",
+                        "tertiary-fixed": "#a3f69c",
+                        "on-error-container": "#93000a",
+                        "secondary-fixed": "#ffdcc6",
+                        "inverse-on-surface": "#f0f1f2",
+                        "surface-bright": "#f8f9fa",
+                        "on-primary-fixed": "#001b3d",
+                        "on-primary-container": "#89a7dd",
+                        "primary": "#002651",
+                        "error": "#ba1a1a",
+                        "on-tertiary-container": "#69b966",
+                        "error-container": "#ffdad6",
+                        "surface": "#f8f9fa",
+                        "on-tertiary": "#ffffff",
+                        "tertiary-container": "#00470e",
+                        "surface-container-high": "#e7e8e9",
+                        "on-secondary-fixed": "#311300",
+                        "on-primary-fixed-variant": "#274776",
+                        "on-primary": "#ffffff",
+                        "surface-container-highest": "#e1e3e4",
+                        "on-secondary-container": "#5e2c00",
+                        "primary-fixed-dim": "#a9c7ff",
+                        "surface-dim": "#d9dadb",
+                        "surface-container-low": "#f3f4f5",
+                        "background": "#f8f9fa",
+                        "surface-container-lowest": "#ffffff",
+                        "on-tertiary-fixed-variant": "#005312",
+                        "on-surface": "#191c1d",
+                        "outline": "#747780",
+                        "on-secondary-fixed-variant": "#723600",
+                        "surface-container": "#edeeef",
+                        "secondary": "#964900"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Plus Jakarta Sans"],
+                        "display": ["Plus Jakarta Sans"],
+                        "body": ["Work Sans"],
+                        "label": ["Work Sans"]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body { font-family: 'Work Sans', sans-serif; }
+        h1, h2, h3 { font-family: 'Plus Jakarta Sans', sans-serif; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-background min-h-screen pb-32">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 flex justify-between items-center px-6 h-16 bg-[#002651] dark:bg-slate-950 text-white shadow-[0_12px_24px_rgba(26,60,107,0.08)]">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-white">menu</span>
+<span class="text-xl font-bold tracking-tight text-white">Urban Pulse</span>
+</div>
+<div class="w-8 h-8 rounded-full overflow-hidden border border-white/20">
+<img alt="User profile photo" class="w-full h-full object-cover" data-alt="A professional headshot of a young Nigerian male administrator wearing a clean white shirt, set against a blurred modern office background with warm sunset lighting. The image quality is high-end and editorial, reflecting a professional and reliable tone suitable for a premium digital infrastructure dashboard." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCHvlX6ka6Rlfab6ETxh1J3U-risMxE9hL6EwCOtXgr964XMl3ZagWH-k2STRaVVPdU4A06u7uz_KUJ9fXSL5BvcZdeOj4ZHxCjVxF-bcOZBf6ZswYubICw7gLbsNrH_MtQhFyoWF6LsJ72QfZImmFalWNF-NC49u6LEU7yBrZ4oIp018FGNgDEbvISnHHAV4cUAOa7aZkb7ji5igsxCsBbn77jbXOyqu0N_GZLCiLITqjeCndCjfdbNyXYSOFH7pGqOYooroaVUGuQ"/>
+</div>
+</header>
+<main class="mt-20 px-4">
+<!-- Dashboard Header -->
+<div class="mb-6">
+<h1 class="text-3xl font-extrabold text-primary tracking-tight mb-2">Flagged Orders</h1>
+<p class="text-on-surface-variant font-body">Manage and resolve high-priority dispatch issues across Osogbo.</p>
+</div>
+<!-- Priority Tabs -->
+<div class="flex gap-2 p-1 bg-surface-container rounded-2xl mb-8 overflow-x-auto no-scrollbar">
+<button class="flex-1 py-3 px-4 rounded-xl font-bold text-sm bg-primary text-white shadow-lg whitespace-nowrap">
+                Critical
+            </button>
+<button class="flex-1 py-3 px-4 rounded-xl font-bold text-sm text-on-surface-variant hover:bg-surface-container-high transition-colors whitespace-nowrap">
+                High
+            </button>
+<button class="flex-1 py-3 px-4 rounded-xl font-bold text-sm text-on-surface-variant hover:bg-surface-container-high transition-colors whitespace-nowrap">
+                Standard
+            </button>
+</div>
+<!-- Issue Cards List -->
+<div class="space-y-4">
+<!-- Issue Card 1: Active/Tapped State -->
+<div class="bg-surface-container-lowest rounded-[2rem] p-6 shadow-[0_12px_24px_rgba(26,60,107,0.08)] border-l-8 border-error">
+<div class="flex justify-between items-start mb-4">
+<div>
+<span class="label-md uppercase tracking-widest text-error font-bold text-[10px] bg-error-container/30 px-2 py-1 rounded-full">Urgent Refund</span>
+<h3 class="text-xl font-extrabold text-primary mt-2">Order #UP-8829</h3>
+</div>
+<span class="text-sm font-semibold text-on-surface-variant bg-surface-container px-3 py-1 rounded-full">2m ago</span>
+</div>
+<div class="grid grid-cols-2 gap-4 mb-6">
+<div>
+<p class="text-xs text-outline font-medium uppercase tracking-tighter">Reporter</p>
+<p class="font-semibold text-primary">Adebayo K.</p>
+</div>
+<div>
+<p class="text-xs text-outline font-medium uppercase tracking-tighter">Assigned Admin</p>
+<p class="font-semibold text-primary">Self (Me)</p>
+</div>
+</div>
+<!-- Resolution Sub-screen (Expanded Content) -->
+<div class="bg-surface-container-low rounded-2xl p-4 mb-6 border border-outline-variant/20">
+<div class="flex items-center gap-2 mb-2">
+<span class="material-symbols-outlined text-primary text-sm">notes</span>
+<p class="text-xs font-bold text-primary uppercase">Internal Notes</p>
+</div>
+<p class="text-sm text-on-surface-variant leading-relaxed">
+                        Rider reported bike breakdown near Osun River bridge. Customer requested immediate refund after 45min delay. Food integrity compromised.
+                    </p>
+</div>
+<div class="grid grid-cols-2 gap-3">
+<button class="bg-secondary-container text-on-secondary-container h-[56px] rounded-xl font-bold flex items-center justify-center gap-2 active:scale-95 transition-all">
+<span class="material-symbols-outlined">payments</span>
+                        Refund
+                    </button>
+<button class="bg-primary-container text-on-primary-container h-[56px] rounded-xl font-bold flex items-center justify-center gap-2 active:scale-95 transition-all">
+<span class="material-symbols-outlined">move_up</span>
+                        Reassign
+                    </button>
+</div>
+</div>
+<!-- Issue Card 2: List State -->
+<div class="bg-surface-container-lowest rounded-[2rem] p-6 shadow-[0_4px_12px_rgba(26,60,107,0.04)] border-l-8 border-secondary-container">
+<div class="flex justify-between items-start mb-4">
+<div>
+<span class="label-md uppercase tracking-widest text-secondary font-bold text-[10px] bg-secondary-fixed/50 px-2 py-1 rounded-full">Missing Item</span>
+<h3 class="text-xl font-extrabold text-primary mt-2">Order #UP-9012</h3>
+</div>
+<span class="text-sm font-semibold text-on-surface-variant bg-surface-container px-3 py-1 rounded-full">14m ago</span>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<div>
+<p class="text-xs text-outline font-medium uppercase tracking-tighter">Reporter</p>
+<p class="font-semibold text-primary">Tunde O.</p>
+</div>
+<div>
+<p class="text-xs text-outline font-medium uppercase tracking-tighter">Assigned Admin</p>
+<p class="font-semibold text-primary">Sarah J.</p>
+</div>
+</div>
+</div>
+<!-- Issue Card 3: List State -->
+<div class="bg-surface-container-lowest rounded-[2rem] p-6 shadow-[0_4px_12px_rgba(26,60,107,0.04)] border-l-8 border-error">
+<div class="flex justify-between items-start mb-4">
+<div>
+<span class="label-md uppercase tracking-widest text-error font-bold text-[10px] bg-error-container/30 px-2 py-1 rounded-full">Harassment</span>
+<h3 class="text-xl font-extrabold text-primary mt-2">Order #UP-7741</h3>
+</div>
+<span class="text-sm font-semibold text-on-surface-variant bg-surface-container px-3 py-1 rounded-full">32m ago</span>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<div>
+<p class="text-xs text-outline font-medium uppercase tracking-tighter">Reporter</p>
+<p class="font-semibold text-primary">Grace E.</p>
+</div>
+<div>
+<p class="text-xs text-outline font-medium uppercase tracking-tighter">Assigned Admin</p>
+<p class="font-semibold text-primary">Unassigned</p>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 w-full z-50 flex justify-around items-center px-4 pb-4 pt-2 bg-[#1A3C6B]/90 backdrop-blur-xl rounded-t-[2rem] shadow-[0_-8px_20px_rgba(0,0,0,0.1)]">
+<a class="flex flex-col items-center justify-center text-white/70 px-5 py-2 hover:text-white transition-all" href="#">
+<span class="material-symbols-outlined">explore</span>
+<span class="text-[11px] font-semibold mt-1">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-[#FC820C] text-[#002651] rounded-2xl px-5 py-2 scale-90 duration-200" href="#">
+<span class="material-symbols-outlined">receipt_long</span>
+<span class="text-[11px] font-semibold mt-1">Orders</span>
+</a>
+<a class="flex flex-col items-center justify-center text-white/70 px-5 py-2 hover:text-white transition-all" href="#">
+<span class="material-symbols-outlined">payments</span>
+<span class="text-[11px] font-semibold mt-1">Earnings</span>
+</a>
+<a class="flex flex-col items-center justify-center text-white/70 px-5 py-2 hover:text-white transition-all" href="#">
+<span class="material-symbols-outlined">person</span>
+<span class="text-[11px] font-semibold mt-1">Profile</span>
+</a>
+</nav>
+<!-- FAB Suppression Rule Active: Not rendering FAB on transactional details list -->
+</body></html>

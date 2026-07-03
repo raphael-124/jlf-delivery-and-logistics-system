@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>JIT Delivery - My Documents</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&amp;family=Work+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-container": "#edeeef",
+                        "surface": "#f8f9fa",
+                        "tertiary-fixed-dim": "#88d982",
+                        "tertiary-container": "#00470e",
+                        "secondary-container": "#fc820c",
+                        "on-surface-variant": "#43474f",
+                        "on-background": "#191c1d",
+                        "error": "#ba1a1a",
+                        "primary-fixed": "#d6e3ff",
+                        "inverse-primary": "#a9c7ff",
+                        "tertiary": "#002e06",
+                        "inverse-surface": "#2e3132",
+                        "on-secondary-container": "#5e2c00",
+                        "secondary": "#964900",
+                        "surface-container-lowest": "#ffffff",
+                        "on-surface": "#191c1d",
+                        "surface-variant": "#e1e3e4",
+                        "surface-bright": "#f8f9fa",
+                        "on-secondary-fixed": "#311300",
+                        "on-tertiary-fixed": "#002204",
+                        "secondary-fixed": "#ffdcc6",
+                        "on-primary-fixed": "#001b3d",
+                        "on-tertiary-container": "#69b966",
+                        "on-primary-fixed-variant": "#274776",
+                        "primary-container": "#1a3c6b",
+                        "tertiary-fixed": "#a3f69c",
+                        "on-tertiary-fixed-variant": "#005312",
+                        "outline": "#747780",
+                        "on-secondary": "#ffffff",
+                        "on-secondary-fixed-variant": "#723600",
+                        "on-primary": "#ffffff",
+                        "on-error-container": "#93000a",
+                        "surface-container-highest": "#e1e3e4",
+                        "surface-container-high": "#e7e8e9",
+                        "error-container": "#ffdad6",
+                        "outline-variant": "#c4c6d0",
+                        "background": "#f8f9fa",
+                        "surface-container-low": "#f3f4f5",
+                        "primary": "#002651",
+                        "on-error": "#ffffff",
+                        "secondary-fixed-dim": "#ffb786",
+                        "on-tertiary": "#ffffff",
+                        "surface-tint": "#405f90",
+                        "surface-dim": "#d9dadb",
+                        "primary-fixed-dim": "#a9c7ff",
+                        "on-primary-container": "#89a7dd",
+                        "inverse-on-surface": "#f0f1f2"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Plus Jakarta Sans"],
+                        "display": ["Plus Jakarta Sans"],
+                        "body": ["Work Sans"],
+                        "label": ["Work Sans"]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            font-family: 'Work Sans', sans-serif;
+            background-color: #f8f9fa;
+        }
+        .font-headline { font-family: 'Plus Jakarta Sans', sans-serif; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="text-on-surface select-none">
+<!-- TopAppBar -->
+<header class="flex justify-between items-center w-full px-6 py-4 z-50 fixed top-0 bg-primary-container shadow-md">
+<div class="flex items-center gap-4">
+<button class="transition-transform active:scale-95 text-on-primary-container">
+<span class="material-symbols-outlined">menu</span>
+</button>
+<h1 class="font-headline text-xl font-black text-secondary-container tracking-tight">JIT Delivery</h1>
+</div>
+<div class="flex items-center gap-2 px-3 py-1 bg-surface-container-lowest/10 rounded-full">
+<span class="w-2 h-2 rounded-full bg-tertiary-fixed-dim animate-pulse"></span>
+<span class="font-label text-label-md font-medium text-on-primary-container tracking-wider">ONLINE</span>
+</div>
+</header>
+<main class="pt-24 pb-32 px-6 max-w-5xl mx-auto min-h-screen">
+<!-- Header Section -->
+<section class="mb-8">
+<h2 class="font-headline text-4xl font-extrabold text-primary tracking-tight mb-2">My Documents</h2>
+<p class="text-on-surface-variant font-body">Manage your professional credentials and vehicle compliance certificates.</p>
+</section>
+<!-- Warning Banner -->
+<div class="mb-10 relative overflow-hidden bg-secondary-container p-5 rounded-xl shadow-[0_12px_24px_rgba(252,130,12,0.15)] flex items-center gap-4 group">
+<div class="flex-shrink-0 w-12 h-12 bg-on-secondary-container/10 rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined text-on-secondary-container" style="font-variation-settings: 'FILL' 1;">warning</span>
+</div>
+<div class="flex-1">
+<p class="font-headline font-bold text-on-secondary-container text-lg">1 document expiring in 14 days</p>
+<p class="text-on-secondary-container/80 text-sm">Update your documents now to avoid service interruption.</p>
+</div>
+<div class="absolute -right-4 -top-4 opacity-10 pointer-events-none group-hover:scale-110 transition-transform duration-500">
+<span class="material-symbols-outlined text-9xl">pending_actions</span>
+</div>
+</div>
+<!-- Documents Bento-Style Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<!-- Document Card 1: Expiring -->
+<div class="group relative bg-surface-container-lowest rounded-xl p-5 flex flex-col gap-4 shadow-[0_12px_24px_rgba(26,60,107,0.04)] hover:shadow-[0_12px_24px_rgba(26,60,107,0.08)] transition-all duration-300">
+<div class="flex gap-5">
+<div class="w-24 h-32 flex-shrink-0 rounded-lg overflow-hidden bg-surface-container-high relative">
+<img alt="Driver License" class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-500" data-alt="A high-resolution, close-up photograph of a government-issued driver's license lying on a textured wooden surface. The lighting is bright and professional, mimicking Nigerian midday sun. The overall aesthetic is clean and industrial, with deep navy blue accents reflecting the JIT Delivery brand identity. The image is crisp and editorial in style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBiplAepkpdwBTABe3fjfBq-fgW_mGYYasFMVc-KFOEX5yr70RAQXJmB-kLEKAz4nOp2PyZP9jm0U8J47EW3PrnGKekyEjqPP-uv9NR_q4YnDIu1BRvrWCkcyUXI8sUOVUZQNThADoPuF4tUqFYWRyk7_VjUZ-spyWSXca3mJRky8hGP-hh53lGBpie--vp2_7BipNW3-QQ0OzRuLYweHDtLJGKwrKVSAP08nQXFKRUyjNomNKObCERMQ9ConDtGk8MrB49TYWhvj5s"/>
+<div class="absolute inset-0 bg-primary/20 mix-blend-multiply"></div>
+</div>
+<div class="flex-1 flex flex-col justify-between py-1">
+<div>
+<div class="flex items-center gap-2 mb-1">
+<span class="bg-error-container text-on-error-container px-2 py-0.5 rounded text-[10px] font-bold uppercase tracking-widest">⚠️ Expiring Soon</span>
+</div>
+<h3 class="font-headline text-xl font-bold text-primary">Driver's License</h3>
+<p class="text-on-surface-variant text-sm mt-1">Class A - Commercial</p>
+</div>
+<div class="flex items-baseline gap-1">
+<span class="text-xs text-outline font-medium uppercase tracking-tighter">Expires:</span>
+<span class="text-sm font-bold text-error">Oct 24, 2024</span>
+</div>
+</div>
+</div>
+<button class="w-full h-14 bg-secondary-container text-on-secondary-container font-bold rounded-xl flex items-center justify-center gap-2 transition-all active:scale-[0.98] shadow-md hover:shadow-lg">
+<span class="material-symbols-outlined">upload_file</span>
+                    Re-upload
+                </button>
+</div>
+<!-- Document Card 2: Valid -->
+<div class="group bg-surface-container-lowest rounded-xl p-5 flex flex-col gap-4 shadow-[0_12px_24px_rgba(26,60,107,0.04)] transition-all">
+<div class="flex gap-5">
+<div class="w-24 h-32 flex-shrink-0 rounded-lg overflow-hidden bg-surface-container-high relative">
+<img alt="Vehicle Insurance" class="w-full h-full object-cover grayscale opacity-80" data-alt="A macro shot of a vehicle insurance certificate with official stamps and holographic security features. The setting is a minimalist office environment with soft, diffused white lighting. The colors are predominantly white and deep navy blue, maintaining the Urban Kineticism design language. The perspective is slightly angled, creating a sense of depth and professional authority." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDtSlkRB8qqnvh6Rb9JbPwVd7XSvU70dFw3v816Qrzt5IMthqNQJ2u0VTcGwH3n12T0S5HbN-WIbDPC5JMwD2KTNGj3DKO915_SoEcSkpamANg2RTMr_I8lA39yuRdmmiN_mR9aR1c11UKeUstR0FgSRwMriU_5ECH9zzvPhtsUkjtEBCm9BMYNMQ9NHSIOu8mKqis_HWCITLKNRQcB1v2kuYvUkxRBLN9MhH_X_Y9CkyL0BjNp_71Ih1BV-mxarXJgBkUko0Jlx7tG"/>
+</div>
+<div class="flex-1 flex flex-col justify-between py-1">
+<div>
+<div class="flex items-center gap-2 mb-1">
+<span class="bg-tertiary-fixed text-on-tertiary-fixed-variant px-2 py-0.5 rounded text-[10px] font-bold uppercase tracking-widest">✅ Valid</span>
+</div>
+<h3 class="font-headline text-xl font-bold text-primary">Vehicle Insurance</h3>
+<p class="text-on-surface-variant text-sm mt-1">Comprehensive Policy</p>
+</div>
+<div class="flex items-baseline gap-1">
+<span class="text-xs text-outline font-medium uppercase tracking-tighter">Expires:</span>
+<span class="text-sm font-bold text-on-surface">Jan 12, 2025</span>
+</div>
+</div>
+</div>
+<div class="w-full h-14 bg-surface-container-low text-primary/40 font-bold rounded-xl flex items-center justify-center gap-2 cursor-not-allowed">
+<span class="material-symbols-outlined">check_circle</span>
+                    Up to date
+                </div>
+</div>
+<!-- Document Card 3: Valid -->
+<div class="group bg-surface-container-lowest rounded-xl p-5 flex flex-col gap-4 shadow-[0_12px_24px_rgba(26,60,107,0.04)] transition-all">
+<div class="flex gap-5">
+<div class="w-24 h-32 flex-shrink-0 rounded-lg overflow-hidden bg-surface-container-high relative">
+<img alt="Registration" class="w-full h-full object-cover grayscale opacity-80" data-alt="A close-up view of a vehicle registration card with a clear focus on the official seal of Osun State. The lighting is high-contrast, highlighting the textures of the paper and the sharp print quality. The background is a clean, neutral grey. The mood is reliable and structured, fitting the digital infrastructure theme of the JIT Delivery app." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCuqq-2_y5yn2xptADap3mbP0jljLC8V4k96wY_bNMAf2dhrD5DO2zN4rr0EiXZAcNdMWXmFlU0LBw6iobdT7YwsRSI4LZGo3Kbhn8lE8bIR2xhjs3h2R8GZ23tARSt1GnEyP4sCpdIYAa-E6UE4JYbFYXbb2AqqGGY_uWHdvY52Pu7GfsVR-r4q4W4jKqXhvlWc2qlgEeDjYD8ySG-XoetqRXyCq3I5Tj6COWgXUIDW2TLjazxQAClLnZq-7OwJ5WUen_gTf6Qg6ei"/>
+</div>
+<div class="flex-1 flex flex-col justify-between py-1">
+<div>
+<div class="flex items-center gap-2 mb-1">
+<span class="bg-tertiary-fixed text-on-tertiary-fixed-variant px-2 py-0.5 rounded text-[10px] font-bold uppercase tracking-widest">✅ Valid</span>
+</div>
+<h3 class="font-headline text-xl font-bold text-primary">Vehicle Reg.</h3>
+<p class="text-on-surface-variant text-sm mt-1">Commercial Permit</p>
+</div>
+<div class="flex items-baseline gap-1">
+<span class="text-xs text-outline font-medium uppercase tracking-tighter">Expires:</span>
+<span class="text-sm font-bold text-on-surface">Mar 05, 2025</span>
+</div>
+</div>
+</div>
+<div class="w-full h-14 bg-surface-container-low text-primary/40 font-bold rounded-xl flex items-center justify-center gap-2 cursor-not-allowed">
+<span class="material-symbols-outlined">check_circle</span>
+                    Up to date
+                </div>
+</div>
+<!-- Document Card 4: Valid -->
+<div class="group bg-surface-container-lowest rounded-xl p-5 flex flex-col gap-4 shadow-[0_12px_24px_rgba(26,60,107,0.04)] transition-all">
+<div class="flex gap-5">
+<div class="w-24 h-32 flex-shrink-0 rounded-lg overflow-hidden bg-surface-container-high relative">
+<img alt="Health Certificate" class="w-full h-full object-cover grayscale opacity-80" data-alt="A professional medical fitness certificate featuring official hospital signatures and clear typography. The scene is illuminated with a soft, bright white light typical of a modern clinic. The composition is balanced and editorial, using white space and navy blue tones to convey trust and health compliance within the Osun kineticism design framework." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB8BGDqhItpN173NqiBMYgF8wKECujNT0CiSc7zZcU0sIrmdmnvgFe4mowfFTLygTdMC0YtV4op6P1aPv8iaJolRCNrSMObu5-SBh_NUwCp2R0XzYAgHkJeV9VZ2NXSdiQ0czCA9gFuNnTbSISlQDjmvIZvTJsZ77tLdbhQ1TKek7R4hSgKGoNLCbB_EA99NMZU-6e1aH-wGyqZnpTkOmEBTy5zmm5HML-9JqZqgVSBm32PP-Fq6WxsIlJXvcSgKJHYFVg_cZpsSZZ4"/>
+</div>
+<div class="flex-1 flex flex-col justify-between py-1">
+<div>
+<div class="flex items-center gap-2 mb-1">
+<span class="bg-tertiary-fixed text-on-tertiary-fixed-variant px-2 py-0.5 rounded text-[10px] font-bold uppercase tracking-widest">✅ Valid</span>
+</div>
+<h3 class="font-headline text-xl font-bold text-primary">Health Clearance</h3>
+<p class="text-on-surface-variant text-sm mt-1">Annual Fitness Cert</p>
+</div>
+<div class="flex items-baseline gap-1">
+<span class="text-xs text-outline font-medium uppercase tracking-tighter">Expires:</span>
+<span class="text-sm font-bold text-on-surface">Dec 18, 2024</span>
+</div>
+</div>
+</div>
+<div class="w-full h-14 bg-surface-container-low text-primary/40 font-bold rounded-xl flex items-center justify-center gap-2 cursor-not-allowed">
+<span class="material-symbols-outlined">check_circle</span>
+                    Up to date
+                </div>
+</div>
+</div>
+<!-- Help Section -->
+<div class="mt-12 bg-surface-container-low p-6 rounded-xl border-l-4 border-primary">
+<h4 class="font-headline font-bold text-primary mb-1">Need assistance?</h4>
+<p class="text-sm text-on-surface-variant leading-relaxed">If you're having trouble uploading your documents or your renewal is being processed, please contact our agent support team at Osogbo Central hub.</p>
+<button class="mt-4 text-primary font-bold flex items-center gap-1 hover:underline">
+                Open Support Chat
+                <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</button>
+</div>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 pb-4 pt-2 bg-primary-container/90 backdrop-blur-md shadow-[0_-4px_24px_rgba(26,60,107,0.15)] rounded-t-xl">
+<a class="flex flex-col items-center justify-center text-on-primary-fixed-variant opacity-70 px-4 py-1.5 transition-all duration-300 ease-in-out hover:bg-primary-container" href="#">
+<span class="material-symbols-outlined">local_shipping</span>
+<span class="font-label text-label-md font-medium">Orders</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-primary-fixed-variant opacity-70 px-4 py-1.5 transition-all duration-300 ease-in-out hover:bg-primary-container" href="#">
+<span class="material-symbols-outlined">payments</span>
+<span class="font-label text-label-md font-medium">Earnings</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-primary-fixed-variant opacity-70 px-4 py-1.5 transition-all duration-300 ease-in-out hover:bg-primary-container" href="#">
+<span class="material-symbols-outlined">explore</span>
+<span class="font-label text-label-md font-medium">Map</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-secondary-container text-on-secondary-container rounded-xl px-4 py-1.5 transition-all duration-300 ease-in-out" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">person</span>
+<span class="font-label text-label-md font-medium">Profile</span>
+</a>
+</nav>
+</body></html>

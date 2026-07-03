@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Driver Profile | JIT Delivery</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@700;800&amp;family=Work+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-container": "#edeeef",
+                        "surface": "#f8f9fa",
+                        "tertiary-fixed-dim": "#88d982",
+                        "tertiary-container": "#00470e",
+                        "secondary-container": "#fc820c",
+                        "on-surface-variant": "#43474f",
+                        "on-background": "#191c1d",
+                        "error": "#ba1a1a",
+                        "primary-fixed": "#d6e3ff",
+                        "inverse-primary": "#a9c7ff",
+                        "tertiary": "#002e06",
+                        "inverse-surface": "#2e3132",
+                        "on-secondary-container": "#5e2c00",
+                        "secondary": "#964900",
+                        "surface-container-lowest": "#ffffff",
+                        "on-surface": "#191c1d",
+                        "surface-variant": "#e1e3e4",
+                        "surface-bright": "#f8f9fa",
+                        "on-secondary-fixed": "#311300",
+                        "on-tertiary-fixed": "#002204",
+                        "secondary-fixed": "#ffdcc6",
+                        "on-primary-fixed": "#001b3d",
+                        "on-tertiary-container": "#69b966",
+                        "on-primary-fixed-variant": "#274776",
+                        "primary-container": "#1a3c6b",
+                        "tertiary-fixed": "#a3f69c",
+                        "on-tertiary-fixed-variant": "#005312",
+                        "outline": "#747780",
+                        "on-secondary": "#ffffff",
+                        "on-secondary-fixed-variant": "#723600",
+                        "on-primary": "#ffffff",
+                        "on-error-container": "#93000a",
+                        "surface-container-highest": "#e1e3e4",
+                        "surface-container-high": "#e7e8e9",
+                        "error-container": "#ffdad6",
+                        "outline-variant": "#c4c6d0",
+                        "background": "#f8f9fa",
+                        "surface-container-low": "#f3f4f5",
+                        "primary": "#002651",
+                        "on-error": "#ffffff",
+                        "secondary-fixed-dim": "#ffb786",
+                        "on-tertiary": "#ffffff",
+                        "surface-tint": "#405f90",
+                        "surface-dim": "#d9dadb",
+                        "primary-fixed-dim": "#a9c7ff",
+                        "on-primary-container": "#89a7dd",
+                        "inverse-on-surface": "#f0f1f2"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Plus Jakarta Sans"],
+                        "display": ["Plus Jakarta Sans"],
+                        "body": ["Work Sans"],
+                        "label": ["Work Sans"]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .fill-icon {
+            font-variation-settings: 'FILL' 1;
+        }
+        body {
+            font-family: 'Work Sans', sans-serif;
+            -webkit-font-smoothing: antialiased;
+        }
+        h1, h2, h3 {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-background min-h-screen pb-32">
+<!-- TopAppBar -->
+<header class="bg-primary-container shadow-md docked full-width top-0 flex justify-between items-center w-full px-6 py-4 z-50 sticky">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-on-primary-container cursor-pointer">menu</span>
+<h1 class="font-headline text-headline-md font-bold tracking-tight text-on-primary-container">JIT Delivery</h1>
+</div>
+<div class="flex items-center gap-2">
+<div class="w-2 h-2 bg-tertiary-fixed-dim rounded-full animate-pulse"></div>
+<span class="text-on-primary-container font-label text-sm font-bold tracking-widest">ONLINE</span>
+</div>
+</header>
+<main class="max-w-md mx-auto px-6 pt-8">
+<!-- Hero Section: Driver Identity -->
+<section class="relative mb-12">
+<div class="flex flex-col items-center">
+<!-- Avatar with Layered Depth -->
+<div class="relative mb-6">
+<div class="absolute inset-0 bg-secondary-container rounded-full translate-x-2 translate-y-2 opacity-20"></div>
+<div class="relative w-32 h-32 rounded-full overflow-hidden border-4 border-surface-container-lowest shadow-xl">
+<img alt="Driver Portrait" class="w-full h-full object-cover" data-alt="A professional headshot of a friendly Nigerian delivery driver in his late 20s, smiling warmly at the camera. He is outdoors in a vibrant urban Osogbo setting with soft, warm morning sunlight hitting his face. The photography style is editorial with a shallow depth of field, using the deep navy and bright orange branding colors in his modern polo shirt. The lighting is crisp, highlighting high-end digital infrastructure vibes." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC_65ZOzo_s8enY32WcquLq4K4-LG3TRJXtXFIKyoN031MhCA9BZqvupe001FBxTTP_FAXWjb-jtBy9ozVo4S2Hl-yTdO1SksQLIYgy1iqsh5uzIv4lMqvJ9umA-G6LLEzxgjHk0iJLXYTy3s9RYHPOgn2vhebnOPGK_nh5PJTZiJsOMRWI9-ZdBU-7YyjYEEebFXaFshbZdmsYXNO0bkvTqX81JmgNYcl0DSOSdjquQ1DV-Ax0e6PjxXzZRtxtgrq2-K5QwV6WJFFi"/>
+</div>
+<div class="absolute -bottom-1 -right-1 bg-tertiary-container text-tertiary-fixed px-3 py-1 rounded-full flex items-center gap-1 shadow-lg">
+<span class="material-symbols-outlined text-[14px] fill-icon" style="font-variation-settings: 'FILL' 1;">verified</span>
+<span class="text-[10px] font-bold tracking-tighter">Approved</span>
+</div>
+</div>
+<div class="text-center">
+<h2 class="text-3xl font-black text-primary leading-tight">Aremu Babatunde</h2>
+<p class="text-on-surface-variant font-medium mt-1">+234 802 123 4567</p>
+<div class="flex items-center justify-center gap-2 mt-4">
+<div class="flex items-center bg-surface-container-lowest px-4 py-1.5 rounded-full shadow-sm">
+<span class="material-symbols-outlined text-secondary-container fill-icon mr-1" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-bold text-primary">4.9</span>
+<span class="text-on-surface-variant text-sm ml-1">(248)</span>
+</div>
+<div class="bg-primary/5 px-4 py-1.5 rounded-full">
+<span class="text-primary font-bold text-sm">ID: #OS-99281</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Stats Bento Grid -->
+<section class="grid grid-cols-2 gap-4 mb-10">
+<div class="bg-surface-container-lowest p-5 rounded-xl shadow-[0_12px_24px_rgba(26,60,107,0.04)]">
+<p class="text-on-surface-variant text-xs font-bold uppercase tracking-widest mb-1">Total Trips</p>
+<p class="text-2xl font-black text-primary">1,284</p>
+</div>
+<div class="bg-surface-container-lowest p-5 rounded-xl shadow-[0_12px_24px_rgba(26,60,107,0.04)]">
+<p class="text-on-surface-variant text-xs font-bold uppercase tracking-widest mb-1">Today's Earnings</p>
+<p class="text-2xl font-black text-secondary-container">₦14,200</p>
+</div>
+</section>
+<!-- Menu List (Organic Grouping) -->
+<section class="space-y-4">
+<div class="bg-surface-container-lowest rounded-xl shadow-[0_12px_24px_rgba(26,60,107,0.06)] overflow-hidden">
+<!-- Vehicle Info -->
+<button class="w-full flex items-center justify-between p-5 hover:bg-surface-container-low transition-colors group">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 bg-primary/5 rounded-lg flex items-center justify-center text-primary group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined">motorcycle</span>
+</div>
+<span class="font-semibold text-primary">Vehicle Info</span>
+</div>
+<span class="material-symbols-outlined text-outline-variant">chevron_right</span>
+</button>
+<!-- Documents -->
+<button class="w-full flex items-center justify-between p-5 hover:bg-surface-container-low transition-colors group">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 bg-primary/5 rounded-lg flex items-center justify-center text-primary group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined">description</span>
+</div>
+<span class="font-semibold text-primary">Documents</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="w-2 h-2 bg-error rounded-full"></span>
+<span class="material-symbols-outlined text-outline-variant">chevron_right</span>
+</div>
+</button>
+<!-- Ratings & Reviews -->
+<button class="w-full flex items-center justify-between p-5 hover:bg-surface-container-low transition-colors group">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 bg-primary/5 rounded-lg flex items-center justify-center text-primary group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined">reviews</span>
+</div>
+<span class="font-semibold text-primary">Ratings &amp; Reviews</span>
+</div>
+<span class="material-symbols-outlined text-outline-variant">chevron_right</span>
+</button>
+</div>
+<div class="bg-surface-container-lowest rounded-xl shadow-[0_12px_24px_rgba(26,60,107,0.06)] overflow-hidden">
+<!-- Earnings -->
+<button class="w-full flex items-center justify-between p-5 hover:bg-surface-container-low transition-colors group">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 bg-primary/5 rounded-lg flex items-center justify-center text-primary group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined">payments</span>
+</div>
+<span class="font-semibold text-primary">Earnings</span>
+</div>
+<span class="material-symbols-outlined text-outline-variant">chevron_right</span>
+</button>
+<!-- Settings -->
+<button class="w-full flex items-center justify-between p-5 hover:bg-surface-container-low transition-colors group">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 bg-primary/5 rounded-lg flex items-center justify-center text-primary group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined">settings</span>
+</div>
+<span class="font-semibold text-primary">Settings</span>
+</div>
+<span class="material-symbols-outlined text-outline-variant">chevron_right</span>
+</button>
+<!-- Help -->
+<button class="w-full flex items-center justify-between p-5 hover:bg-surface-container-low transition-colors group">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 bg-primary/5 rounded-lg flex items-center justify-center text-primary group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined">support_agent</span>
+</div>
+<span class="font-semibold text-primary">Help</span>
+</div>
+<span class="material-symbols-outlined text-outline-variant">chevron_right</span>
+</button>
+</div>
+<!-- Logout -->
+<button class="w-full flex items-center gap-4 p-5 bg-error-container/20 rounded-xl transition-all active:scale-[0.98] group">
+<div class="w-10 h-10 bg-error/10 rounded-lg flex items-center justify-center text-error group-hover:bg-error group-hover:text-white transition-colors">
+<span class="material-symbols-outlined">logout</span>
+</div>
+<span class="font-bold text-error">Logout</span>
+</button>
+</section>
+<!-- SOS Button -->
+<button class="mt-8 w-full py-4 bg-secondary-container text-on-secondary-container rounded-xl font-black flex items-center justify-center gap-2 shadow-[0_8px_20px_rgba(252,130,12,0.3)] transition-transform active:scale-95">
+<span class="material-symbols-outlined fill-icon" style="font-variation-settings: 'FILL' 1;">emergency_home</span>
+            EMERGENCY ASSISTANCE
+        </button>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 pb-4 pt-2 bg-primary-container/90 backdrop-blur-md shadow-[0_-4px_24px_rgba(26,60,107,0.15)] rounded-t-xl">
+<button class="flex flex-col items-center justify-center text-on-primary-fixed-variant opacity-70 px-4 py-1.5 transition-all duration-300 ease-in-out hover:bg-primary-container">
+<span class="material-symbols-outlined">local_shipping</span>
+<span class="font-label text-label-md font-medium">Orders</span>
+</button>
+<button class="flex flex-col items-center justify-center text-on-primary-fixed-variant opacity-70 px-4 py-1.5 transition-all duration-300 ease-in-out hover:bg-primary-container">
+<span class="material-symbols-outlined">payments</span>
+<span class="font-label text-label-md font-medium">Earnings</span>
+</button>
+<button class="flex flex-col items-center justify-center text-on-primary-fixed-variant opacity-70 px-4 py-1.5 transition-all duration-300 ease-in-out hover:bg-primary-container">
+<span class="material-symbols-outlined">explore</span>
+<span class="font-label text-label-md font-medium">Map</span>
+</button>
+<button class="flex flex-col items-center justify-center bg-secondary-container text-on-secondary-container rounded-xl px-4 py-1.5 transition-all duration-300 ease-in-out">
+<span class="material-symbols-outlined fill-icon" style="font-variation-settings: 'FILL' 1;">person</span>
+<span class="font-label text-label-md font-medium">Profile</span>
+</button>
+</nav>
+</body></html>

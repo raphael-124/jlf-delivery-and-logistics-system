@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>JIT Delivery - Driver Sign Up</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&amp;family=Work+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "background": "#f8f9fa",
+                        "tertiary-fixed": "#a3f69c",
+                        "inverse-surface": "#2e3132",
+                        "on-tertiary-fixed-variant": "#005312",
+                        "on-surface": "#191c1d",
+                        "surface-bright": "#f8f9fa",
+                        "on-secondary-container": "#5e2c00",
+                        "inverse-primary": "#a9c7ff",
+                        "on-error": "#ffffff",
+                        "surface": "#f8f9fa",
+                        "on-surface-variant": "#43474f",
+                        "error": "#ba1a1a",
+                        "surface-dim": "#d9dadb",
+                        "outline-variant": "#c4c6d0",
+                        "on-primary-container": "#89a7dd",
+                        "on-secondary": "#ffffff",
+                        "inverse-on-surface": "#f0f1f2",
+                        "on-secondary-fixed-variant": "#723600",
+                        "tertiary-container": "#00470e",
+                        "on-tertiary-container": "#69b966",
+                        "outline": "#747780",
+                        "surface-container-low": "#f3f4f5",
+                        "surface-container-highest": "#e1e3e4",
+                        "surface-container-high": "#e7e8e9",
+                        "on-primary-fixed": "#001b3d",
+                        "secondary-fixed-dim": "#ffb786",
+                        "secondary-fixed": "#ffdcc6",
+                        "primary-fixed-dim": "#a9c7ff",
+                        "tertiary-fixed-dim": "#88d982",
+                        "primary-container": "#1a3c6b",
+                        "surface-variant": "#e1e3e4",
+                        "on-primary": "#ffffff",
+                        "secondary-container": "#fc820c",
+                        "on-error-container": "#93000a",
+                        "secondary": "#964900",
+                        "surface-tint": "#405f90",
+                        "tertiary": "#002e06",
+                        "primary-fixed": "#d6e3ff",
+                        "on-secondary-fixed": "#311300",
+                        "error-container": "#ffdad6",
+                        "on-background": "#191c1d",
+                        "surface-container": "#edeeef",
+                        "primary": "#002651",
+                        "on-tertiary-fixed": "#002204",
+                        "on-tertiary": "#ffffff",
+                        "on-primary-fixed-variant": "#274776",
+                        "surface-container-lowest": "#ffffff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Plus Jakarta Sans"],
+                        "display": ["Plus Jakarta Sans"],
+                        "body": ["Work Sans"],
+                        "label": ["Work Sans"]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            font-family: 'Work Sans', sans-serif;
+            background-color: #f8f9fa;
+        }
+        h1, h2, h3 {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+        .form-input-focus:focus {
+            outline: none;
+            border-color: #fc820c;
+            ring: 2px;
+            ring-color: #fc820c;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="text-on-background min-h-screen flex flex-col">
+<!-- Top Navigation Header (Shared Component: TopAppBar Proxy) -->
+<header class="bg-primary-container shadow-[0_12px_24px_rgba(26,60,107,0.08)] px-6 py-5 w-full z-50 flex justify-between items-center sticky top-0">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-full bg-surface-container-highest overflow-hidden border-2 border-on-primary/20">
+<img alt="Driver Profile Photo" class="w-full h-full object-cover" data-alt="A professional headshot of a friendly Nigerian man in his late 20s, looking directly at the camera with a warm smile. He is set against a clean, minimalist background with soft lighting that emphasizes a high-contrast, modern aesthetic. The visual style is premium and editorial, incorporating the deep navy and bright white tones of the Urban Kineticism design system." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCdh6Fz5v3DPLYzeDJMlxFiyp_BtbJDmRW8QCKQ9sLR3ESW3teCA2GI1cFts0_b6M39U8NNQLRG8JQlAb5fYK4Mqf9w4vMZHzElkAIKyD6Lv_aNrdZYILOFTtKeA8E5eEMkwSwqq18z_uyyElq5VmNNv3Kcd99EOicG0deOaD_BxicuB0hCYJ4bfGKRqa13XN9Z1R_HLhv2L8qvPhC0N-p84VhNAb7S6I7wP_aBM-BQ2-K8ln7CsmGEV_8gbasFAvJKAplu2-K2oASk"/>
+</div>
+<h1 class="font-headline font-bold text-xl text-on-primary tracking-tighter uppercase">JIT Delivery</h1>
+</div>
+<div class="text-on-primary">
+<span class="material-symbols-outlined text-2xl">sensors</span>
+</div>
+</header>
+<main class="flex-grow container mx-auto max-w-lg px-6 py-8">
+<!-- Progress Bar Section -->
+<section class="mb-10">
+<div class="flex justify-between items-center relative">
+<!-- Progress Line Background -->
+<div class="absolute top-1/2 left-0 w-full h-1 bg-surface-container-high -translate-y-1/2 z-0"></div>
+<!-- Active Progress Line -->
+<div class="absolute top-1/2 left-0 w-1/3 h-1 bg-secondary-container -translate-y-1/2 z-0"></div>
+<!-- Step 1 -->
+<div class="z-10 flex flex-col items-center gap-2">
+<div class="w-10 h-10 rounded-full bg-secondary-container text-on-secondary-container flex items-center justify-center font-bold shadow-lg">1</div>
+<span class="text-xs font-label font-semibold text-secondary-container">Personal</span>
+</div>
+<!-- Step 2 -->
+<div class="z-10 flex flex-col items-center gap-2">
+<div class="w-10 h-10 rounded-full bg-surface-container-highest text-on-surface-variant flex items-center justify-center font-bold">2</div>
+<span class="text-xs font-label font-medium text-on-surface-variant">Vehicle</span>
+</div>
+<!-- Step 3 -->
+<div class="z-10 flex flex-col items-center gap-2">
+<div class="w-10 h-10 rounded-full bg-surface-container-highest text-on-surface-variant flex items-center justify-center font-bold">3</div>
+<span class="text-xs font-label font-medium text-on-surface-variant">Documents</span>
+</div>
+</div>
+</section>
+<!-- Form Section -->
+<section class="space-y-8">
+<div class="space-y-2">
+<h2 class="text-3xl font-extrabold text-primary-container tracking-tight">Create Profile</h2>
+<p class="text-on-surface-variant font-body">Please provide your legal details as they appear on your ID cards.</p>
+</div>
+<form class="space-y-6">
+<!-- Full Name -->
+<div class="space-y-2">
+<label class="block text-sm font-label font-semibold text-primary uppercase tracking-wider" for="full_name">Full Name</label>
+<div class="relative">
+<input class="w-full h-14 bg-surface-container-lowest border-2 border-outline-variant/30 rounded-xl px-4 text-on-surface font-medium focus:border-secondary-container focus:ring-0 transition-all placeholder:text-outline-variant" id="full_name" placeholder="John Olusegun Doe" type="text"/>
+<span class="absolute right-4 top-1/2 -translate-y-1/2 material-symbols-outlined text-outline">badge</span>
+</div>
+</div>
+<!-- Phone -->
+<div class="space-y-2">
+<label class="block text-sm font-label font-semibold text-primary uppercase tracking-wider" for="phone">Phone Number</label>
+<div class="relative flex">
+<span class="inline-flex items-center px-4 rounded-l-xl border-2 border-r-0 border-outline-variant/30 bg-surface-container-high text-on-surface-variant font-bold">
+                            +234
+                        </span>
+<input class="w-full h-14 bg-surface-container-lowest border-2 border-outline-variant/30 rounded-r-xl px-4 text-on-surface font-medium focus:border-secondary-container focus:ring-0 transition-all placeholder:text-outline-variant" id="phone" placeholder="801 234 5678" type="tel"/>
+</div>
+</div>
+<!-- Grid for DOB and State -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<!-- Date of Birth -->
+<div class="space-y-2">
+<label class="block text-sm font-label font-semibold text-primary uppercase tracking-wider" for="dob">Date of Birth</label>
+<div class="relative">
+<input class="w-full h-14 bg-surface-container-lowest border-2 border-outline-variant/30 rounded-xl px-4 text-on-surface font-medium focus:border-secondary-container focus:ring-0 transition-all" id="dob" type="date"/>
+</div>
+</div>
+<!-- State of Origin -->
+<div class="space-y-2">
+<label class="block text-sm font-label font-semibold text-primary uppercase tracking-wider" for="state">State of Origin</label>
+<div class="relative">
+<select class="w-full h-14 bg-surface-container-lowest border-2 border-outline-variant/30 rounded-xl px-4 text-on-surface font-medium focus:border-secondary-container focus:ring-0 appearance-none transition-all" id="state">
+<option disabled="" selected="" value="">Select State</option>
+<option value="osun">Osun State</option>
+<option value="lagos">Lagos State</option>
+<option value="oyo">Oyo State</option>
+<option value="kwara">Kwara State</option>
+<option value="ogun">Ogun State</option>
+</select>
+<span class="absolute right-4 top-1/2 -translate-y-1/2 material-symbols-outlined text-outline pointer-events-none">expand_more</span>
+</div>
+</div>
+</div>
+<!-- Home Address -->
+<div class="space-y-2">
+<label class="block text-sm font-label font-semibold text-primary uppercase tracking-wider" for="address">Home Address</label>
+<div class="relative">
+<textarea class="w-full bg-surface-container-lowest border-2 border-outline-variant/30 rounded-xl p-4 text-on-surface font-medium focus:border-secondary-container focus:ring-0 transition-all placeholder:text-outline-variant" id="address" placeholder="Enter your full residential address" rows="3"></textarea>
+</div>
+</div>
+<!-- Nearest Landmark -->
+<div class="space-y-2">
+<label class="block text-sm font-label font-semibold text-primary uppercase tracking-wider" for="landmark">Nearest Landmark</label>
+<div class="relative">
+<input class="w-full h-14 bg-surface-container-lowest border-2 border-outline-variant/30 rounded-xl px-4 text-on-surface font-medium focus:border-secondary-container focus:ring-0 transition-all placeholder:text-outline-variant" id="landmark" placeholder="e.g. Total Filling Station, King's Market" type="text"/>
+<span class="absolute right-4 top-1/2 -translate-y-1/2 material-symbols-outlined text-outline">location_on</span>
+</div>
+</div>
+<!-- Spacing -->
+<div class="pt-6"></div>
+</form>
+</section>
+</main>
+<!-- Fixed Bottom Action Bar -->
+<footer class="sticky bottom-0 w-full bg-surface-container-lowest p-6 shadow-[0_-8px_20px_rgba(26,60,107,0.1)] z-40">
+<button class="w-full h-16 bg-secondary-container text-on-secondary-container font-headline font-extrabold text-lg rounded-xl flex items-center justify-center gap-3 active:scale-95 transition-transform shadow-lg">
+            Next Step
+            <span class="material-symbols-outlined font-bold">arrow_forward</span>
+</button>
+<p class="text-center text-xs text-on-surface-variant/60 mt-4 font-label">Step 1 of 3: Identity Verification</p>
+</footer>
+<!-- Anti-Divider Tonal Layering Illustration -->
+<div class="fixed top-24 -right-12 w-48 h-48 bg-secondary-container/5 rounded-full blur-3xl -z-10"></div>
+<div class="fixed bottom-32 -left-12 w-64 h-64 bg-primary-container/5 rounded-full blur-3xl -z-10"></div>
+</body></html>

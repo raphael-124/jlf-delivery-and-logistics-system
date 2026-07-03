@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Osun Logistics | Admin Dashboard</title>
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Work+Sans:wght@300;400;500;600&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "error": "#ba1a1a",
+                        "on-tertiary-fixed": "#002204",
+                        "inverse-on-surface": "#f0f1f2",
+                        "surface-tint": "#405f90",
+                        "primary-container": "#1a3c6b",
+                        "outline-variant": "#c4c6d0",
+                        "on-tertiary": "#ffffff",
+                        "background": "#f8f9fa",
+                        "on-surface-variant": "#43474f",
+                        "on-background": "#191c1d",
+                        "on-primary-container": "#89a7dd",
+                        "surface": "#f8f9fa",
+                        "on-primary": "#ffffff",
+                        "on-error-container": "#93000a",
+                        "surface-container": "#edeeef",
+                        "secondary": "#964900",
+                        "tertiary-fixed-dim": "#88d982",
+                        "surface-dim": "#d9dadb",
+                        "on-tertiary-fixed-variant": "#005312",
+                        "on-error": "#ffffff",
+                        "error-container": "#ffdad6",
+                        "surface-container-highest": "#e1e3e4",
+                        "on-primary-fixed": "#001b3d",
+                        "secondary-fixed": "#ffdcc6",
+                        "on-primary-fixed-variant": "#274776",
+                        "on-surface": "#191c1d",
+                        "on-tertiary-container": "#69b966",
+                        "on-secondary-fixed-variant": "#723600",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-container-low": "#f3f4f5",
+                        "secondary-fixed-dim": "#ffb786",
+                        "tertiary-fixed": "#a3f69c",
+                        "tertiary": "#002e06",
+                        "on-secondary-container": "#5e2c00",
+                        "on-secondary-fixed": "#311300",
+                        "surface-bright": "#f8f9fa",
+                        "on-secondary": "#ffffff",
+                        "tertiary-container": "#00470e",
+                        "surface-variant": "#e1e3e4",
+                        "outline": "#747780",
+                        "inverse-primary": "#a9c7ff",
+                        "primary-fixed": "#d6e3ff",
+                        "primary": "#002651",
+                        "primary-fixed-dim": "#a9c7ff",
+                        "inverse-surface": "#2e3132",
+                        "secondary-container": "#fc820c",
+                        "surface-container-high": "#e7e8e9"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Plus Jakarta Sans"],
+                        "display": ["Plus Jakarta Sans"],
+                        "body": ["Work Sans"],
+                        "label": ["Work Sans"]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body { font-family: 'Work Sans', sans-serif; }
+        h1, h2, h3 { font-family: 'Plus Jakarta Sans', sans-serif; }
+    </style>
+</head>
+<body class="bg-surface overflow-hidden">
+<!-- MacBook Pro 14 Viewport Simulation -->
+<div class="flex h-screen w-full bg-background">
+<!-- Sidebar Navigation (Navy Sidebar) -->
+<aside class="w-64 bg-primary text-on-primary flex flex-col justify-between py-6 shrink-0 shadow-lg">
+<div>
+<div class="px-6 mb-8 flex items-center gap-3">
+<div class="bg-secondary-container p-2 rounded-xl">
+<span class="material-symbols-outlined text-on-secondary-container" style="font-variation-settings: 'FILL' 1;">local_shipping</span>
+</div>
+<span class="text-xl font-bold tracking-tight">Osun Logistics</span>
+</div>
+<nav class="space-y-1 px-3">
+<a class="flex items-center gap-3 px-4 py-3 bg-primary-container text-on-primary rounded-xl font-medium" href="#">
+<span class="material-symbols-outlined">dashboard</span>
+<span>Dashboard</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 hover:bg-primary-container/50 text-on-primary/70 hover:text-on-primary rounded-xl transition-colors" href="#">
+<span class="material-symbols-outlined">map</span>
+<span>Live Tracking</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 hover:bg-primary-container/50 text-on-primary/70 hover:text-on-primary rounded-xl transition-colors" href="#">
+<span class="material-symbols-outlined">inventory_2</span>
+<span>Orders</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 hover:bg-primary-container/50 text-on-primary/70 hover:text-on-primary rounded-xl transition-colors" href="#">
+<span class="material-symbols-outlined">group</span>
+<span>Drivers</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 hover:bg-primary-container/50 text-on-primary/70 hover:text-on-primary rounded-xl transition-colors" href="#">
+<span class="material-symbols-outlined">bar_chart</span>
+<span>Analytics</span>
+</a>
+</nav>
+</div>
+<div class="px-3">
+<div class="p-4 bg-primary-container/30 rounded-xl border border-outline-variant/10">
+<div class="flex items-center gap-3 mb-2">
+<img class="w-10 h-10 rounded-full border-2 border-secondary-container" data-alt="Close up portrait of a professional African operations manager wearing a clean polo shirt in a bright modern office. The lighting is soft and natural, emphasizing a trustworthy and confident expression. The background is a blurred high-tech logistics control center with glowing screens and maps in deep navy and orange tones." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDi8GWWEIBY_G9lMhcR65EQUpbXNT2kAoB2LS1wL4Hr2s_jbb7VZme7Ed7bgGdG7t6lcubRI0SdN6ynT2np3sO59tXeQuf6HNf8wP2-zw4Cpfv1UM6y9xkxag4P8Kq3KEx_Vu6V7piL2E-bOc13lugGK6V1C9r_nHYW4O2m1j6nu6DbtZR_j69c-CramsIWPDV0s1A3BnasCAjliAtUzY7T5x6_ez7T5RF7pLTcxzHZuRSot8F8_JL2BRH_o0RoKQRWISpWbzc1qDB_"/>
+<div>
+<p class="text-sm font-bold">Ade Owolabi</p>
+<p class="text-xs opacity-60">Admin Level 4</p>
+</div>
+</div>
+<button class="w-full text-left text-xs font-medium text-secondary-container flex items-center gap-1">
+<span class="material-symbols-outlined text-sm">logout</span> Sign Out
+                    </button>
+</div>
+</div>
+</aside>
+<!-- Main Content Area -->
+<main class="flex-1 flex flex-col min-w-0 overflow-y-auto">
+<!-- Top Bar (White) -->
+<header class="h-16 bg-surface-container-lowest border-b border-surface-container flex items-center justify-between px-8 shrink-0 sticky top-0 z-50">
+<div class="flex items-center gap-4">
+<h1 class="text-xl font-extrabold text-primary tracking-tight">Fleet Overview</h1>
+<span class="px-2 py-1 bg-surface-container-high rounded text-[10px] font-bold uppercase tracking-wider text-outline">Real-time</span>
+</div>
+<div class="flex items-center gap-6">
+<div class="relative flex items-center">
+<span class="material-symbols-outlined absolute left-3 text-outline">search</span>
+<input class="pl-10 pr-4 py-2 bg-surface-container-high border-none rounded-full text-sm w-64 focus:ring-2 focus:ring-primary/20" placeholder="Search orders, drivers..." type="text"/>
+</div>
+<div class="flex items-center gap-4">
+<button class="relative p-2 text-outline hover:text-primary transition-colors">
+<span class="material-symbols-outlined">notifications</span>
+<span class="absolute top-2 right-2 w-2 h-2 bg-error rounded-full ring-2 ring-white"></span>
+</button>
+<button class="p-2 text-outline hover:text-primary transition-colors">
+<span class="material-symbols-outlined">settings</span>
+</button>
+</div>
+</div>
+</header>
+<div class="p-8 space-y-6">
+<!-- SOS Alert Banner (Red) -->
+<div class="bg-error text-on-error p-4 rounded-xl flex items-center justify-between shadow-lg shadow-error/10">
+<div class="flex items-center gap-4">
+<div class="bg-on-error/20 p-2 rounded-lg animate-pulse">
+<span class="material-symbols-outlined text-on-error" style="font-variation-settings: 'FILL' 1;">emergency_home</span>
+</div>
+<div>
+<h3 class="font-bold text-lg leading-tight">ACTIVE SOS ALERT</h3>
+<p class="text-sm opacity-90 font-medium">Driver ID #8829 (Kazeem B.) reported an incident near Ife Grand Resort. Security dispatched.</p>
+</div>
+</div>
+<div class="flex gap-3">
+<button class="px-6 py-2 bg-on-error text-error font-bold rounded-lg text-sm hover:bg-error-container hover:text-on-error-container transition-all">
+                            Intercept Now
+                        </button>
+<button class="px-6 py-2 border-2 border-on-error/30 text-on-error font-bold rounded-lg text-sm hover:bg-on-error/10 transition-all">
+                            View Route
+                        </button>
+</div>
+</div>
+<!-- KPI Cards -->
+<div class="grid grid-cols-4 gap-6">
+<!-- Active Orders (Navy) -->
+<div class="bg-primary text-on-primary p-6 rounded-2xl relative overflow-hidden flex flex-col justify-between h-36">
+<div class="z-10">
+<p class="text-sm font-medium opacity-70 mb-1">Active Orders</p>
+<h2 class="text-4xl font-extrabold tracking-tight">1,248</h2>
+</div>
+<div class="z-10 flex items-center gap-1 text-sm text-on-primary-container">
+<span class="material-symbols-outlined text-xs">trending_up</span>
+<span>+14.2% vs last hour</span>
+</div>
+<span class="material-symbols-outlined absolute -right-4 -bottom-4 text-9xl opacity-10" style="font-variation-settings: 'FILL' 1;">package_2</span>
+</div>
+<!-- Online Drivers (Green / Tertiary) -->
+<div class="bg-tertiary-container text-on-tertiary-container p-6 rounded-2xl relative overflow-hidden flex flex-col justify-between h-36">
+<div class="z-10">
+<p class="text-sm font-medium opacity-70 mb-1 text-on-tertiary">Online Drivers</p>
+<h2 class="text-4xl font-extrabold tracking-tight text-on-tertiary">382</h2>
+</div>
+<div class="z-10 flex items-center gap-1 text-sm text-tertiary-fixed">
+<span class="material-symbols-outlined text-xs">check_circle</span>
+<span>98% capacity utilization</span>
+</div>
+<span class="material-symbols-outlined absolute -right-4 -bottom-4 text-9xl opacity-20" style="font-variation-settings: 'FILL' 1;">SteeringWheel</span>
+</div>
+<!-- Orders Today (Orange) -->
+<div class="bg-secondary-container text-on-secondary-container p-6 rounded-2xl relative overflow-hidden flex flex-col justify-between h-36">
+<div class="z-10">
+<p class="text-sm font-medium opacity-70 mb-1">Orders Today</p>
+<h2 class="text-4xl font-extrabold tracking-tight">5,102</h2>
+</div>
+<div class="z-10 flex items-center gap-1 text-sm font-bold">
+<span class="material-symbols-outlined text-xs">bolt</span>
+<span>High demand in Osogbo</span>
+</div>
+<span class="material-symbols-outlined absolute -right-4 -bottom-4 text-9xl opacity-10" style="font-variation-settings: 'FILL' 1;">shopping_cart</span>
+</div>
+<!-- Revenue Today (Purple/Custom) -->
+<div class="bg-[#4a148c] text-white p-6 rounded-2xl relative overflow-hidden flex flex-col justify-between h-36">
+<div class="z-10">
+<p class="text-sm font-medium opacity-70 mb-1">Revenue Today</p>
+<h2 class="text-4xl font-extrabold tracking-tight">₦4.82M</h2>
+</div>
+<div class="z-10 flex items-center gap-1 text-sm opacity-80">
+<span class="material-symbols-outlined text-xs">payments</span>
+<span>Payouts processed: 92%</span>
+</div>
+<span class="material-symbols-outlined absolute -right-4 -bottom-4 text-9xl opacity-10" style="font-variation-settings: 'FILL' 1;">account_balance_wallet</span>
+</div>
+</div>
+<!-- Main Content Grid -->
+<div class="grid grid-cols-5 gap-6 h-[500px]">
+<!-- Left: Orders per Hour (Chart Simulation) -->
+<div class="col-span-2 bg-surface-container-lowest p-6 rounded-2xl border border-surface-container flex flex-col">
+<div class="flex items-center justify-between mb-8">
+<div>
+<h3 class="text-lg font-bold text-primary">Orders per Hour</h3>
+<p class="text-xs text-outline font-medium">Regional throughput trend</p>
+</div>
+<select class="bg-surface-container-high border-none rounded-lg text-xs font-bold py-1 px-3">
+<option>Last 24 Hours</option>
+<option>Last 7 Days</option>
+</select>
+</div>
+<div class="flex-1 flex items-end gap-2 relative">
+<!-- Chart Y-Axis -->
+<div class="absolute -left-2 h-full flex flex-col justify-between text-[10px] text-outline opacity-50 pb-6">
+<span>1000</span>
+<span>750</span>
+<span>500</span>
+<span>250</span>
+<span>0</span>
+</div>
+<!-- Mock Line Chart Path SVG -->
+<svg class="absolute inset-0 w-full h-full opacity-20" preserveaspectratio="none" viewbox="0 0 400 200">
+<path d="M0,180 Q50,150 100,160 T200,80 T300,100 T400,40" fill="none" stroke="#002651" stroke-width="4"></path>
+<path d="M0,180 Q50,150 100,160 T200,80 T300,100 T400,40 V200 H0 Z" fill="url(#gradient)"></path>
+<defs>
+<lineargradient id="gradient" x1="0%" x2="0%" y1="0%" y2="100%">
+<stop offset="0%" style="stop-color:#002651;stop-opacity:0.3"></stop>
+<stop offset="100%" style="stop-color:#002651;stop-opacity:0"></stop>
+</lineargradient>
+</defs>
+</svg>
+<!-- Data Points Rendering -->
+<div class="flex-1 flex items-end justify-between h-full px-4 border-b border-surface-container pb-2">
+<div class="group relative">
+<div class="w-1.5 h-32 bg-primary rounded-t-full transition-all group-hover:bg-secondary-container"></div>
+<span class="absolute -bottom-6 left-1/2 -translate-x-1/2 text-[10px] font-bold text-outline">08:00</span>
+</div>
+<div class="group relative">
+<div class="w-1.5 h-24 bg-primary rounded-t-full transition-all group-hover:bg-secondary-container"></div>
+<span class="absolute -bottom-6 left-1/2 -translate-x-1/2 text-[10px] font-bold text-outline">10:00</span>
+</div>
+<div class="group relative">
+<div class="w-1.5 h-44 bg-primary rounded-t-full transition-all group-hover:bg-secondary-container"></div>
+<span class="absolute -bottom-6 left-1/2 -translate-x-1/2 text-[10px] font-bold text-outline">12:00</span>
+</div>
+<div class="group relative">
+<div class="w-1.5 h-36 bg-primary rounded-t-full transition-all group-hover:bg-secondary-container"></div>
+<span class="absolute -bottom-6 left-1/2 -translate-x-1/2 text-[10px] font-bold text-outline">14:00</span>
+</div>
+<div class="group relative">
+<div class="w-1.5 h-52 bg-primary rounded-t-full transition-all group-hover:bg-secondary-container border-4 border-secondary-container/20"></div>
+<span class="absolute -bottom-6 left-1/2 -translate-x-1/2 text-[10px] font-bold text-primary">Peak</span>
+</div>
+<div class="group relative">
+<div class="w-1.5 h-40 bg-primary rounded-t-full transition-all group-hover:bg-secondary-container"></div>
+<span class="absolute -bottom-6 left-1/2 -translate-x-1/2 text-[10px] font-bold text-outline">18:00</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Right: Live Map of Osun State -->
+<div class="col-span-3 bg-surface-container-lowest rounded-2xl border border-surface-container overflow-hidden relative">
+<div class="absolute top-4 left-4 z-10 bg-white/90 backdrop-blur-md p-3 rounded-xl shadow-lg border border-outline-variant/30">
+<h4 class="text-xs font-bold text-primary mb-2 flex items-center gap-1">
+<span class="w-2 h-2 bg-secondary-container rounded-full animate-pulse"></span>
+                                Live Heatmap: Osun State
+                            </h4>
+<div class="space-y-2">
+<div class="flex items-center gap-2">
+<div class="w-3 h-3 rounded-full bg-error"></div>
+<span class="text-[10px] font-medium text-on-surface-variant">Congested</span>
+</div>
+<div class="flex items-center gap-2">
+<div class="w-3 h-3 rounded-full bg-secondary-container"></div>
+<span class="text-[10px] font-medium text-on-surface-variant">High Traffic</span>
+</div>
+<div class="flex items-center gap-2">
+<div class="w-3 h-3 rounded-full bg-tertiary-fixed-dim"></div>
+<span class="text-[10px] font-medium text-on-surface-variant">Smooth Flow</span>
+</div>
+</div>
+</div>
+<!-- Map Placeholder Image -->
+<div class="w-full h-full bg-surface-container-high relative">
+<img class="w-full h-full object-cover" data-alt="A highly detailed logistics map of Osun State, Nigeria, showcasing urban areas like Osogbo and Ile-Ife with a modern digital interface. Overlayed on the map are bright orange glowing dots representing active delivery vehicles and semi-transparent red heat zones indicating high-traffic density. The visual style is premium tech, with a dark mode base map but high-contrast neon accents, mimicking a sophisticated real-time monitoring dashboard for a fleet management system." data-location="Osogbo, Osun State, Nigeria" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA2tpgbp2q2-qeZktSl5CIiN16AJr2vbAKHKzeJH6xQrWmEvPexCzX-A_yKQOB-JxBTaN3-dlb5iOcagPTmpWWTC8d8P36VpNKbSHsSS3NRPzgdiXlHag4LOYP1EeeR46IIlY-uNBlN5cHzZkgRdjFkcxrkA7DhcVa1Tx5cIZh4VERqItsk4KDVFZksKa1AqdVf_ZdZDozhrG_BFPbOiLRoWyDfLDDFcWGchtWVlr0AVa_rpZs5N5tAmtU0ZiotIRZCvT43e0m7bRuZ"/>
+<!-- Custom Driver Dots Overlay -->
+<div class="absolute top-1/4 left-1/3">
+<div class="relative flex items-center justify-center">
+<div class="absolute w-8 h-8 bg-secondary-container/30 rounded-full animate-ping"></div>
+<div class="w-4 h-4 bg-secondary-container border-2 border-white rounded-full shadow-lg z-10"></div>
+</div>
+</div>
+<div class="absolute top-1/2 left-1/2">
+<div class="relative flex items-center justify-center">
+<div class="absolute w-8 h-8 bg-secondary-container/30 rounded-full animate-ping"></div>
+<div class="w-4 h-4 bg-secondary-container border-2 border-white rounded-full shadow-lg z-10"></div>
+</div>
+</div>
+<div class="absolute bottom-1/4 right-1/4">
+<div class="relative flex items-center justify-center">
+<div class="absolute w-6 h-6 bg-error/30 rounded-full animate-pulse"></div>
+<div class="w-4 h-4 bg-error border-2 border-white rounded-full shadow-lg z-10"></div>
+</div>
+</div>
+</div>
+<!-- Zoom Controls -->
+<div class="absolute bottom-4 right-4 flex flex-col gap-2 z-10">
+<button class="w-10 h-10 bg-white rounded-lg shadow-md border border-outline-variant/30 flex items-center justify-center hover:bg-surface-container-high">
+<span class="material-symbols-outlined text-primary">add</span>
+</button>
+<button class="w-10 h-10 bg-white rounded-lg shadow-md border border-outline-variant/30 flex items-center justify-center hover:bg-surface-container-high">
+<span class="material-symbols-outlined text-primary">remove</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Footer Task Bar -->
+<footer class="mt-auto h-12 bg-surface-container-low border-t border-surface-container flex items-center justify-between px-8 text-xs font-medium text-outline">
+<div class="flex items-center gap-6">
+<span class="flex items-center gap-1">
+<span class="w-2 h-2 bg-green-500 rounded-full"></span> System: Operational
+                    </span>
+<span>Server: Lagos-West-2</span>
+<span>Last Sync: Just now</span>
+</div>
+<div class="flex items-center gap-4">
+<a class="hover:text-primary" href="#">User Guide</a>
+<a class="hover:text-primary" href="#">API Status</a>
+<span class="text-outline/30">|</span>
+<span>v2.4.0-build.821</span>
+</div>
+</footer>
+</main>
+</div>
+</body></html>

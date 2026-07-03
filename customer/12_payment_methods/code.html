@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Payment Method Selection | JLF Delivery</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Work+Sans:wght@300;400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            font-family: 'Work Sans', sans-serif;
+            background-color: #f8f9fa;
+        }
+        h1, h2, h3, .font-headline {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+        /* Custom radio styling to avoid browser defaults */
+        .payment-radio:checked + .payment-card {
+            background-color: #1a3c6b;
+            color: #ffffff;
+            transform: translateY(-2px);
+            box-shadow: 0 12px 24px rgba(26, 60, 107, 0.08);
+        }
+        .payment-radio:checked + .payment-card .radio-indicator {
+            background-color: #fc820c;
+            border-color: #fc820c;
+        }
+        .payment-radio:checked + .payment-card .radio-indicator-inner {
+            opacity: 1;
+        }
+        .payment-radio:checked + .payment-card .icon-box {
+            background-color: rgba(255, 255, 255, 0.1);
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "background": "#f8f9fa",
+                        "on-secondary-fixed": "#311300",
+                        "inverse-surface": "#2e3132",
+                        "surface-variant": "#e1e3e4",
+                        "surface-bright": "#f8f9fa",
+                        "secondary-fixed": "#ffdcc6",
+                        "secondary-fixed-dim": "#ffb786",
+                        "on-surface": "#191c1d",
+                        "outline-variant": "#c4c6d0",
+                        "on-tertiary-container": "#69b966",
+                        "on-secondary-container": "#5e2c00",
+                        "surface-tint": "#405f90",
+                        "primary": "#002651",
+                        "surface-container-low": "#f3f4f5",
+                        "surface-dim": "#d9dadb",
+                        "primary-container": "#1a3c6b",
+                        "on-error": "#ffffff",
+                        "tertiary-fixed": "#a3f69c",
+                        "primary-fixed-dim": "#a9c7ff",
+                        "on-surface-variant": "#43474f",
+                        "on-tertiary": "#ffffff",
+                        "tertiary": "#002e06",
+                        "surface-container-highest": "#e1e3e4",
+                        "surface": "#f8f9fa",
+                        "on-tertiary-fixed-variant": "#005312",
+                        "error": "#ba1a1a",
+                        "surface-container-lowest": "#ffffff",
+                        "on-error-container": "#93000a",
+                        "inverse-on-surface": "#f0f1f2",
+                        "surface-container": "#edeeef",
+                        "inverse-primary": "#a9c7ff",
+                        "error-container": "#ffdad6",
+                        "surface-container-high": "#e7e8e9",
+                        "tertiary-fixed-dim": "#88d982",
+                        "on-secondary": "#ffffff",
+                        "secondary": "#964900",
+                        "on-secondary-fixed-variant": "#723600",
+                        "on-primary-container": "#89a7dd",
+                        "tertiary-container": "#00470e",
+                        "on-primary": "#ffffff",
+                        "primary-fixed": "#d6e3ff",
+                        "on-tertiary-fixed": "#002204",
+                        "secondary-container": "#fc820c",
+                        "outline": "#747780",
+                        "on-background": "#191c1d",
+                        "on-primary-fixed-variant": "#274776",
+                        "on-primary-fixed": "#001b3d"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Plus Jakarta Sans"],
+                        "display": ["Plus Jakarta Sans"],
+                        "body": ["Work Sans"],
+                        "label": ["Work Sans"]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-surface min-h-screen flex flex-col">
+<!-- TopAppBar -->
+<header class="sticky top-0 w-full z-50 bg-primary-container dark:bg-primary shadow-[0_12px_24px_rgba(26,60,107,0.08)]">
+<div class="flex justify-between items-center px-6 h-16 w-full max-w-7xl mx-auto">
+<div class="flex items-center gap-4">
+<button class="active:scale-95 transition-transform text-on-primary font-bold hover:bg-primary/20 p-2 rounded-lg">
+<span class="material-symbols-outlined" data-icon="menu">menu</span>
+</button>
+<h1 class="font-headline text-xl font-extrabold tracking-tighter text-on-primary">JLF Delivery</h1>
+</div>
+<div class="flex items-center gap-2">
+<button class="active:scale-95 transition-transform text-on-primary-container opacity-80 hover:bg-primary/20 p-2 rounded-lg">
+<span class="material-symbols-outlined" data-icon="notifications">notifications</span>
+</button>
+</div>
+</div>
+</header>
+<main class="flex-grow w-full max-w-3xl mx-auto px-6 py-10">
+<!-- Breadcrumb / Task Indicator -->
+<div class="mb-2 flex items-center gap-2 text-primary opacity-60">
+<span class="text-label-md font-medium uppercase tracking-widest">Step 3 of 4</span>
+<div class="h-[2px] w-12 bg-primary/20"></div>
+</div>
+<!-- Heading -->
+<h2 class="font-display text-4xl font-extrabold text-primary mb-8 tracking-tight">Payment Method</h2>
+<div class="space-y-4">
+<!-- Payment Option: JLF Wallet -->
+<label class="block relative cursor-pointer group">
+<input checked="" class="payment-radio hidden" name="payment_method" type="radio" value="jlf_wallet"/>
+<div class="payment-card transition-all duration-300 p-6 rounded-xl bg-surface-container-lowest border-2 border-transparent group-hover:border-primary/10">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-5">
+<div class="icon-box w-14 h-14 rounded-xl bg-secondary-container/10 flex items-center justify-center transition-colors">
+<span class="material-symbols-outlined text-secondary-container text-3xl" data-icon="account_balance_wallet" style="font-variation-settings: 'FILL' 1;">account_balance_wallet</span>
+</div>
+<div>
+<h3 class="font-headline text-lg font-bold">JLF Wallet</h3>
+<p class="text-body-lg opacity-70">Balance: <span class="font-semibold">₦2,500</span></p>
+</div>
+</div>
+<div class="radio-indicator w-6 h-6 rounded-full border-2 border-outline-variant flex items-center justify-center transition-all">
+<div class="radio-indicator-inner w-2.5 h-2.5 rounded-full bg-on-primary opacity-0 transition-opacity"></div>
+</div>
+</div>
+</div>
+</label>
+<!-- Payment Option: Visa -->
+<label class="block relative cursor-pointer group">
+<input class="payment-radio hidden" name="payment_method" type="radio" value="visa"/>
+<div class="payment-card transition-all duration-300 p-6 rounded-xl bg-surface-container-lowest border-2 border-transparent group-hover:border-primary/10">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-5">
+<div class="icon-box w-14 h-14 rounded-xl bg-primary/5 flex items-center justify-center transition-colors">
+<span class="material-symbols-outlined text-primary text-3xl" data-icon="credit_card">credit_card</span>
+</div>
+<div>
+<h3 class="font-headline text-lg font-bold">Visa ending in 4242</h3>
+<p class="text-body-lg opacity-70">Expires 12/26</p>
+</div>
+</div>
+<div class="radio-indicator w-6 h-6 rounded-full border-2 border-outline-variant flex items-center justify-center transition-all">
+<div class="radio-indicator-inner w-2.5 h-2.5 rounded-full bg-on-primary opacity-0 transition-opacity"></div>
+</div>
+</div>
+</div>
+</label>
+<!-- Payment Option: Cash on Delivery -->
+<label class="block relative cursor-pointer group">
+<input class="payment-radio hidden" name="payment_method" type="radio" value="cod"/>
+<div class="payment-card transition-all duration-300 p-6 rounded-xl bg-surface-container-lowest border-2 border-transparent group-hover:border-primary/10">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-5">
+<div class="icon-box w-14 h-14 rounded-xl bg-primary/5 flex items-center justify-center transition-colors">
+<span class="material-symbols-outlined text-primary text-3xl" data-icon="payments">payments</span>
+</div>
+<div>
+<h3 class="font-headline text-lg font-bold">Cash on Delivery</h3>
+<p class="text-body-lg opacity-70">Pay when your package arrives</p>
+</div>
+</div>
+<div class="radio-indicator w-6 h-6 rounded-full border-2 border-outline-variant flex items-center justify-center transition-all">
+<div class="radio-indicator-inner w-2.5 h-2.5 rounded-full bg-on-primary opacity-0 transition-opacity"></div>
+</div>
+</div>
+</div>
+</label>
+</div>
+<!-- Add New Method Link -->
+<div class="mt-8 flex justify-center">
+<button class="flex items-center gap-2 text-primary font-bold hover:underline transition-all">
+<span class="material-symbols-outlined" data-icon="add_circle">add_circle</span>
+<span>Add New Method</span>
+</button>
+</div>
+<!-- Confirm Button Section -->
+<div class="mt-12 space-y-4">
+<button class="w-full h-14 bg-secondary-container text-on-secondary-container font-headline font-bold text-lg rounded-xl shadow-lg active:scale-[0.98] transition-all hover:brightness-105 flex items-center justify-center gap-3">
+                Confirm
+                <span class="material-symbols-outlined" data-icon="arrow_forward">arrow_forward</span>
+</button>
+<p class="text-center text-on-surface-variant text-label-md opacity-60">
+                Securely encrypted and processed by JLF Systems.
+            </p>
+</div>
+</main>
+<!-- Visual Decor for Asymmetry and Depth -->
+<div class="fixed bottom-0 right-0 w-64 h-64 opacity-10 pointer-events-none -z-10 overflow-hidden">
+<div class="absolute inset-0 bg-primary-container rounded-full blur-3xl transform translate-x-1/2 translate-y-1/2"></div>
+</div>
+<!-- Background Layer for Visual Interest -->
+<section class="w-full max-w-7xl mx-auto px-6 mb-12">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6 items-center">
+<div class="relative rounded-xl overflow-hidden h-48 md:h-64 shadow-xl">
+<img alt="Secure Mobile Payment" class="w-full h-full object-cover" data-alt="A close-up of a person using a high-end smartphone to complete a secure digital transaction. The background features a blurred, vibrant urban environment in Osogbo during golden hour, reflecting the energy of the city. The lighting is warm and natural, emphasizing the sleek metallic surface of the phone and the crisp UI of the payment app. The composition is dynamic and sophisticated, aligned with a premium digital pulse aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDs4h64V_IeBPozr2TcTkveFyzeCd3lnMrJxlwY5WF-h4IQyEmoZOv5jiHeqWlA0d6QK6PDifZO_YE3YZOATnwCq6KlecTgxfzTjwppr3OTWef_uRDDu7omUMWjzJ5BAoCwUfcWKx8_z8mu4m10SeWlJbdeX2z4YysBoyWHqlAX6GXpqRjcI0WmIQ8h-ac3GLNvoU6ahlEX4hh5y31OPVUPjh93eR0mcqbbVyb4hJLGw72GbgwqVQy9ys1lTrghmugjV82CAeSTkN6o"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/60 to-transparent flex items-end p-6">
+<span class="text-on-primary font-headline font-bold text-lg">Safe &amp; Swift Deliveries</span>
+</div>
+</div>
+<div class="bg-surface-container-low p-8 rounded-xl flex flex-col justify-center">
+<div class="text-primary/40 mb-4">
+<span class="material-symbols-outlined text-4xl" data-icon="verified_user">verified_user</span>
+</div>
+<h4 class="font-headline font-bold text-primary text-xl mb-2">Enterprise-Grade Security</h4>
+<p class="text-on-surface-variant leading-relaxed">Your financial data is protected by industry-standard encryption. We never store your full card details on our servers.</p>
+</div>
+</div>
+</section>
+<!-- Suppressed BottomNavBar as this is a focused Transactional Screen -->
+</body></html>

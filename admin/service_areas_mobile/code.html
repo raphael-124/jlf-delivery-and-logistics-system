@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Service Areas - Urban Pulse Admin</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Work+Sans:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-background": "#191c1d",
+                        "outline-variant": "#c4c6d0",
+                        "inverse-primary": "#a9c7ff",
+                        "on-surface-variant": "#43474f",
+                        "tertiary": "#002e06",
+                        "inverse-surface": "#2e3132",
+                        "secondary-fixed-dim": "#ffb786",
+                        "on-error": "#ffffff",
+                        "surface-variant": "#e1e3e4",
+                        "secondary-container": "#fc820c",
+                        "surface-tint": "#405f90",
+                        "tertiary-fixed-dim": "#88d982",
+                        "primary-container": "#1a3c6b",
+                        "on-tertiary-fixed": "#002204",
+                        "on-secondary": "#ffffff",
+                        "primary-fixed": "#d6e3ff",
+                        "tertiary-fixed": "#a3f69c",
+                        "on-error-container": "#93000a",
+                        "secondary-fixed": "#ffdcc6",
+                        "inverse-on-surface": "#f0f1f2",
+                        "surface-bright": "#f8f9fa",
+                        "on-primary-fixed": "#001b3d",
+                        "on-primary-container": "#89a7dd",
+                        "primary": "#002651",
+                        "error": "#ba1a1a",
+                        "on-tertiary-container": "#69b966",
+                        "error-container": "#ffdad6",
+                        "surface": "#f8f9fa",
+                        "on-tertiary": "#ffffff",
+                        "tertiary-container": "#00470e",
+                        "surface-container-high": "#e7e8e9",
+                        "on-secondary-fixed": "#311300",
+                        "on-primary-fixed-variant": "#274776",
+                        "on-primary": "#ffffff",
+                        "surface-container-highest": "#e1e3e4",
+                        "on-secondary-container": "#5e2c00",
+                        "primary-fixed-dim": "#a9c7ff",
+                        "surface-dim": "#d9dadb",
+                        "surface-container-low": "#f3f4f5",
+                        "background": "#f8f9fa",
+                        "surface-container-lowest": "#ffffff",
+                        "on-tertiary-fixed-variant": "#005312",
+                        "on-surface": "#191c1d",
+                        "outline": "#747780",
+                        "on-secondary-fixed-variant": "#723600",
+                        "surface-container": "#edeeef",
+                        "secondary": "#964900"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Plus Jakarta Sans"],
+                        "display": ["Plus Jakarta Sans"],
+                        "body": ["Work Sans"],
+                        "label": ["Work Sans"]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background font-body select-none">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 flex justify-between items-center px-6 h-16 bg-[#002651] dark:bg-slate-950 shadow-[0_12px_24px_rgba(26,60,107,0.08)]">
+<div class="flex items-center gap-4">
+<button class="text-white hover:bg-[#1A3C6B] transition-colors p-2 rounded-full active:scale-95 duration-150">
+<span class="material-symbols-outlined">menu</span>
+</button>
+<h1 class="text-xl font-bold tracking-tight text-white font-headline">Urban Pulse</h1>
+</div>
+<div class="flex items-center gap-3">
+<span class="text-slate-300 font-label font-medium text-sm hidden sm:block">Admin Hub</span>
+<div class="w-10 h-10 rounded-full overflow-hidden border-2 border-[#FC820C]/30">
+<img alt="User profile photo" data-alt="A professional portrait of a tech administrator in a modern office environment. The image uses soft studio lighting with a color palette of deep navies and crisp whites. The background is slightly blurred to emphasize the subject who exudes confidence and authority, fitting a high-end corporate dashboard aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDFdVhljjZJGipFZcOUnS1zKEtRt1BMFTnPAhCNz0M12swQiytjqEll8egXQJU4dEGJhNvQZkz2j-rHLYNXaDAAb6qNuKBsGsYgcOdSEcil-JXPy9b9jlfzvJI-XUcsMf0V200g4DrMCT4SNFQwfUEzPRMKD2bpY3hlmOLj19PhNIEObHR_VOrzM80ETn8hySpY29L4xjqx7FPICXtreJcgF2-uH_YC-C98HP7Edy7B7nynDd76GE9HEGvDTvLjPqlPzixnKvYuHxhZ"/>
+</div>
+</div>
+</header>
+<!-- Main Canvas: Full Screen Map -->
+<main class="fixed inset-0 pt-16">
+<div class="relative w-full h-full bg-surface-container">
+<!-- Map Visualization Layer -->
+<div class="absolute inset-0 z-0">
+<img class="w-full h-full object-cover grayscale opacity-60" data-alt="A high-contrast, artistic aerial view of a sprawling geographic terrain representing Osun State. The map uses a sophisticated color palette of muted grays and deep navies, with vibrant orange geometric polygons highlighting specific service zones. The lighting is crisp, suggesting a digital interface overlay on a physical landscape." data-location="Osun State" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBabdl0hUleVZcK1Mg5J6YVv05y8nLp8ooUUrlnajq6_BqWqJhVmXpTxw7NyhRQFdj6hStJEQLW6e37uG8sHbciqjLsJ6Q0kzl60oe8fA0jaDyla3uuqdFrDrKYvcFONUk3Nhf7yfxrkS1XFFjxGhNW0gvHiGmyFoH_Oo5CDAOFssLdivS1DEtwLEwqfai5Vpbh1LQSZiaEn3iYn9Stp-qUVIZ2IoX_Ip37DXgjjNlVvFIOmNMD1bGEFWhvMuVBLBRXB7EmlMFLYIQJ"/>
+<!-- Overlay Polygons (Simulated UI) -->
+<svg class="absolute inset-0 w-full h-full pointer-events-none" preserveaspectratio="none" viewbox="0 0 1000 1000">
+<path d="M200,300 L450,250 L600,400 L500,600 L300,550 Z" fill="rgba(252, 130, 12, 0.2)" stroke="#FC820C" stroke-dasharray="4,4" stroke-width="2"></path>
+<path d="M650,200 L850,220 L900,450 L700,500 L600,350 Z" fill="rgba(0, 38, 81, 0.2)" stroke="#002651" stroke-width="2"></path>
+<path d="M100,650 L400,700 L350,900 L150,850 Z" fill="rgba(252, 130, 12, 0.15)" stroke="#FC820C" stroke-width="2"></path>
+</svg>
+</div>
+<!-- Map HUD Elements -->
+<div class="absolute top-4 left-4 z-10 space-y-2">
+<div class="bg-white/90 backdrop-blur-md px-4 py-2 rounded-xl shadow-lg flex items-center gap-3">
+<span class="w-3 h-3 rounded-full bg-secondary-container animate-pulse"></span>
+<span class="text-primary font-bold font-headline text-sm">LIVE: 142 Active Riders</span>
+</div>
+</div>
+<div class="absolute top-4 right-4 z-10 flex flex-col gap-2">
+<button class="w-12 h-12 bg-white rounded-xl shadow-lg flex items-center justify-center text-primary active:scale-95 transition-transform">
+<span class="material-symbols-outlined">layers</span>
+</button>
+<button class="w-12 h-12 bg-white rounded-xl shadow-lg flex items-center justify-center text-primary active:scale-95 transition-transform">
+<span class="material-symbols-outlined">my_location</span>
+</button>
+</div>
+<!-- Add Zone Action (Secondary Container Style) -->
+<div class="absolute bottom-64 right-6 z-20">
+<button class="flex items-center gap-2 bg-secondary-container text-on-secondary-container px-6 py-4 rounded-xl shadow-xl font-headline font-bold text-lg hover:scale-105 active:scale-95 transition-all">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">add_location_alt</span>
+                    Add Zone
+                </button>
+</div>
+</div>
+</main>
+<!-- Bottom Sheet Navigation Content -->
+<section class="fixed bottom-0 left-0 right-0 z-40 bg-white dark:bg-slate-900 rounded-t-[2.5rem] shadow-[0_-12px_40px_rgba(0,38,81,0.15)] max-h-[530px] flex flex-col transition-all">
+<!-- Handlebar -->
+<div class="flex justify-center py-4">
+<div class="w-12 h-1.5 bg-surface-container-highest rounded-full"></div>
+</div>
+<div class="px-6 pb-4 flex justify-between items-center">
+<h2 class="text-2xl font-extrabold font-headline text-primary dark:text-white tracking-tight">Service Zones</h2>
+<div class="flex items-center gap-2 bg-surface-container-low px-3 py-1 rounded-full text-xs font-bold text-outline uppercase tracking-widest">
+                Active: 08
+            </div>
+</div>
+<!-- Zone Cards List -->
+<div class="flex-1 overflow-y-auto no-scrollbar px-6 space-y-4 pb-24">
+<!-- Zone Card 1 -->
+<div class="bg-surface-container-lowest p-5 rounded-[2rem] shadow-[0_8px_16px_rgba(26,60,107,0.04)] border border-outline-variant/10">
+<div class="flex justify-between items-start mb-4">
+<div>
+<h3 class="text-xl font-bold font-headline text-primary">Osogbo Central</h3>
+<p class="text-sm text-outline font-medium">Urban Hub • 12.4 km²</p>
+</div>
+<div class="flex items-center gap-2">
+<span class="text-xs font-bold font-label text-tertiary bg-tertiary-fixed/30 px-2 py-1 rounded-lg">OPERATIONAL</span>
+<div class="w-12 h-6 bg-secondary-container rounded-full relative flex items-center px-1">
+<div class="w-4 h-4 bg-white rounded-full absolute right-1"></div>
+</div>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<div class="bg-surface-container-low p-3 rounded-2xl">
+<p class="text-[10px] text-outline font-bold uppercase tracking-tighter mb-1">Riders Online</p>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary-container text-sm">directions_bike</span>
+<span class="text-lg font-bold text-primary">48</span>
+</div>
+</div>
+<div class="bg-surface-container-low p-3 rounded-2xl">
+<p class="text-[10px] text-outline font-bold uppercase tracking-tighter mb-1">Pending Orders</p>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary-container text-sm">receipt_long</span>
+<span class="text-lg font-bold text-primary">12</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Zone Card 2 -->
+<div class="bg-surface-container-lowest p-5 rounded-[2rem] shadow-[0_8px_16px_rgba(26,60,107,0.04)] border border-outline-variant/10">
+<div class="flex justify-between items-start mb-4">
+<div>
+<h3 class="text-xl font-bold font-headline text-primary">Ife North</h3>
+<p class="text-sm text-outline font-medium">Educational District • 8.2 km²</p>
+</div>
+<div class="flex items-center gap-2">
+<span class="text-xs font-bold font-label text-tertiary bg-tertiary-fixed/30 px-2 py-1 rounded-lg">OPERATIONAL</span>
+<div class="w-12 h-6 bg-secondary-container rounded-full relative flex items-center px-1">
+<div class="w-4 h-4 bg-white rounded-full absolute right-1"></div>
+</div>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<div class="bg-surface-container-low p-3 rounded-2xl">
+<p class="text-[10px] text-outline font-bold uppercase tracking-tighter mb-1">Riders Online</p>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary-container text-sm">directions_bike</span>
+<span class="text-lg font-bold text-primary">24</span>
+</div>
+</div>
+<div class="bg-surface-container-low p-3 rounded-2xl">
+<p class="text-[10px] text-outline font-bold uppercase tracking-tighter mb-1">Pending Orders</p>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary-container text-sm">receipt_long</span>
+<span class="text-lg font-bold text-primary">05</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Zone Card 3 (Maintenance/Inactive) -->
+<div class="bg-surface-container p-5 rounded-[2rem] border border-outline-variant/20 opacity-80">
+<div class="flex justify-between items-start mb-4">
+<div>
+<h3 class="text-xl font-bold font-headline text-on-surface-variant">Ede South</h3>
+<p class="text-sm text-outline font-medium">Expansion Zone • 15.1 km²</p>
+</div>
+<div class="flex items-center gap-2">
+<span class="text-xs font-bold font-label text-error bg-error-container px-2 py-1 rounded-lg">INACTIVE</span>
+<div class="w-12 h-6 bg-outline-variant rounded-full relative flex items-center px-1">
+<div class="w-4 h-4 bg-white rounded-full absolute left-1"></div>
+</div>
+</div>
+</div>
+<div class="flex items-center gap-2 text-error text-xs font-bold">
+<span class="material-symbols-outlined text-sm">info</span>
+                    Disabled by Admin for System Maintenance
+                </div>
+</div>
+</div>
+</section>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 w-full z-50 flex justify-around items-center px-4 pb-4 pt-2 bg-[#1A3C6B]/90 dark:bg-slate-900/90 backdrop-blur-xl rounded-t-[2rem] shadow-[0_-8px_20px_rgba(0,0,0,0.1)]">
+<a class="flex flex-col items-center justify-center text-white/70 px-5 py-2 hover:text-white transition-all" href="#">
+<span class="material-symbols-outlined">explore</span>
+<span class="font-label text-[11px] font-semibold mt-1">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-[#FC820C] text-[#002651] rounded-2xl px-5 py-2 scale-90 duration-200" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">receipt_long</span>
+<span class="font-label text-[11px] font-semibold mt-1">Orders</span>
+</a>
+<a class="flex flex-col items-center justify-center text-white/70 px-5 py-2 hover:text-white transition-all" href="#">
+<span class="material-symbols-outlined">payments</span>
+<span class="font-label text-[11px] font-semibold mt-1">Earnings</span>
+</a>
+<a class="flex flex-col items-center justify-center text-white/70 px-5 py-2 hover:text-white transition-all" href="#">
+<span class="material-symbols-outlined">person</span>
+<span class="font-label text-[11px] font-semibold mt-1">Profile</span>
+</a>
+</nav>
+</body></html>

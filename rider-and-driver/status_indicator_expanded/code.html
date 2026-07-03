@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>JIT Delivery - Driver Dashboard</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Work+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                "surface-container": "#edeeef",
+                "surface": "#f8f9fa",
+                "tertiary-fixed-dim": "#88d982",
+                "tertiary-container": "#00470e",
+                "secondary-container": "#fc820c",
+                "on-surface-variant": "#43474f",
+                "on-background": "#191c1d",
+                "error": "#ba1a1a",
+                "primary-fixed": "#d6e3ff",
+                "inverse-primary": "#a9c7ff",
+                "tertiary": "#002e06",
+                "inverse-surface": "#2e3132",
+                "on-secondary-container": "#5e2c00",
+                "secondary": "#964900",
+                "surface-container-lowest": "#ffffff",
+                "on-surface": "#191c1d",
+                "surface-variant": "#e1e3e4",
+                "surface-bright": "#f8f9fa",
+                "on-secondary-fixed": "#311300",
+                "on-tertiary-fixed": "#002204",
+                "secondary-fixed": "#ffdcc6",
+                "on-primary-fixed": "#001b3d",
+                "on-tertiary-container": "#69b966",
+                "on-primary-fixed-variant": "#274776",
+                "primary-container": "#1a3c6b",
+                "tertiary-fixed": "#a3f69c",
+                "on-tertiary-fixed-variant": "#005312",
+                "outline": "#747780",
+                "on-secondary": "#ffffff",
+                "on-secondary-fixed-variant": "#723600",
+                "on-primary": "#ffffff",
+                "on-error-container": "#93000a",
+                "surface-container-highest": "#e1e3e4",
+                "surface-container-high": "#e7e8e9",
+                "error-container": "#ffdad6",
+                "outline-variant": "#c4c6d0",
+                "background": "#f8f9fa",
+                "surface-container-low": "#f3f4f5",
+                "primary": "#002651",
+                "on-error": "#ffffff",
+                "secondary-fixed-dim": "#ffb786",
+                "on-tertiary": "#ffffff",
+                "surface-tint": "#405f90",
+                "surface-dim": "#d9dadb",
+                "primary-fixed-dim": "#a9c7ff",
+                "on-primary-container": "#89a7dd",
+                "inverse-on-surface": "#f0f1f2"
+            },
+            "borderRadius": {
+                "DEFAULT": "0.25rem",
+                "lg": "0.5rem",
+                "xl": "1.5rem",
+                "full": "9999px"
+            },
+            "fontFamily": {
+                "headline": ["Plus Jakarta Sans"],
+                "display": ["Plus Jakarta Sans"],
+                "body": ["Work Sans"],
+                "label": ["Work Sans"]
+            }
+          }
+        }
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body { font-family: 'Work Sans', sans-serif; }
+        h1, h2, h3, h4 { font-family: 'Plus Jakarta Sans', sans-serif; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface min-h-screen flex flex-col overflow-x-hidden">
+<!-- Top Status Bar (Persistent Shell Component) -->
+<header class="bg-primary-container text-on-primary-container shadow-md docked full-width top-0 z-50 flex justify-between items-center w-full px-6 py-4">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-on-primary-container">menu</span>
+<div class="flex items-center gap-2 bg-tertiary-fixed text-on-tertiary-fixed px-3 py-1 rounded-full text-xs font-bold tracking-wider">
+<span class="w-2 h-2 rounded-full bg-on-tertiary-fixed-variant animate-pulse"></span>
+                ONLINE
+            </div>
+</div>
+<div class="text-center">
+<p class="font-headline text-headline-sm font-bold tracking-tight text-white">3 deliveries today</p>
+</div>
+<div class="flex items-center gap-1 group cursor-pointer transition-transform active:scale-95">
+<span class="font-headline text-xl font-black text-secondary-container">₦4,200</span>
+<span class="material-symbols-outlined text-secondary-container">expand_more</span>
+</div>
+</header>
+<!-- Main Content Canvas -->
+<main class="flex-grow p-6 space-y-8 pb-32">
+<!-- Welcome Section (Sophisticated Localism) -->
+<section class="relative h-64 rounded-xl overflow-hidden shadow-2xl group">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A cinematic wide shot of a delivery rider on a sleek motorcycle navigating the vibrant and bustling streets of Osogbo, Osun State, during the golden hour. The warm sun casts long, dramatic shadows across the pavement, while the deep navy and bright orange of the delivery gear pop against the earth-toned city background. The atmosphere is energetic and fast-paced, reflecting a premium and reliable urban digital infrastructure." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDsjn-UlFaAT3IFebM-EPE6E-zRLH2tLN2dmzrP2X_rve9daergQKBTMocr0PHLjhJZri-8PgY8PhMqUacqUNs45hMQ_OFpJHS4TCtDEtm4_QSk6nUjYAmfkZkQrY4Cngcl5RWyOfJHWGUyCiwoMi0I3RFIKp9ejstHYKfUdR2v7RP_QcYwcH0jQHXZu0ZjAdhhFUu2piWInj2-rii9fhe1xLv99OoUB-wmVR6AmoaFL9l4SZnRKmfj2RhroYq3ZtgsrhlNKSz1HNjT"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary-container via-primary-container/40 to-transparent p-6 flex flex-col justify-end">
+<h1 class="text-white font-display text-3xl font-extrabold tracking-tight leading-none">Welcome back,<br/>Aremu Babatunde</h1>
+<p class="text-on-primary-container font-medium mt-2">Osogbo Central • #OS-99281</p>
+</div>
+</section>
+<!-- Bento Grid Stats & Actions -->
+<section class="grid grid-cols-2 gap-4">
+<!-- Active Task Card -->
+<div class="col-span-2 bg-surface-container-lowest p-6 rounded-xl border-l-4 border-secondary-container shadow-sm">
+<div class="flex justify-between items-start mb-4">
+<span class="bg-secondary-container/10 text-secondary px-3 py-1 rounded-full text-[10px] font-bold tracking-widest uppercase">Ongoing Order</span>
+<span class="text-on-surface-variant text-xs">Pickup in 4 mins</span>
+</div>
+<h3 class="font-headline text-xl font-bold text-primary">Iwo Road Interchange</h3>
+<p class="text-on-surface-variant text-sm mt-1">Order #88219 • 2.4km remaining</p>
+<button class="w-full mt-6 bg-secondary-container text-on-secondary-container font-bold py-4 rounded-xl transition-all active:scale-[0.98] shadow-lg shadow-secondary-container/20">
+                    Open Navigation
+                </button>
+</div>
+<!-- Earnings Breakdown (Bento Item 1) -->
+<div class="bg-primary-container p-5 rounded-xl flex flex-col justify-between aspect-square">
+<span class="material-symbols-outlined text-secondary-container text-3xl">payments</span>
+<div>
+<p class="text-on-primary-container text-xs font-medium">Daily Target</p>
+<p class="text-white font-headline text-2xl font-bold leading-tight">85%</p>
+<div class="w-full h-1.5 bg-white/20 rounded-full mt-2 overflow-hidden">
+<div class="w-[85%] h-full bg-secondary-container rounded-full"></div>
+</div>
+</div>
+</div>
+<!-- Safety SOS (Bento Item 2) -->
+<div class="bg-secondary-container p-5 rounded-xl flex flex-col justify-between aspect-square transition-all active:scale-95 shadow-xl shadow-secondary-container/20">
+<span class="material-symbols-outlined text-white text-3xl" style="font-variation-settings: 'FILL' 1;">security</span>
+<div>
+<p class="text-on-secondary-container text-xs font-bold uppercase tracking-widest">Emergency</p>
+<p class="text-on-secondary-container font-headline text-2xl font-black">SOS</p>
+</div>
+</div>
+</section>
+<!-- Activity History (The "No Divider" Mandate) -->
+<section class="space-y-4">
+<div class="flex justify-between items-end">
+<h2 class="font-headline text-xl font-extrabold text-primary">Recent Activity</h2>
+<span class="text-primary font-bold text-sm">View All</span>
+</div>
+<div class="space-y-4">
+<!-- Activity Item 1 -->
+<div class="bg-surface-container-low p-5 rounded-xl flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-primary-container flex items-center justify-center">
+<span class="material-symbols-outlined text-secondary-container" style="font-variation-settings: 'FILL' 1;">local_shipping</span>
+</div>
+<div class="flex-grow">
+<p class="font-headline font-bold text-primary">Delivery Completed</p>
+<p class="text-on-surface-variant text-xs">Obafemi Awolowo Way • 14:20</p>
+</div>
+<div class="text-right">
+<p class="font-headline font-black text-primary">₦1,400</p>
+</div>
+</div>
+<!-- Activity Item 2 (Zebra Striping / Background Shift) -->
+<div class="bg-surface-container-lowest p-5 rounded-xl flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-surface-container flex items-center justify-center">
+<span class="material-symbols-outlined text-on-surface-variant" style="font-variation-settings: 'FILL' 1;">local_shipping</span>
+</div>
+<div class="flex-grow">
+<p class="font-headline font-bold text-primary">Delivery Completed</p>
+<p class="text-on-surface-variant text-xs">Secretariat Road • 11:45</p>
+</div>
+<div class="text-right">
+<p class="font-headline font-black text-primary">₦1,200</p>
+</div>
+</div>
+<!-- Activity Item 3 -->
+<div class="bg-surface-container-low p-5 rounded-xl flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-primary-container flex items-center justify-center">
+<span class="material-symbols-outlined text-secondary-container" style="font-variation-settings: 'FILL' 1;">local_shipping</span>
+</div>
+<div class="flex-grow">
+<p class="font-headline font-bold text-primary">Delivery Completed</p>
+<p class="text-on-surface-variant text-xs">Oja Oba Market • 09:30</p>
+</div>
+<div class="text-right">
+<p class="font-headline font-black text-primary">₦1,600</p>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Persistent Bottom Navigation Bar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 pb-4 pt-2 bg-primary-container/90 backdrop-blur-md shadow-[0_-4px_24px_rgba(26,60,107,0.15)] rounded-t-xl">
+<a class="flex flex-col items-center justify-center bg-secondary-container text-on-secondary-container rounded-xl px-4 py-1.5 transition-all duration-300 ease-in-out" href="#">
+<span class="material-symbols-outlined">local_shipping</span>
+<span class="font-label text-label-md font-medium">Orders</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-primary-fixed-variant opacity-70 px-4 py-1.5 hover:bg-primary-container transition-all duration-300 ease-in-out" href="#">
+<span class="material-symbols-outlined">payments</span>
+<span class="font-label text-label-md font-medium">Earnings</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-primary-fixed-variant opacity-70 px-4 py-1.5 hover:bg-primary-container transition-all duration-300 ease-in-out" href="#">
+<span class="material-symbols-outlined">explore</span>
+<span class="font-label text-label-md font-medium">Map</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-primary-fixed-variant opacity-70 px-4 py-1.5 hover:bg-primary-container transition-all duration-300 ease-in-out" href="#">
+<span class="material-symbols-outlined">person</span>
+<span class="font-label text-label-md font-medium">Profile</span>
+</a>
+</nav>
+<!-- Earnings Breakdown Card (Hidden state/Expanded Logic) -->
+<!-- Note: Following instructions to represent the expansion "Tappable expands to mini card" via UI structure -->
+<div class="hidden fixed top-20 right-6 w-64 bg-surface-container-lowest rounded-xl shadow-2xl z-[60] border-t-4 border-secondary-container overflow-hidden">
+<div class="p-4 space-y-3">
+<div class="flex justify-between items-center">
+<p class="text-on-surface-variant text-xs font-bold">Base Fare</p>
+<p class="text-primary font-bold">₦3,200</p>
+</div>
+<div class="flex justify-between items-center">
+<p class="text-on-surface-variant text-xs font-bold">Incentives</p>
+<p class="text-tertiary font-bold">+₦800</p>
+</div>
+<div class="flex justify-between items-center">
+<p class="text-on-surface-variant text-xs font-bold">Tips</p>
+<p class="text-tertiary font-bold">+₦200</p>
+</div>
+<div class="pt-3 border-t border-surface-container">
+<div class="flex justify-between items-center">
+<p class="text-primary font-black">Total</p>
+<p class="text-secondary font-black text-lg">₦4,200</p>
+</div>
+</div>
+</div>
+</div>
+</body></html>

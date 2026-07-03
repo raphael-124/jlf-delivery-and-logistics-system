@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Work+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-dim": "#d9dadb",
+                    "surface-container-highest": "#e1e3e4",
+                    "primary-container": "#1a3c6b",
+                    "outline": "#747780",
+                    "on-surface-variant": "#43474f",
+                    "on-primary": "#ffffff",
+                    "on-tertiary-fixed": "#002204",
+                    "secondary-fixed": "#ffdcc6",
+                    "surface-bright": "#f8f9fa",
+                    "on-secondary-fixed": "#311300",
+                    "secondary-container": "#fc820c",
+                    "inverse-primary": "#a9c7ff",
+                    "on-primary-fixed": "#001b3d",
+                    "surface-container-high": "#e7e8e9",
+                    "surface-tint": "#405f90",
+                    "surface-variant": "#e1e3e4",
+                    "on-error-container": "#93000a",
+                    "background": "#f8f9fa",
+                    "tertiary-fixed": "#a3f69c",
+                    "on-secondary-container": "#5e2c00",
+                    "inverse-on-surface": "#f0f1f2",
+                    "tertiary-container": "#00470e",
+                    "on-primary-fixed-variant": "#274776",
+                    "surface": "#f8f9fa",
+                    "secondary": "#964900",
+                    "on-tertiary-container": "#69b966",
+                    "tertiary": "#002e06",
+                    "error": "#ba1a1a",
+                    "on-background": "#191c1d",
+                    "secondary-fixed-dim": "#ffb786",
+                    "on-error": "#ffffff",
+                    "surface-container-low": "#f3f4f5",
+                    "surface-container": "#edeeef",
+                    "on-tertiary-fixed-variant": "#005312",
+                    "error-container": "#ffdad6",
+                    "outline-variant": "#c4c6d0",
+                    "tertiary-fixed-dim": "#88d982",
+                    "primary-fixed": "#d6e3ff",
+                    "on-surface": "#191c1d",
+                    "inverse-surface": "#2e3132",
+                    "on-tertiary": "#ffffff",
+                    "primary-fixed-dim": "#a9c7ff",
+                    "primary": "#002651",
+                    "on-secondary-fixed-variant": "#723600",
+                    "on-secondary": "#ffffff",
+                    "on-primary-container": "#89a7dd",
+                    "surface-container-lowest": "#ffffff"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Plus Jakarta Sans"],
+                    "display": ["Plus Jakarta Sans"],
+                    "body": ["Work Sans"],
+                    "label": ["Work Sans"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            display: inline-block;
+            line-height: 1;
+            text-transform: none;
+            letter-spacing: normal;
+            word-wrap: normal;
+            white-space: nowrap;
+            direction: ltr;
+        }
+        .profile-mesh-gradient {
+            background-color: #1a3c6b;
+            background-image: 
+                radial-gradient(at 0% 0%, #002651 0px, transparent 50%),
+                radial-gradient(at 100% 0%, #fc820c 0px, transparent 50%),
+                radial-gradient(at 100% 100%, #964900 0px, transparent 50%),
+                radial-gradient(at 0% 100%, #1a3c6b 0px, transparent 50%);
+        }
+        body { font-family: 'Work Sans', sans-serif; }
+        h1, h2, h3 { font-family: 'Plus Jakarta Sans', sans-serif; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background min-h-screen pb-32">
+<!-- TopAppBar -->
+<header class="w-full top-0 sticky bg-primary-container dark:bg-primary flex justify-between items-center px-4 h-16 w-full z-50">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full overflow-hidden border-2 border-on-primary-container">
+<img alt="user profile picture" class="w-full h-full object-cover" data-alt="A professional studio portrait of a confident Nigerian male rider with a friendly expression. He is wearing a clean, modern uniform in deep navy blue. The lighting is warm and cinematic, highlighting his features against a soft, blurred urban background of Osogbo at dusk. The overall aesthetic is high-end, editorial, and trustworthy." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCqD5brU56auknkys171hWoAejr7fHLwC2YWl9R6mSCUrbCpeT6LW59_hHmGGQ-CwXiphuRlnHOU3ctU8n-I8pGdtKftuNm9mXiQKVPc7VhnBc0wvYifAShpN-gSnYsGLQVPUnqDrxnPLjyj5VS8FxJSXgX0RrR2JHjjea0WFyuf6RApZzUWMDEp_OvRuQjJM_mpmAOFZ0CnEb4nbecCk9RCQuV4PCKXTkZBxR-8bX0TqSJGw7-TtV8XZJCUS0-x1Y21IzTfwFSXf5k"/>
+</div>
+<span class="font-headline font-bold text-xl text-on-primary">JLF Delivery</span>
+</div>
+<button class="text-on-primary dark:text-on-primary hover:opacity-80 transition-opacity active:scale-95 transition-transform">
+<span class="material-symbols-outlined" data-icon="notifications">notifications</span>
+</button>
+</header>
+<main class="max-w-md mx-auto px-6 py-8">
+<!-- Hero Profile Section -->
+<section class="mb-10 text-center flex flex-col items-center">
+<div class="relative group">
+<div class="absolute -inset-1 profile-mesh-gradient rounded-full blur opacity-25 group-hover:opacity-40 transition duration-1000 group-hover:duration-200"></div>
+<div class="relative w-32 h-32 rounded-full border-4 border-surface-container-lowest overflow-hidden shadow-xl mb-4 bg-primary-container flex items-center justify-center">
+<span class="text-4xl font-headline font-extrabold text-on-primary">OR</span>
+</div>
+<div class="absolute bottom-4 right-1 bg-secondary-container text-on-secondary-container p-1.5 rounded-full shadow-lg">
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">edit</span>
+</div>
+</div>
+<h1 class="text-3xl font-bold tracking-tight text-primary mb-1">Osun Rider</h1>
+<div class="flex items-center gap-2 px-4 py-1 bg-surface-container-high rounded-full">
+<span class="material-symbols-outlined text-secondary text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="text-label-md font-bold text-on-surface">4.9 Rating</span>
+<span class="text-outline-variant">|</span>
+<span class="text-label-md text-on-surface-variant">Verified Partner</span>
+</div>
+</section>
+<!-- Stats Grid (Bento Style) -->
+<section class="grid grid-cols-2 gap-4 mb-10">
+<div class="bg-surface-container-lowest p-5 rounded-xl shadow-[0_12px_24px_rgba(26,60,107,0.04)] flex flex-col gap-1 border-l-4 border-secondary-container">
+<span class="text-label-md text-on-surface-variant font-medium">Deliveries</span>
+<span class="text-2xl font-headline font-extrabold text-primary">1,248</span>
+</div>
+<div class="bg-surface-container-lowest p-5 rounded-xl shadow-[0_12px_24px_rgba(26,60,107,0.04)] flex flex-col gap-1 border-l-4 border-primary">
+<span class="text-label-md text-on-surface-variant font-medium">Earned</span>
+<span class="text-2xl font-headline font-extrabold text-primary">₦42.5k</span>
+</div>
+</section>
+<!-- Menu List (No Divider Mandate) -->
+<section class="flex flex-col gap-2">
+<h2 class="text-headline-md font-bold text-primary px-2 mb-2">Account Settings</h2>
+<!-- Menu Item -->
+<button class="group w-full flex items-center justify-between p-4 rounded-xl bg-surface-container-low hover:bg-surface-container-high transition-colors active:scale-[0.98] transition-transform">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-lg bg-surface-container-lowest flex items-center justify-center text-primary-container">
+<span class="material-symbols-outlined" data-icon="location_on">location_on</span>
+</div>
+<span class="text-body-lg font-medium text-on-surface">Address Management</span>
+</div>
+<span class="material-symbols-outlined text-outline-variant group-hover:text-primary transition-colors" data-icon="chevron_right">chevron_right</span>
+</button>
+<button class="group w-full flex items-center justify-between p-4 rounded-xl bg-surface-container-low hover:bg-surface-container-high transition-colors active:scale-[0.98] transition-transform">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-lg bg-surface-container-lowest flex items-center justify-center text-primary-container">
+<span class="material-symbols-outlined" data-icon="bookmark">bookmark</span>
+</div>
+<span class="text-body-lg font-medium text-on-surface">Saved Locations</span>
+</div>
+<span class="material-symbols-outlined text-outline-variant group-hover:text-primary transition-colors" data-icon="chevron_right">chevron_right</span>
+</button>
+<button class="group w-full flex items-center justify-between p-4 rounded-xl bg-surface-container-low hover:bg-surface-container-high transition-colors active:scale-[0.98] transition-transform">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-lg bg-surface-container-lowest flex items-center justify-center text-primary-container">
+<span class="material-symbols-outlined" data-icon="history">history</span>
+</div>
+<span class="text-body-lg font-medium text-on-surface">Order History</span>
+</div>
+<span class="material-symbols-outlined text-outline-variant group-hover:text-primary transition-colors" data-icon="chevron_right">chevron_right</span>
+</button>
+<button class="group w-full flex items-center justify-between p-4 rounded-xl bg-surface-container-low hover:bg-surface-container-high transition-colors active:scale-[0.98] transition-transform">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-lg bg-surface-container-lowest flex items-center justify-center text-primary-container">
+<span class="material-symbols-outlined" data-icon="notifications">notifications</span>
+</div>
+<span class="text-body-lg font-medium text-on-surface">Notifications</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="bg-secondary-container text-on-secondary-container px-2 py-0.5 rounded-full text-[10px] font-bold">NEW</span>
+<span class="material-symbols-outlined text-outline-variant group-hover:text-primary transition-colors" data-icon="chevron_right">chevron_right</span>
+</div>
+</button>
+<button class="group w-full flex items-center justify-between p-4 rounded-xl bg-surface-container-low hover:bg-surface-container-high transition-colors active:scale-[0.98] transition-transform">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-lg bg-surface-container-lowest flex items-center justify-center text-primary-container">
+<span class="material-symbols-outlined" data-icon="settings">settings</span>
+</div>
+<span class="text-body-lg font-medium text-on-surface">Settings</span>
+</div>
+<span class="material-symbols-outlined text-outline-variant group-hover:text-primary transition-colors" data-icon="chevron_right">chevron_right</span>
+</button>
+<!-- Danger Zone -->
+<div class="mt-4 pt-4">
+<button class="group w-full flex items-center justify-between p-4 rounded-xl bg-error-container/20 hover:bg-error-container/40 transition-colors active:scale-[0.98] transition-transform">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-lg bg-surface-container-lowest flex items-center justify-center text-error">
+<span class="material-symbols-outlined" data-icon="logout">logout</span>
+</div>
+<span class="text-body-lg font-bold text-error">Log Out</span>
+</div>
+<span class="material-symbols-outlined text-error" data-icon="trending_flat">trending_flat</span>
+</button>
+</div>
+</section>
+<!-- Referral Card -->
+<section class="mt-8">
+<div class="relative overflow-hidden rounded-2xl profile-mesh-gradient p-6 text-on-primary">
+<div class="absolute top-0 right-0 p-4 opacity-10">
+<span class="material-symbols-outlined text-9xl">card_giftcard</span>
+</div>
+<h3 class="text-xl font-bold mb-2">Refer a Friend</h3>
+<p class="text-on-primary-container text-sm mb-4 leading-relaxed max-w-[70%]">Earn up to ₦2,000 for every rider you refer to the JLF network.</p>
+<button class="bg-secondary-container text-on-secondary-container px-6 py-2 rounded-xl font-bold text-sm shadow-lg active:scale-95 transition-all">
+                    Get Invite Link
+                </button>
+</div>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 w-full flex justify-around items-center px-6 py-3 pb-safe bg-primary-container/90 dark:bg-primary/95 z-50 backdrop-blur-md shadow-[0_-12px_24px_rgba(26,60,107,0.08)]">
+<a class="flex flex-col items-center justify-center text-on-primary-fixed-variant hover:text-secondary-container transition-colors active:scale-90 transition-all duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="home">home</span>
+<span class="font-label text-label-md">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-primary-fixed-variant hover:text-secondary-container transition-colors active:scale-90 transition-all duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="package_2">package_2</span>
+<span class="font-label text-label-md">Orders</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-secondary-container text-on-secondary-container rounded-xl px-4 py-1.5 active:scale-90 transition-all duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="person" style="font-variation-settings: 'FILL' 1;">person</span>
+<span class="font-label text-label-md">Profile</span>
+</a>
+</nav>
+</body></html>

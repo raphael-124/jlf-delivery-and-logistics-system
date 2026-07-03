@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Work+Sans:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "background": "#f8f9fa",
+                    "tertiary-fixed": "#a3f69c",
+                    "inverse-surface": "#2e3132",
+                    "on-tertiary-fixed-variant": "#005312",
+                    "on-surface": "#191c1d",
+                    "surface-bright": "#f8f9fa",
+                    "on-secondary-container": "#5e2c00",
+                    "inverse-primary": "#a9c7ff",
+                    "on-error": "#ffffff",
+                    "surface": "#f8f9fa",
+                    "on-surface-variant": "#43474f",
+                    "error": "#ba1a1a",
+                    "surface-dim": "#d9dadb",
+                    "outline-variant": "#c4c6d0",
+                    "on-primary-container": "#89a7dd",
+                    "on-secondary": "#ffffff",
+                    "inverse-on-surface": "#f0f1f2",
+                    "on-secondary-fixed-variant": "#723600",
+                    "tertiary-container": "#00470e",
+                    "on-tertiary-container": "#69b966",
+                    "outline": "#747780",
+                    "surface-container-low": "#f3f4f5",
+                    "surface-container-highest": "#e1e3e4",
+                    "surface-container-high": "#e7e8e9",
+                    "on-primary-fixed": "#001b3d",
+                    "secondary-fixed-dim": "#ffb786",
+                    "secondary-fixed": "#ffdcc6",
+                    "primary-fixed-dim": "#a9c7ff",
+                    "tertiary-fixed-dim": "#88d982",
+                    "primary-container": "#1a3c6b",
+                    "surface-variant": "#e1e3e4",
+                    "on-primary": "#ffffff",
+                    "secondary-container": "#fc820c",
+                    "on-error-container": "#93000a",
+                    "secondary": "#964900",
+                    "surface-tint": "#405f90",
+                    "tertiary": "#002e06",
+                    "primary-fixed": "#d6e3ff",
+                    "on-secondary-fixed": "#311300",
+                    "error-container": "#ffdad6",
+                    "on-background": "#191c1d",
+                    "surface-container": "#edeeef",
+                    "primary": "#002651",
+                    "on-tertiary-fixed": "#002204",
+                    "on-tertiary": "#ffffff",
+                    "on-primary-fixed-variant": "#274776",
+                    "surface-container-lowest": "#ffffff"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "1.5rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Plus Jakarta Sans"],
+                    "display": ["Plus Jakarta Sans"],
+                    "body": ["Work Sans"],
+                    "label": ["Work Sans"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body { font-family: 'Work Sans', sans-serif; }
+        h1, h2, h3 { font-family: 'Plus Jakarta Sans', sans-serif; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background min-h-screen pb-32">
+<!-- TopAppBar -->
+<header class="bg-primary-container flex justify-between items-center px-6 py-4 w-full z-50 fixed top-0 shadow-[0_12px_24px_rgba(26,60,107,0.08)]">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full overflow-hidden bg-primary ring-2 ring-on-primary-container/30">
+<img alt="Driver Profile Photo" class="w-full h-full object-cover" data-alt="A professional headshot of a friendly Nigerian delivery driver wearing a clean navy blue uniform. The lighting is soft and natural, suggesting an early morning start. The background is a slightly blurred urban environment in Osogbo, maintaining a modern and trustworthy light-mode aesthetic with deep navy accents." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBemT6D2a_i_c5XGCFaVCo5L8QATV_o1d9KUdC752LvYnbRE-XXd0RfwIRlZyBsZXRmy9YOnxHbqM2gRbxMSMCiRL1sa6KL7a28RBaYeNpHZU6enbYLfIyeLflQMu5o3QHEWG1wNvTIJWgIfSSMSKli3kIROsG3EiUTGTKHnGpMulAID1vT-Yo8u4b2Bc7JtgEezrKJmyfHlj2KdpaoqHrip2wO_4Y_P1YOgoyjqjeTuew4npTIkHv6nPSkiY9c5jBL0e6wpnEtONdG"/>
+</div>
+<span class="font-headline font-bold text-xl text-on-primary tracking-tighter">JIT Delivery</span>
+</div>
+<div class="flex items-center gap-4">
+<button class="text-on-primary/70 hover:bg-primary/50 transition-colors p-2 rounded-full active:scale-95 duration-200">
+<span class="material-symbols-outlined">sensors</span>
+</button>
+</div>
+</header>
+<main class="pt-24 px-6 max-w-2xl mx-auto">
+<!-- Header Section with Edit Button -->
+<div class="flex justify-between items-end mb-8">
+<div>
+<span class="text-secondary font-bold tracking-widest text-xs uppercase">Vehicle Registry</span>
+<h1 class="text-primary text-4xl font-extrabold tracking-tight mt-1">My Ride</h1>
+</div>
+<button class="bg-surface-container-highest text-primary px-6 py-2 rounded-xl font-bold flex items-center gap-2 hover:bg-surface-container-high active:scale-95 transition-all">
+<span class="material-symbols-outlined text-[20px]">edit</span>
+<span>Edit</span>
+</button>
+</div>
+<!-- Main Vehicle Photo Card -->
+<div class="relative group mb-10">
+<div class="absolute -inset-2 bg-gradient-to-tr from-primary/10 to-secondary-container/10 rounded-[2rem] blur-xl opacity-50"></div>
+<div class="relative bg-surface-container-lowest rounded-xl overflow-hidden shadow-[0_12px_24px_rgba(26,60,107,0.08)]">
+<img alt="Delivery Bike" class="w-full h-72 object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A sleek, well-maintained black and navy blue delivery motorcycle parked on a clean paved street in a modern West African city. The bike features a prominent rear delivery box. The composition is dynamic and slightly asymmetrical, shot during golden hour with warm sunlight highlighting the metallic textures, following a premium editorial photography style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDIvVGVf0H4Q5r0_pMEZcIVrGaGM9sj_ZKnbiqthP_UJYmXxT8ste7nOzvaTHLDQagzHmkK7PtOGih2LO2ZtCWDmAoCbg-tKJg7j0MvxSy7cJJm0RF55wT2Lb8qpN2mJHO_EnBGObAZm9R4x8LhCq0vDiTQZhADl2VP4_xX5qwmr5jb2BKqS8xS1EPedDX6bT8hFLfkpJU94AlUXxi0uIHJgJjc-dVXQq9fEmQ4WxlIy3Jjcp1rBVlcHs6iuRg8sI_Ma5eKBr6A1410"/>
+<div class="absolute bottom-0 left-0 right-0 p-6 bg-gradient-to-t from-primary/80 to-transparent">
+<span class="bg-secondary-container text-on-secondary-container px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider">Active Status</span>
+<h2 class="text-white text-2xl font-bold mt-2">Yamaha Crux Rev</h2>
+</div>
+</div>
+</div>
+<!-- Vehicle Details Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+<!-- Row 1 -->
+<div class="bg-surface-container-low p-6 rounded-xl flex flex-col gap-1 transition-all hover:bg-surface-container">
+<span class="text-on-surface-variant text-xs font-medium uppercase tracking-widest">Type</span>
+<span class="text-primary text-xl font-bold">Bike</span>
+</div>
+<div class="bg-surface-container-lowest p-6 rounded-xl flex flex-col gap-1 transition-all hover:bg-surface-container-low">
+<span class="text-on-surface-variant text-xs font-medium uppercase tracking-widest">Make</span>
+<span class="text-primary text-xl font-bold">Yamaha</span>
+</div>
+<!-- Row 2 -->
+<div class="bg-surface-container-lowest p-6 rounded-xl flex flex-col gap-1 transition-all hover:bg-surface-container-low">
+<span class="text-on-surface-variant text-xs font-medium uppercase tracking-widest">Model</span>
+<span class="text-primary text-xl font-bold">Crux Rev (110cc)</span>
+</div>
+<div class="bg-surface-container-low p-6 rounded-xl flex flex-col gap-1 transition-all hover:bg-surface-container">
+<span class="text-on-surface-variant text-xs font-medium uppercase tracking-widest">Year</span>
+<span class="text-primary text-xl font-bold">2023</span>
+</div>
+<!-- Row 3 -->
+<div class="bg-surface-container-low p-6 rounded-xl flex flex-col gap-1 transition-all hover:bg-surface-container">
+<span class="text-on-surface-variant text-xs font-medium uppercase tracking-widest">Plate Number</span>
+<span class="text-primary text-xl font-bold tracking-tight">OSUN - 884 - XA</span>
+</div>
+<div class="bg-surface-container-lowest p-6 rounded-xl flex flex-col gap-1 transition-all hover:bg-surface-container-low">
+<span class="text-on-surface-variant text-xs font-medium uppercase tracking-widest">Color</span>
+<span class="text-primary text-xl font-bold">Midnight Navy</span>
+</div>
+</div>
+<!-- Add Second Vehicle Ghost Button -->
+<div class="mt-12 flex justify-center">
+<button class="flex items-center gap-3 text-primary font-bold text-lg px-8 py-4 rounded-xl border-2 border-transparent hover:bg-primary/5 active:scale-95 transition-all">
+<div class="bg-primary/10 w-10 h-10 rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined">add</span>
+</div>
+<span>Add Second Vehicle</span>
+</button>
+</div>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 pb-6 pt-3 bg-primary-container/95 backdrop-blur-md shadow-[0_-8px_20px_rgba(26,60,107,0.1)] rounded-t-xl">
+<a class="flex flex-col items-center justify-center text-on-primary/60 px-6 py-2 hover:text-on-primary active:scale-90 transition-all" href="#">
+<span class="material-symbols-outlined">home</span>
+<span class="font-label text-label-md font-medium mt-1">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-primary/60 px-6 py-2 hover:text-on-primary active:scale-90 transition-all" href="#">
+<span class="material-symbols-outlined">payments</span>
+<span class="font-label text-label-md font-medium mt-1">Earnings</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-secondary-container text-on-secondary-container rounded-xl px-6 py-2 transition-all duration-300 active:scale-90" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">person</span>
+<span class="font-label text-label-md font-medium mt-1">Profile</span>
+</a>
+</nav>
+</body></html>

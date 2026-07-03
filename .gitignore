@@ -1,0 +1,22 @@
+# Dependency directories
+node_modules/
+customer/customer-portal/node_modules/
+admin/admin-portal/node_modules/
+rider-and-driver/rider-and-driver-portal/node_modules/
+
+# Production builds
+dist/
+customer/customer-portal/dist/
+admin/admin-portal/dist/
+rider-and-driver/rider-and-driver-portal/dist/
+
+# Local env files
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# OS files
+.DS_Store
+Thumbs.db

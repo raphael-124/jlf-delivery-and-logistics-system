@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>JIT Delivery - Pickup Confirmation</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@700;800&amp;family=Work+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "background": "#f8f9fa",
+                    "tertiary-fixed": "#a3f69c",
+                    "inverse-surface": "#2e3132",
+                    "on-tertiary-fixed-variant": "#005312",
+                    "on-surface": "#191c1d",
+                    "surface-bright": "#f8f9fa",
+                    "on-secondary-container": "#5e2c00",
+                    "inverse-primary": "#a9c7ff",
+                    "on-error": "#ffffff",
+                    "surface": "#f8f9fa",
+                    "on-surface-variant": "#43474f",
+                    "error": "#ba1a1a",
+                    "surface-dim": "#d9dadb",
+                    "outline-variant": "#c4c6d0",
+                    "on-primary-container": "#89a7dd",
+                    "on-secondary": "#ffffff",
+                    "inverse-on-surface": "#f0f1f2",
+                    "on-secondary-fixed-variant": "#723600",
+                    "tertiary-container": "#00470e",
+                    "on-tertiary-container": "#69b966",
+                    "outline": "#747780",
+                    "surface-container-low": "#f3f4f5",
+                    "surface-container-highest": "#e1e3e4",
+                    "surface-container-high": "#e7e8e9",
+                    "on-primary-fixed": "#001b3d",
+                    "secondary-fixed-dim": "#ffb786",
+                    "secondary-fixed": "#ffdcc6",
+                    "primary-fixed-dim": "#a9c7ff",
+                    "tertiary-fixed-dim": "#88d982",
+                    "primary-container": "#1a3c6b",
+                    "surface-variant": "#e1e3e4",
+                    "on-primary": "#ffffff",
+                    "secondary-container": "#fc820c",
+                    "on-error-container": "#93000a",
+                    "secondary": "#964900",
+                    "surface-tint": "#405f90",
+                    "tertiary": "#002e06",
+                    "primary-fixed": "#d6e3ff",
+                    "on-secondary-fixed": "#311300",
+                    "error-container": "#ffdad6",
+                    "on-background": "#191c1d",
+                    "surface-container": "#edeeef",
+                    "primary": "#002651",
+                    "on-tertiary-fixed": "#002204",
+                    "on-tertiary": "#ffffff",
+                    "on-primary-fixed-variant": "#274776",
+                    "surface-container-lowest": "#ffffff"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "1.5rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Plus Jakarta Sans"],
+                    "display": ["Plus Jakarta Sans"],
+                    "body": ["Work Sans"],
+                    "label": ["Work Sans"]
+            }
+          }
+        }
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .custom-shadow {
+            box-shadow: 0 12px 24px rgba(26, 60, 107, 0.08);
+        }
+        /* Custom UI behaviors for the checklist interaction */
+        .check-container input:checked ~ .check-mark {
+            background-color: #fc820c;
+            border-color: #fc820c;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background font-body text-on-background min-h-screen pb-32">
+<!-- TopAppBar Shell -->
+<header class="bg-primary-container dark:bg-primary text-on-primary flex justify-between items-center px-6 py-4 w-full z-50 fixed top-0 shadow-[0_12px_24px_rgba(26,60,107,0.08)]">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full overflow-hidden border-2 border-on-primary/20">
+<img alt="Driver Profile Photo" class="w-full h-full object-cover" data-alt="A professional portrait of a delivery driver in a clean uniform, smiling confidently. The lighting is soft and natural, emphasizing trust and reliability. The background is a slightly blurred urban environment with cool blue tones and warm orange highlights that match the delivery service's premium branding." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAE0nq06_y_kV-9etD3XJQjIB_GjJ5CUPD6PCK0xDpa7BpBUxcrGmB8vFuDJpmw_EsPUFZcKj0dI-Z-_m8XGKlFu26GE7pyqbSGlbaaHxib14EXdxCRH7DbgL1I0A1sdojI50nYuQxgB_MsZneCKODfZgC55iD0_Xz18EaY_IJuZf2JPsGg7rGp5_9FySR7oVGaZBaqdjzyCCd8ca3ST5cDGTbLps4BXDMMmGva35xyedwnit5FM0w4iQ_nY8CmHxS2ytDLREKn-cIk"/>
+</div>
+<span class="font-headline font-bold text-xl text-on-primary tracking-tighter">JIT Delivery</span>
+</div>
+<span class="material-symbols-outlined text-on-primary" data-icon="sensors">sensors</span>
+</header>
+<main class="pt-24 px-6 max-w-2xl mx-auto">
+<!-- Back Button & Page Title -->
+<div class="mb-8 flex items-center gap-4">
+<button class="w-12 h-12 flex items-center justify-center rounded-xl bg-surface-container-lowest custom-shadow active:scale-95 transition-all">
+<span class="material-symbols-outlined text-primary" data-icon="arrow_back">arrow_back</span>
+</button>
+<h1 class="font-headline text-2xl font-extrabold text-primary tracking-tight">Confirm Pickup</h1>
+</div>
+<!-- Order Context Card -->
+<div class="bg-surface-container-lowest rounded-xl p-6 custom-shadow mb-8 relative overflow-hidden">
+<div class="absolute top-0 right-0 p-4 bg-secondary-container/10 rounded-bl-xl">
+<span class="font-label text-xs font-bold text-secondary uppercase tracking-widest">Order #8821</span>
+</div>
+<div class="flex flex-col gap-1">
+<p class="font-label text-sm text-on-surface-variant">Merchant</p>
+<h2 class="font-headline text-xl font-bold text-primary">Mama Cass Kitchen, Osogbo</h2>
+</div>
+<div class="mt-4 flex items-center gap-2 text-on-surface-variant">
+<span class="material-symbols-outlined text-lg" data-icon="location_on">location_on</span>
+<span class="text-sm">Ring Road, Gbodofon Area</span>
+</div>
+</div>
+<!-- Checklist Section -->
+<section class="space-y-4">
+<div class="flex items-center justify-between mb-2">
+<h3 class="font-headline text-lg font-bold text-primary">Item Verification</h3>
+<span class="font-label text-sm font-medium text-on-surface-variant">4 Items</span>
+</div>
+<!-- Checklist Item 1 -->
+<label class="check-container flex items-center justify-between p-5 bg-surface-container-lowest rounded-xl cursor-pointer hover:bg-surface-container-low transition-colors duration-200">
+<div class="flex items-center gap-4">
+<span class="font-headline font-bold text-primary opacity-30 text-2xl">01</span>
+<div>
+<p class="font-headline font-bold text-primary">Jollof Rice (Family Size)</p>
+<p class="text-xs text-on-surface-variant font-medium">Large Tray • Extra Plantain</p>
+</div>
+</div>
+<div class="relative flex items-center">
+<input class="sr-only peer" type="checkbox"/>
+<div class="check-mark w-8 h-8 rounded-full border-2 border-outline-variant flex items-center justify-center transition-all duration-300 peer-checked:bg-secondary-container peer-checked:border-secondary-container">
+<span class="material-symbols-outlined text-white text-lg scale-0 peer-checked:scale-100 transition-transform duration-300" data-icon="check" style="font-variation-settings: 'wght' 700;">check</span>
+</div>
+</div>
+</label>
+<!-- Checklist Item 2 -->
+<label class="check-container flex items-center justify-between p-5 bg-surface-container-lowest rounded-xl cursor-pointer hover:bg-surface-container-low transition-colors duration-200">
+<div class="flex items-center gap-4">
+<span class="font-headline font-bold text-primary opacity-30 text-2xl">02</span>
+<div>
+<p class="font-headline font-bold text-primary">Grilled Chicken (4pcs)</p>
+<p class="text-xs text-on-surface-variant font-medium">Spicy Glaze • Hot Pack</p>
+</div>
+</div>
+<div class="relative flex items-center">
+<input class="sr-only peer" type="checkbox"/>
+<div class="check-mark w-8 h-8 rounded-full border-2 border-outline-variant flex items-center justify-center transition-all duration-300 peer-checked:bg-secondary-container peer-checked:border-secondary-container">
+<span class="material-symbols-outlined text-white text-lg scale-0 peer-checked:scale-100 transition-transform duration-300" data-icon="check" style="font-variation-settings: 'wght' 700;">check</span>
+</div>
+</div>
+</label>
+<!-- Checklist Item 3 -->
+<label class="check-container flex items-center justify-between p-5 bg-surface-container-lowest rounded-xl cursor-pointer hover:bg-surface-container-low transition-colors duration-200">
+<div class="flex items-center gap-4">
+<span class="font-headline font-bold text-primary opacity-30 text-2xl">03</span>
+<div>
+<p class="font-headline font-bold text-primary">Chilled Maltina (33cl)</p>
+<p class="text-xs text-on-surface-variant font-medium">4 Units • Cold Storage</p>
+</div>
+</div>
+<div class="relative flex items-center">
+<input class="sr-only peer" type="checkbox"/>
+<div class="check-mark w-8 h-8 rounded-full border-2 border-outline-variant flex items-center justify-center transition-all duration-300 peer-checked:bg-secondary-container peer-checked:border-secondary-container">
+<span class="material-symbols-outlined text-white text-lg scale-0 peer-checked:scale-100 transition-transform duration-300" data-icon="check" style="font-variation-settings: 'wght' 700;">check</span>
+</div>
+</div>
+</label>
+</section>
+<!-- Proof of Pickup Photo -->
+<section class="mt-10">
+<h3 class="font-headline text-lg font-bold text-primary mb-4">Take proof of pickup photo</h3>
+<div class="relative aspect-video rounded-xl overflow-hidden bg-surface-container-high flex flex-col items-center justify-center gap-3 border-2 border-dashed border-outline-variant group cursor-pointer hover:border-secondary-container transition-colors">
+<div class="w-16 h-16 rounded-full bg-surface-container-lowest flex items-center justify-center custom-shadow transition-transform group-hover:scale-110">
+<span class="material-symbols-outlined text-3xl text-primary" data-icon="photo_camera">photo_camera</span>
+</div>
+<p class="font-label text-sm font-medium text-on-surface-variant">Tap to capture order at merchant</p>
+<img alt="Merchant Pickup Area" class="absolute inset-0 w-full h-full object-cover opacity-20 pointer-events-none" data-alt="A blurred background showing a modern restaurant counter with neatly packed brown paper delivery bags. The scene is bright and professional with a clean aesthetic, featuring warm wooden textures and cool metallic accents of a commercial kitchen. The overall mood is organized and high-standard." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBfJ-ufNqOaepXbIfDBozIGS41Uf6QSTqlhuhI8_kD9Q6RXfISgPvoY7JYMZK3ejIZi2ZPeTqFd5xci3gEKSU1GVsWN1Dc5aOFfpQuK1FR43jQQU5W0WyyrnGvbo4zfJyWdpsagFeOnvXErJ89fsZSe2T-pBXaHeBXLRO0nZfUUyqv2JejDVd2t1t1rihxG0pGXfqvYM_34WXZrkoxfmDBXFCwlNCo3oYW-3IFE6suXJ3et91MsPu8bKomIuxoOA9zVV6cw_VgqHqeW"/>
+</div>
+</section>
+<!-- Safety Warning (Do) -->
+<div class="mt-8 p-4 bg-error-container/20 rounded-xl flex items-start gap-3">
+<span class="material-symbols-outlined text-error" data-icon="report" style="font-variation-settings: 'FILL' 1;">report</span>
+<div>
+<p class="font-headline font-bold text-sm text-on-error-container">Safety Protocol</p>
+<p class="text-xs text-on-error-container opacity-80 leading-relaxed">Ensure all heat-sealed bags are intact. If the merchant refuses a photo, contact support immediately via the SOS button.</p>
+</div>
+</div>
+</main>
+<!-- Bottom Action Area -->
+<div class="fixed bottom-0 left-0 w-full bg-white/80 backdrop-blur-lg px-6 py-6 z-50">
+<button class="w-full h-[56px] bg-secondary-container text-on-secondary-container rounded-xl font-headline font-extrabold text-lg flex items-center justify-center gap-3 active:scale-95 transition-transform animate-pulse shadow-[0_8px_20px_rgba(252,130,12,0.3)]">
+            Confirm Pickup &amp; Start Delivery
+            <span class="material-symbols-outlined" data-icon="local_shipping">local_shipping</span>
+</button>
+</div>
+<!-- Hidden Navigation Shell (Suppressed as per task for transaction focus, but logic placeholder exists) -->
+</body></html>

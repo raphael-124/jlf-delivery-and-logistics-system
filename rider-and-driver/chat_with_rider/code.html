@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>JIT Delivery - Chat with Rider</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Work+Sans:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-container": "#edeeef",
+                        "surface": "#f8f9fa",
+                        "tertiary-fixed-dim": "#88d982",
+                        "tertiary-container": "#00470e",
+                        "secondary-container": "#fc820c",
+                        "on-surface-variant": "#43474f",
+                        "on-background": "#191c1d",
+                        "error": "#ba1a1a",
+                        "primary-fixed": "#d6e3ff",
+                        "inverse-primary": "#a9c7ff",
+                        "tertiary": "#002e06",
+                        "inverse-surface": "#2e3132",
+                        "on-secondary-container": "#5e2c00",
+                        "secondary": "#964900",
+                        "surface-container-lowest": "#ffffff",
+                        "on-surface": "#191c1d",
+                        "surface-variant": "#e1e3e4",
+                        "surface-bright": "#f8f9fa",
+                        "on-secondary-fixed": "#311300",
+                        "on-tertiary-fixed": "#002204",
+                        "secondary-fixed": "#ffdcc6",
+                        "on-primary-fixed": "#001b3d",
+                        "on-tertiary-container": "#69b966",
+                        "on-primary-fixed-variant": "#274776",
+                        "primary-container": "#1a3c6b",
+                        "tertiary-fixed": "#a3f69c",
+                        "on-tertiary-fixed-variant": "#005312",
+                        "outline": "#747780",
+                        "on-secondary": "#ffffff",
+                        "on-secondary-fixed-variant": "#723600",
+                        "on-primary": "#ffffff",
+                        "on-error-container": "#93000a",
+                        "surface-container-highest": "#e1e3e4",
+                        "surface-container-high": "#e7e8e9",
+                        "error-container": "#ffdad6",
+                        "outline-variant": "#c4c6d0",
+                        "background": "#f8f9fa",
+                        "surface-container-low": "#f3f4f5",
+                        "primary": "#002651",
+                        "on-error": "#ffffff",
+                        "secondary-fixed-dim": "#ffb786",
+                        "on-tertiary": "#ffffff",
+                        "surface-tint": "#405f90",
+                        "surface-dim": "#d9dadb",
+                        "primary-fixed-dim": "#a9c7ff",
+                        "on-primary-container": "#89a7dd",
+                        "inverse-on-surface": "#f0f1f2"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Plus Jakarta Sans"],
+                        "display": ["Plus Jakarta Sans"],
+                        "body": ["Work Sans"],
+                        "label": ["Work Sans"]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body { font-family: 'Work Sans', sans-serif; }
+        h1, h2, h3 { font-family: 'Plus Jakarta Sans', sans-serif; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface selection:bg-secondary-container selection:text-on-secondary-container">
+<!-- Top Navigation Anchor -->
+<header class="bg-primary-container text-on-primary-container font-headline text-headline-md font-bold tracking-tight shadow-md flex justify-between items-center w-full px-6 py-4 z-50 fixed top-0 left-0">
+<div class="flex items-center gap-4">
+<button class="transition-transform active:scale-95 hover:opacity-90">
+<span class="material-symbols-outlined text-on-primary-container">arrow_back</span>
+</button>
+<div class="flex flex-col">
+<span class="font-bold text-lg text-white">Aremu Babatunde</span>
+<div class="flex items-center gap-2">
+<span class="w-2.5 h-2.5 bg-secondary-container rounded-full animate-pulse"></span>
+<span class="text-xs font-medium text-on-primary-container tracking-wider uppercase">Active delivery</span>
+</div>
+</div>
+</div>
+<div class="flex items-center gap-3">
+<button class="w-10 h-10 rounded-full bg-surface-container-low flex items-center justify-center transition-transform active:scale-95">
+<span class="material-symbols-outlined text-primary">call</span>
+</button>
+<span class="font-headline text-xl font-black text-secondary-container">JIT</span>
+</div>
+</header>
+<main class="min-h-screen pt-24 pb-44 px-4 max-w-2xl mx-auto flex flex-col gap-6">
+<!-- Timeline Marker -->
+<div class="flex justify-center">
+<span class="bg-surface-container-high px-4 py-1 rounded-full text-xs font-semibold text-on-surface-variant uppercase tracking-widest">Today</span>
+</div>
+<!-- Conversation Stream -->
+<div class="flex flex-col gap-4">
+<!-- Received Message -->
+<div class="flex flex-col items-start gap-1 max-w-[85%]">
+<div class="bg-surface-container-highest p-4 rounded-xl rounded-bl-none shadow-sm">
+<p class="text-body-lg text-on-surface">Hello, I'm at the Osogbo Central junction. Which building should I look for?</p>
+</div>
+<span class="text-[10px] text-on-surface-variant px-1">11:42 AM</span>
+</div>
+<!-- Sent Message -->
+<div class="flex flex-col items-end gap-1 self-end max-w-[85%]">
+<div class="bg-primary-container text-white p-4 rounded-xl rounded-br-none shadow-md">
+<p class="text-body-lg">I'm in the blue building right behind the pharmacy. You'll see a JIT Delivery sign on the gate.</p>
+</div>
+<div class="flex items-center gap-1 px-1">
+<span class="text-[10px] text-on-surface-variant">11:44 AM</span>
+<span class="material-symbols-outlined text-xs text-secondary-container" style="font-variation-settings: 'FILL' 1;">done_all</span>
+</div>
+</div>
+<!-- Received Message with Image (Simulated context) -->
+<div class="flex flex-col items-start gap-1 max-w-[85%]">
+<div class="bg-surface-container-highest p-4 rounded-xl rounded-bl-none shadow-sm flex flex-col gap-3">
+<img class="rounded-lg w-full h-48 object-cover" data-alt="A POV shot from a motorcycle rider's perspective in a sun-drenched Nigerian street in Osogbo. The focus is on a vibrant blue commercial building with traditional architectural elements under a bright clear sky. The lighting is high-contrast and warm, emphasizing the deep navy and orange branding of the delivery service. The overall mood is energetic and fast-paced, capturing the essence of urban logistics in Osun State." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCH9ioE1qM6LDRcsvIAgDqrGTquZEEObZSPbElaeIUBP6awN4bSTHxjdOP87uplGl-9NxDc8HWKFGAV5_Clpn_2c9gmhHg7A7mJRGIl7RM6FjUMrIITGXwk-8Obu-OFYh2Sd-NS2rQgWGehLe4KLudLdCMu_ewfUyMudu5aNWkw9lvf-3F_4UGa-3m5csICVUKNGn6C5oXJyOQDiEuAVam_NBm9DIxpjk-UbF3XUD_YpG65PJfYjPDJPtCIJoHOhqRBf2oBdCGS4C6w"/>
+<p class="text-body-lg text-on-surface">Is this the gate you mentioned? Just arrived.</p>
+</div>
+<span class="text-[10px] text-on-surface-variant px-1">11:48 AM</span>
+</div>
+<!-- Sent Message -->
+<div class="flex flex-col items-end gap-1 self-end max-w-[85%]">
+<div class="bg-primary-container text-white p-4 rounded-xl rounded-br-none shadow-md">
+<p class="text-body-lg">Yes, that's it! I'm coming down now.</p>
+</div>
+<div class="flex items-center gap-1 px-1">
+<span class="text-[10px] text-on-surface-variant">11:49 AM</span>
+<span class="material-symbols-outlined text-xs text-secondary-container" style="font-variation-settings: 'FILL' 1;">done_all</span>
+</div>
+</div>
+</div>
+</main>
+<!-- Bottom Action Shell -->
+<footer class="fixed bottom-0 left-0 w-full z-50 bg-surface-container-lowest shadow-[0_-12px_24px_rgba(26,60,107,0.08)]">
+<!-- Quick Chips (Horizontal Scroll) -->
+<div class="px-4 py-3 flex gap-2 overflow-x-auto no-scrollbar border-b border-surface-container">
+<button class="whitespace-nowrap px-4 py-2 rounded-full bg-surface-container-low text-primary text-sm font-semibold border border-outline-variant/20 hover:bg-primary-fixed transition-colors">On my way</button>
+<button class="whitespace-nowrap px-4 py-2 rounded-full bg-surface-container-low text-primary text-sm font-semibold border border-outline-variant/20 hover:bg-primary-fixed transition-colors">I'm at your location</button>
+<button class="whitespace-nowrap px-4 py-2 rounded-full bg-surface-container-low text-primary text-sm font-semibold border border-outline-variant/20 hover:bg-primary-fixed transition-colors">Please come outside</button>
+<button class="whitespace-nowrap px-4 py-2 rounded-full bg-surface-container-low text-primary text-sm font-semibold border border-outline-variant/20 hover:bg-primary-fixed transition-colors">Leaving in 2 mins.</button>
+</div>
+<!-- Input Area -->
+<div class="p-4 flex items-center gap-3 bg-surface-container-lowest">
+<button class="w-12 h-12 flex items-center justify-center text-on-surface-variant hover:text-primary transition-colors">
+<span class="material-symbols-outlined text-2xl">add_circle</span>
+</button>
+<div class="flex-1 relative">
+<input class="w-full bg-surface-container-low border-none rounded-xl px-4 py-3 focus:ring-2 focus:ring-primary-container text-body-lg" placeholder="Type a message..." type="text"/>
+</div>
+<button class="w-12 h-12 rounded-xl bg-secondary-container text-on-secondary-container flex items-center justify-center shadow-lg active:scale-95 transition-transform">
+<span class="material-symbols-outlined font-bold" style="font-variation-settings: 'FILL' 1;">send</span>
+</button>
+</div>
+<!-- Safe Area Spacer -->
+<div class="h-4 bg-surface-container-lowest"></div>
+</footer>
+<!-- Bottom Navigation Shell (Persistent Context) -->
+<nav class="fixed bottom-0 left-0 w-full z-40 md:hidden hidden">
+<!-- Hidden as per task focusing on Messenger Layout, but keeping logic for future shell integration -->
+</nav>
+<style>
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+</body></html>

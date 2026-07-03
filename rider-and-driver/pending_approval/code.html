@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>JIT Delivery | Application Pending</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@700;800&amp;family=Work+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "surface-container": "#edeeef",
+                        "surface": "#f8f9fa",
+                        "tertiary-fixed-dim": "#88d982",
+                        "tertiary-container": "#00470e",
+                        "secondary-container": "#fc820c",
+                        "on-surface-variant": "#43474f",
+                        "on-background": "#191c1d",
+                        "error": "#ba1a1a",
+                        "primary-fixed": "#d6e3ff",
+                        "inverse-primary": "#a9c7ff",
+                        "tertiary": "#002e06",
+                        "inverse-surface": "#2e3132",
+                        "on-secondary-container": "#5e2c00",
+                        "secondary": "#964900",
+                        "surface-container-lowest": "#ffffff",
+                        "on-surface": "#191c1d",
+                        "surface-variant": "#e1e3e4",
+                        "surface-bright": "#f8f9fa",
+                        "on-secondary-fixed": "#311300",
+                        "on-tertiary-fixed": "#002204",
+                        "secondary-fixed": "#ffdcc6",
+                        "on-primary-fixed": "#001b3d",
+                        "on-tertiary-container": "#69b966",
+                        "on-primary-fixed-variant": "#274776",
+                        "primary-container": "#1a3c6b",
+                        "tertiary-fixed": "#a3f69c",
+                        "on-tertiary-fixed-variant": "#005312",
+                        "outline": "#747780",
+                        "on-secondary": "#ffffff",
+                        "on-secondary-fixed-variant": "#723600",
+                        "on-primary": "#ffffff",
+                        "on-error-container": "#93000a",
+                        "surface-container-highest": "#e1e3e4",
+                        "surface-container-high": "#e7e8e9",
+                        "error-container": "#ffdad6",
+                        "outline-variant": "#c4c6d0",
+                        "background": "#f8f9fa",
+                        "surface-container-low": "#f3f4f5",
+                        "primary": "#002651",
+                        "on-error": "#ffffff",
+                        "secondary-fixed-dim": "#ffb786",
+                        "on-tertiary": "#ffffff",
+                        "surface-tint": "#405f90",
+                        "surface-dim": "#d9dadb",
+                        "primary-fixed-dim": "#a9c7ff",
+                        "on-primary-container": "#89a7dd",
+                        "inverse-on-surface": "#f0f1f2"
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "1.5rem",
+                        "full": "9999px"
+                    },
+                    fontFamily: {
+                        "headline": ["Plus Jakarta Sans"],
+                        "display": ["Plus Jakarta Sans"],
+                        "body": ["Work Sans"],
+                        "label": ["Work Sans"]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            font-family: 'Work Sans', sans-serif;
+            background-color: #f8f9fa;
+        }
+        .font-headline {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+        /* Custom Tonal Gradient for Hero Background */
+        .hero-gradient {
+            background: linear-gradient(135deg, #1A3C6B 0%, #002651 100%);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="text-on-background min-h-screen flex flex-col">
+<!-- TopAppBar Integration -->
+<nav class="flex justify-between items-center w-full px-6 py-4 z-50 bg-primary-container dark:bg-primary-container shadow-md docked full-width top-0 sticky">
+<div class="flex items-center gap-4">
+<button class="transition-transform active:scale-95 text-on-primary-container">
+<span class="material-symbols-outlined">menu</span>
+</button>
+<h1 class="font-headline text-headline-md font-bold tracking-tight text-on-primary-container">JIT Delivery</h1>
+</div>
+<div class="flex items-center gap-2 px-3 py-1 bg-secondary-container/10 rounded-full">
+<span class="w-2 h-2 rounded-full bg-secondary-container animate-pulse"></span>
+<span class="text-secondary-container font-label text-label-md font-medium tracking-wider">ONLINE</span>
+</div>
+</nav>
+<main class="flex-grow flex flex-col relative overflow-hidden">
+<!-- Hero Section with Intentional Asymmetry -->
+<section class="hero-gradient relative pt-12 pb-24 px-6 overflow-hidden">
+<!-- Decorative Element: Abstract Kinetic Motion -->
+<div class="absolute -right-20 top-0 w-80 h-80 bg-secondary-container opacity-10 rounded-full blur-3xl"></div>
+<div class="absolute -left-10 bottom-0 w-64 h-64 bg-primary-fixed-dim opacity-5 rounded-full blur-2xl"></div>
+<div class="relative z-10 max-w-2xl mx-auto flex flex-col items-center text-center">
+<!-- Large Clock Illustration Container -->
+<div class="relative mb-10 w-64 h-64 md:w-80 md:h-80 group">
+<!-- Layered Surface Logic -->
+<div class="absolute inset-0 bg-white/5 rounded-full transform rotate-3 scale-105 group-hover:rotate-6 transition-transform duration-500"></div>
+<div class="absolute inset-0 bg-white/10 rounded-full transform -rotate-3 group-hover:-rotate-12 transition-transform duration-500"></div>
+<div class="relative w-full h-full rounded-full bg-surface-container-lowest p-2 shadow-2xl overflow-hidden">
+<img alt="Application Review" class="w-full h-full object-cover rounded-full mix-blend-multiply opacity-90" data-alt="A sophisticated macro photography shot of a high-end mechanical clock face. The lighting is dramatic with deep navy shadows and bright orange highlights reflecting off polished metallic components. The aesthetic is clean and modern, following a premium digital pulse design system with sharp focus and blurred industrial background elements." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCh6JiGI5DGwg2FWwCnyV-x019Dz1GZO0PUziqyTIOpjddfA-PpHPjJ8QcYjA6FHhUES3F7PX2v5q-b8mITlV_mOMrFBGetCjH1ZWZkUydrAJl6ld3eRtZAv4hbXQvcyI3eIBi0c-pZPcgcoEzQp-qtU-4LvnGMITYgSMVuvW__X0cI4d1Xf1KaowzJtwfAEyDQ5pQcg3ob8vDnb1ew9YyPUY1SStElsG4uwcwAaAuvsio_fZtfk37-PZkWFscNMBXd5r8t7n_tB_r2"/>
+<div class="absolute inset-0 flex items-center justify-center">
+<span class="material-symbols-outlined text-primary text-7xl md:text-8xl" style="font-variation-settings: 'FILL' 1;">schedule</span>
+</div>
+</div>
+</div>
+<h2 class="font-headline text-4xl md:text-5xl font-extrabold text-white mb-4 leading-tight tracking-tighter">
+                    Application Under Review
+                </h2>
+<p class="font-body text-lg md:text-xl text-on-primary-container font-medium opacity-90 max-w-md">
+                    We'll notify you within 24–48 hours once your documents are verified.
+                </p>
+</div>
+</section>
+<!-- Action Card Section: Tonal Transition -->
+<section class="px-6 -mt-16 relative z-20 pb-12">
+<div class="max-w-xl mx-auto">
+<div class="bg-surface-container-lowest rounded-xl shadow-[0_12px_24px_rgba(26,60,107,0.08)] p-8 md:p-10 border-t-4 border-secondary-container">
+<div class="flex flex-col gap-6">
+<div class="flex items-start gap-4 p-4 bg-surface-container-low rounded-lg">
+<span class="material-symbols-outlined text-secondary-container mt-1">info</span>
+<div>
+<h4 class="font-headline text-primary font-bold text-lg mb-1">What's next?</h4>
+<p class="text-on-surface-variant text-sm leading-relaxed">
+                                    Our safety team is currently validating your driver's license and vehicle registration against Osun State transportation standards.
+                                </p>
+</div>
+</div>
+<!-- Secondary Support Action -->
+<button class="w-full h-[56px] flex items-center justify-center gap-3 bg-secondary-container text-on-secondary-container font-headline font-extrabold text-lg rounded-xl hover:opacity-90 transition-all active:scale-95 shadow-lg shadow-secondary-container/20">
+<span class="material-symbols-outlined">support_agent</span>
+                            Support
+                        </button>
+<div class="flex flex-col items-center gap-2">
+<p class="text-on-surface-variant font-label text-sm opacity-60">Need help immediately?</p>
+<a class="text-primary font-bold hover:underline decoration-secondary-container decoration-2 underline-offset-4" href="#">Read Safety Tips</a>
+</div>
+</div>
+</div>
+<!-- Featured Osogbo Contextual Visual -->
+<div class="mt-12 opacity-40 grayscale group hover:grayscale-0 transition-all duration-700 cursor-default">
+<p class="text-center font-headline text-xs font-bold tracking-[0.2em] text-primary-container mb-6 uppercase">Operating In Osogbo Central</p>
+<div class="grid grid-cols-3 gap-2 h-24 overflow-hidden rounded-xl">
+<img class="w-full h-full object-cover" data-alt="A blurred high-speed motion shot of urban traffic in Nigeria during sunset. The image features streaks of vibrant orange and deep blue light, capturing the kinetic energy of a modern African city with a premium, editorial photographic style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBBfnExTxMrE_qHRRyj6HBUD9mdqnS2kez5HpxpK9dOfTpiEswGpATtGWOXqFoOMnGZYqJBU4G2PiGYKOzffOGVvfLQ-gANE8KJNzZ7ANc8IBMw9yXvMr2nIshIc8LCySQuQTd6SBFomXV8_KeVuPHgY2sKRXljjtKf8A47MiEif3dIlsa9Ikj59HJ1pib8pAa7AvZolmfD0-Rzx3rIs2ia6kiNZvPCpviK_MhYFjO5L3yXpf19wesocthG_kbffM3ocgKQNDaeoNYJ"/>
+<img class="w-full h-full object-cover" data-alt="Close up of a modern logistics dashboard screen with a map of Osogbo showing delivery routes. High-tech interface with glowing data points against a dark blue background, emphasizing technological reliability." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCMUgIjm7s5lNFzkfkS5wMrlKppELx5HhNjYfvzSpV26LwDoZeVOB0S2gr73AP-fYrw1H_FO_VDTamS37En2gBlNdpRbX9WgqXzLdszo16LjhMylf_jVTeEQvG1hIhcEAqtnkqHRsy8XioOPQGpWKz0mpmw5hBFZk4ENeeaZydxydM6E0qobLCWV-DDhD2lurEIaPUstxwNYOJGA3RJCD8RIee892hZ8nZfCM7EV4djccn1jsbc2JpT1PXy-PVRyzF-0iUxGTQLKW-b"/>
+<img class="w-full h-full object-cover" data-alt="Minimalist architectural shot of a contemporary Nigerian bridge at dusk. The geometric steel lines create a sense of structure and forward movement, lit by soft blue ambient light and warm streetlamps." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD0qorD-sETWBWjcVmCI8fb-RvnPqzZqZz2mP_kfB-5pFk2jKbvlp2Iu2zQL4olT5q_-l9VyPRzklMp_8NF1VWfCpFZTmYwO4Uayph3D82xCWdxfGuHkRqozaNOKZ1I5mtX9rCvUW2OqHiVpClJA7WdFHEQUF2tgmCHS-hjR4DNU0P2kbA9guRLOXxpHg-Wl4CsmXd9wwuY8zx8liC8z5PX6mT4TBylANlJlcgA5mqrczpm2yRSSd5HxpCk3Qd1mlEnptMTELYq0LVn"/>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Shell Suppression: This is a transactional focused screen. No BottomNavBar or SideNav rendered to focus user on the application status. -->
+</body></html>

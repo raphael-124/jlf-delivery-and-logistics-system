@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Ratings &amp; Reviews | JIT Delivery</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&amp;family=Work+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-container": "#edeeef",
+                        "surface": "#f8f9fa",
+                        "tertiary-fixed-dim": "#88d982",
+                        "tertiary-container": "#00470e",
+                        "secondary-container": "#fc820c",
+                        "on-surface-variant": "#43474f",
+                        "on-background": "#191c1d",
+                        "error": "#ba1a1a",
+                        "primary-fixed": "#d6e3ff",
+                        "inverse-primary": "#a9c7ff",
+                        "tertiary": "#002e06",
+                        "inverse-surface": "#2e3132",
+                        "on-secondary-container": "#5e2c00",
+                        "secondary": "#964900",
+                        "surface-container-lowest": "#ffffff",
+                        "on-surface": "#191c1d",
+                        "surface-variant": "#e1e3e4",
+                        "surface-bright": "#f8f9fa",
+                        "on-secondary-fixed": "#311300",
+                        "on-tertiary-fixed": "#002204",
+                        "secondary-fixed": "#ffdcc6",
+                        "on-primary-fixed": "#001b3d",
+                        "on-tertiary-container": "#69b966",
+                        "on-primary-fixed-variant": "#274776",
+                        "primary-container": "#1a3c6b",
+                        "tertiary-fixed": "#a3f69c",
+                        "on-tertiary-fixed-variant": "#005312",
+                        "outline": "#747780",
+                        "on-secondary": "#ffffff",
+                        "on-secondary-fixed-variant": "#723600",
+                        "on-primary": "#ffffff",
+                        "on-error-container": "#93000a",
+                        "surface-container-highest": "#e1e3e4",
+                        "surface-container-high": "#e7e8e9",
+                        "error-container": "#ffdad6",
+                        "outline-variant": "#c4c6d0",
+                        "background": "#f8f9fa",
+                        "surface-container-low": "#f3f4f5",
+                        "primary": "#002651",
+                        "on-error": "#ffffff",
+                        "secondary-fixed-dim": "#ffb786",
+                        "on-tertiary": "#ffffff",
+                        "surface-tint": "#405f90",
+                        "surface-dim": "#d9dadb",
+                        "primary-fixed-dim": "#a9c7ff",
+                        "on-primary-container": "#89a7dd",
+                        "inverse-on-surface": "#f0f1f2"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Plus Jakarta Sans"],
+                        "display": ["Plus Jakarta Sans"],
+                        "body": ["Work Sans"],
+                        "label": ["Work Sans"]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .bg-glass {
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface font-body text-on-surface">
+<!-- Top Navigation Bar -->
+<header class="bg-primary-container text-on-primary-container font-headline text-headline-md font-bold tracking-tight docked full-width top-0 shadow-md flex justify-between items-center w-full px-6 py-4 z-50 sticky">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined cursor-pointer hover:opacity-90 transition-transform active:scale-95">menu</span>
+<span class="font-headline text-xl font-black text-secondary-container">JIT Delivery</span>
+</div>
+<div class="flex items-center gap-4">
+<span class="text-on-primary-container font-label text-label-md font-medium px-3 py-1 rounded-full border border-on-primary-container/20">ONLINE</span>
+</div>
+</header>
+<main class="max-w-5xl mx-auto px-4 py-8 md:py-12 mb-24">
+<!-- Hero Section: Intentional Asymmetry -->
+<section class="relative mb-12 flex flex-col md:flex-row items-center gap-8 md:gap-16">
+<div class="w-full md:w-1/2 text-center md:text-left order-2 md:order-1">
+<h1 class="font-display text-4xl md:text-5xl font-extrabold text-primary mb-4">Performance Pulse</h1>
+<p class="text-on-surface-variant text-lg max-w-md mx-auto md:mx-0">Track your kinetic energy. Every delivery in Osogbo counts towards your elite status.</p>
+</div>
+<div class="w-full md:w-1/2 order-1 md:order-2">
+<div class="bg-primary-container p-8 md:p-12 rounded-xl shadow-2xl relative overflow-hidden flex flex-col items-center justify-center">
+<!-- Absolute Decorative Element -->
+<div class="absolute -top-12 -right-12 w-48 h-48 bg-secondary-container opacity-20 rounded-full blur-3xl"></div>
+<!-- Large Centered Rating -->
+<div class="relative z-10 text-center">
+<div class="flex items-center justify-center gap-2 mb-2">
+<span class="material-symbols-outlined text-secondary-container text-6xl" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="text-6xl md:text-8xl font-black text-secondary-container tracking-tighter">4.8</span>
+</div>
+<p class="text-on-primary-container font-headline font-bold text-xl uppercase tracking-widest opacity-80">Lifetime Rating</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Rating Breakdown & Metrics Bento Grid -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-6 mb-16">
+<!-- Breakdown Column -->
+<div class="md:col-span-5 bg-surface-container-lowest p-8 rounded-xl shadow-[0_12px_24px_rgba(26,60,107,0.05)] border border-outline-variant/10">
+<h3 class="font-headline text-2xl font-bold text-primary mb-8">Score Breakdown</h3>
+<div class="space-y-6">
+<!-- 5 Star -->
+<div class="flex items-center gap-4">
+<span class="font-label text-on-surface-variant w-8">5★</span>
+<div class="flex-1 h-3 bg-surface-container-high rounded-full overflow-hidden">
+<div class="h-full bg-secondary-container w-[85%] rounded-full"></div>
+</div>
+<span class="font-label text-on-surface-variant w-10 text-right">85%</span>
+</div>
+<!-- 4 Star -->
+<div class="flex items-center gap-4">
+<span class="font-label text-on-surface-variant w-8">4★</span>
+<div class="flex-1 h-3 bg-surface-container-high rounded-full overflow-hidden">
+<div class="h-full bg-secondary-container w-[10%] rounded-full"></div>
+</div>
+<span class="font-label text-on-surface-variant w-10 text-right">10%</span>
+</div>
+<!-- 3 Star -->
+<div class="flex items-center gap-4">
+<span class="font-label text-on-surface-variant w-8">3★</span>
+<div class="flex-1 h-3 bg-surface-container-high rounded-full overflow-hidden">
+<div class="h-full bg-secondary-container w-[3%] rounded-full"></div>
+</div>
+<span class="font-label text-on-surface-variant w-10 text-right">3%</span>
+</div>
+<!-- 2 Star -->
+<div class="flex items-center gap-4">
+<span class="font-label text-on-surface-variant w-8">2★</span>
+<div class="flex-1 h-3 bg-surface-container-high rounded-full overflow-hidden">
+<div class="h-full bg-secondary-container w-[1%] rounded-full"></div>
+</div>
+<span class="font-label text-on-surface-variant w-10 text-right">1%</span>
+</div>
+<!-- 1 Star -->
+<div class="flex items-center gap-4">
+<span class="font-label text-on-surface-variant w-8">1★</span>
+<div class="flex-1 h-3 bg-surface-container-high rounded-full overflow-hidden">
+<div class="h-full bg-secondary-container w-[1%] rounded-full"></div>
+</div>
+<span class="font-label text-on-surface-variant w-10 text-right">1%</span>
+</div>
+</div>
+</div>
+<!-- Kinetic Insights Image Column -->
+<div class="md:col-span-7 bg-primary rounded-xl overflow-hidden shadow-2xl relative min-h-[300px]">
+<img alt="Street of Osogbo" class="absolute inset-0 w-full h-full object-cover opacity-60 mix-blend-overlay" data-alt="A cinematic long-exposure photograph of a busy street in Osogbo, Nigeria, at dusk. The city is alive with the golden light of motorcycle headlights creating kinetic streaks across the frame against a backdrop of deep navy blue shadows. The atmosphere is energetic, premium, and sophisticated, reflecting the urban movement and reliable pulse of a modern logistics network." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCjtm0ma-KLVVt2jC3EtsXu52P-wz0dWON2wzytfB1diIy1ItYvUTh8VByWvd83XsexhOA0E_mVLJhWakDflVc-gdsCA5drHzDAdNWxmiMjKmJ7pk-HLPXNT-2kbNi3jVmO2nIGX4dSTLzjhVP0puydmUof9sGO0VfcQ7y5kIfE_L0koGk0H3bvmDsG8H_LLnQ37eP-j0cCpW7s6BXZianBWlsRnqVJvPUJZ8WKDJSzGbRLdIIxeeZGUvU-YhccFFse1KCQ0WOI417u"/>
+<div class="absolute inset-0 p-8 flex flex-col justify-end bg-gradient-to-t from-primary via-transparent to-transparent">
+<h3 class="text-surface-container-lowest font-headline text-3xl font-black mb-2 italic">Kinetic Focus</h3>
+<p class="text-primary-fixed text-lg max-w-sm">98% of customers in Osogbo Central mentioned your speed this week.</p>
+</div>
+</div>
+</div>
+<!-- Recent Reviews List -->
+<div class="space-y-4">
+<div class="flex items-center justify-between mb-8">
+<h2 class="font-headline text-3xl font-bold text-primary">Recent Voice</h2>
+<button class="text-primary font-bold hover:underline">View All Feedback</button>
+</div>
+<!-- Review Card 1 -->
+<div class="bg-surface-container-lowest p-6 rounded-xl shadow-[0_4px_24px_rgba(26,60,107,0.04)] flex flex-col md:flex-row gap-6 hover:shadow-lg transition-all duration-300">
+<div class="md:w-16 flex-shrink-0">
+<div class="w-16 h-16 rounded-full bg-surface-container-high flex items-center justify-center font-bold text-primary-container text-xl border-4 border-surface">
+                        KO
+                    </div>
+</div>
+<div class="flex-1">
+<div class="flex flex-wrap justify-between items-start mb-2 gap-2">
+<h4 class="font-headline text-xl font-bold text-primary">Kazeem O.</h4>
+<div class="flex items-center bg-secondary-container/10 px-3 py-1 rounded-full">
+<span class="material-symbols-outlined text-secondary-container text-sm mr-1" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-bold text-on-secondary-container text-sm">5.0</span>
+</div>
+</div>
+<p class="text-on-surface-variant text-lg mb-4 italic">"The delivery was incredibly fast despite the traffic at Oke-Fia. Very professional handling of my fragile electronics."</p>
+<div class="flex flex-wrap items-center gap-4">
+<div class="flex gap-2">
+<span class="bg-primary-container/10 text-on-primary-container px-3 py-1 rounded-lg text-sm font-semibold tracking-wide">FAST</span>
+<span class="bg-primary-container/10 text-on-primary-container px-3 py-1 rounded-lg text-sm font-semibold tracking-wide">POLITE</span>
+</div>
+<span class="text-on-surface-variant/60 font-label text-sm uppercase tracking-tighter ml-auto">Oct 24, 2023</span>
+</div>
+</div>
+</div>
+<!-- Review Card 2 -->
+<div class="bg-surface-container-low p-6 rounded-xl flex flex-col md:flex-row gap-6 hover:shadow-lg transition-all duration-300">
+<div class="md:w-16 flex-shrink-0">
+<div class="w-16 h-16 rounded-full bg-surface-container-highest flex items-center justify-center font-bold text-primary-container text-xl border-4 border-surface">
+                        AB
+                    </div>
+</div>
+<div class="flex-1">
+<div class="flex flex-wrap justify-between items-start mb-2 gap-2">
+<h4 class="font-headline text-xl font-bold text-primary">Adebayo B.</h4>
+<div class="flex items-center bg-secondary-container/10 px-3 py-1 rounded-full">
+<span class="material-symbols-outlined text-secondary-container text-sm mr-1" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-bold text-on-secondary-container text-sm">4.0</span>
+</div>
+</div>
+<p class="text-on-surface-variant text-lg mb-4 italic">"Good service overall. The rider called ahead and was very courteous. A bit of trouble finding my exact gate but sorted it out quickly."</p>
+<div class="flex flex-wrap items-center gap-4">
+<div class="flex gap-2">
+<span class="bg-primary-container/10 text-on-primary-container px-3 py-1 rounded-lg text-sm font-semibold tracking-wide">POLITE</span>
+</div>
+<span class="text-on-surface-variant/60 font-label text-sm uppercase tracking-tighter ml-auto">Oct 22, 2023</span>
+</div>
+</div>
+</div>
+<!-- Review Card 3 -->
+<div class="bg-surface-container-lowest p-6 rounded-xl shadow-[0_4px_24px_rgba(26,60,107,0.04)] flex flex-col md:flex-row gap-6 hover:shadow-lg transition-all duration-300">
+<div class="md:w-16 flex-shrink-0">
+<div class="w-16 h-16 rounded-full bg-surface-container-high flex items-center justify-center font-bold text-primary-container text-xl border-4 border-surface">
+                        YF
+                    </div>
+</div>
+<div class="flex-1">
+<div class="flex flex-wrap justify-between items-start mb-2 gap-2">
+<h4 class="font-headline text-xl font-bold text-primary">Yemi F.</h4>
+<div class="flex items-center bg-secondary-container/10 px-3 py-1 rounded-full">
+<span class="material-symbols-outlined text-secondary-container text-sm mr-1" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-bold text-on-secondary-container text-sm">5.0</span>
+</div>
+</div>
+<p class="text-on-surface-variant text-lg mb-4 italic">"Reliable as stone. I don't use any other service for my food deliveries anymore. Babatunde is the best."</p>
+<div class="flex flex-wrap items-center gap-4">
+<div class="flex gap-2">
+<span class="bg-primary-container/10 text-on-primary-container px-3 py-1 rounded-lg text-sm font-semibold tracking-wide">FAST</span>
+<span class="bg-primary-container/10 text-on-primary-container px-3 py-1 rounded-lg text-sm font-semibold tracking-wide">RELIABLE</span>
+</div>
+<span class="text-on-surface-variant/60 font-label text-sm uppercase tracking-tighter ml-auto">Oct 21, 2023</span>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- Bottom Navigation Bar (Mobile Focused) -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 pb-4 pt-2 bg-primary-container/90 backdrop-blur-md transition-all duration-300 ease-in-out shadow-[0_-4px_24px_rgba(26,60,107,0.15)] rounded-t-xl">
+<a class="flex flex-col items-center justify-center text-on-primary-fixed-variant opacity-70 px-4 py-1.5 transition-all hover:bg-primary-container" href="#">
+<span class="material-symbols-outlined" data-icon="local_shipping">local_shipping</span>
+<span class="font-label text-label-md font-medium">Orders</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-primary-fixed-variant opacity-70 px-4 py-1.5 transition-all hover:bg-primary-container" href="#">
+<span class="material-symbols-outlined" data-icon="payments">payments</span>
+<span class="font-label text-label-md font-medium">Earnings</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-primary-fixed-variant opacity-70 px-4 py-1.5 transition-all hover:bg-primary-container" href="#">
+<span class="material-symbols-outlined" data-icon="explore">explore</span>
+<span class="font-label text-label-md font-medium">Map</span>
+</a>
+<!-- Profile is Active since Ratings is a Profile sub-feature -->
+<a class="flex flex-col items-center justify-center bg-secondary-container text-on-secondary-container rounded-xl px-4 py-1.5 transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+<span class="font-label text-label-md font-medium">Profile</span>
+</a>
+</nav>
+</body></html>

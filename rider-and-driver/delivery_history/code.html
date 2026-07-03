@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>JIT Delivery - Delivery History</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Work+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-container": "#edeeef",
+                        "surface": "#f8f9fa",
+                        "tertiary-fixed-dim": "#88d982",
+                        "tertiary-container": "#00470e",
+                        "secondary-container": "#fc820c",
+                        "on-surface-variant": "#43474f",
+                        "on-background": "#191c1d",
+                        "error": "#ba1a1a",
+                        "primary-fixed": "#d6e3ff",
+                        "inverse-primary": "#a9c7ff",
+                        "tertiary": "#002e06",
+                        "inverse-surface": "#2e3132",
+                        "on-secondary-container": "#5e2c00",
+                        "secondary": "#964900",
+                        "surface-container-lowest": "#ffffff",
+                        "on-surface": "#191c1d",
+                        "surface-variant": "#e1e3e4",
+                        "surface-bright": "#f8f9fa",
+                        "on-secondary-fixed": "#311300",
+                        "on-tertiary-fixed": "#002204",
+                        "secondary-fixed": "#ffdcc6",
+                        "on-primary-fixed": "#001b3d",
+                        "on-tertiary-container": "#69b966",
+                        "on-primary-fixed-variant": "#274776",
+                        "primary-container": "#1a3c6b",
+                        "tertiary-fixed": "#a3f69c",
+                        "on-tertiary-fixed-variant": "#005312",
+                        "outline": "#747780",
+                        "on-secondary": "#ffffff",
+                        "on-secondary-fixed-variant": "#723600",
+                        "on-primary": "#ffffff",
+                        "on-error-container": "#93000a",
+                        "surface-container-highest": "#e1e3e4",
+                        "surface-container-high": "#e7e8e9",
+                        "error-container": "#ffdad6",
+                        "outline-variant": "#c4c6d0",
+                        "background": "#f8f9fa",
+                        "surface-container-low": "#f3f4f5",
+                        "primary": "#002651",
+                        "on-error": "#ffffff",
+                        "secondary-fixed-dim": "#ffb786",
+                        "on-tertiary": "#ffffff",
+                        "surface-tint": "#405f90",
+                        "surface-dim": "#d9dadb",
+                        "primary-fixed-dim": "#a9c7ff",
+                        "on-primary-container": "#89a7dd",
+                        "inverse-on-surface": "#f0f1f2"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Plus Jakarta Sans"],
+                        "display": ["Plus Jakarta Sans"],
+                        "body": ["Work Sans"],
+                        "label": ["Work Sans"]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body { font-family: 'Work Sans', sans-serif; }
+        h1, h2, h3, .font-headline { font-family: 'Plus Jakarta Sans', sans-serif; }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface min-h-screen pb-32">
+<!-- TopAppBar -->
+<header class="flex justify-between items-center w-full px-6 py-4 z-50 fixed top-0 bg-primary-container shadow-md">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-on-primary-container">menu</span>
+<h1 class="font-headline text-headline-md font-bold tracking-tight text-on-primary-container">JIT Delivery</h1>
+</div>
+<div class="bg-tertiary-container px-3 py-1 rounded-full">
+<span class="font-label text-xs font-bold text-on-tertiary-container tracking-widest">ONLINE</span>
+</div>
+</header>
+<main class="mt-20 px-6 max-w-5xl mx-auto">
+<!-- Header Section -->
+<section class="py-8">
+<div class="flex justify-between items-end mb-6">
+<div>
+<span class="text-secondary font-bold text-sm tracking-widest uppercase mb-1 block">Activity Log</span>
+<h2 class="text-4xl font-black text-primary-container leading-tight">Delivery History</h2>
+</div>
+<div class="hidden md:block">
+<img class="w-32 h-32 rounded-xl object-cover transform rotate-3 shadow-lg" data-alt="A professional top-down photograph of a high-end logistics dispatch map resting on a sleek deep navy surface. The image is brightly lit with clean daylight, emphasizing a premium light-mode aesthetic with vibrant orange accents of a marking pen. The composition is asymmetrical and modern, representing urban kineticism and the digital pulse of Osogbo." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDbL7Kuo1K6dPaKyEuVnGqZNiuQfGv0rEwGsLXNLoKoqFMKvfx--W6hlg3JwO5PDKVSD93mdEJG2iWxEBrGsiTRLvr65Hb4kNI3D98K6f5_JI-TZOd4eUiQ9aleQrCo8_SxYXE6gadP9wwyl2hqBaEbsxuVmVu0JRuJC50u35V-mXciFt8r90EzvN_NojdriS_An6CExnf-8sL3O3Q8pzYHgc5QpcpTK41QtKENvBM02bWW2HObFwyBMUz9_3wI9RdxZW1SHs4mneNX"/>
+</div>
+</div>
+<!-- Filter Pills -->
+<div class="flex gap-3 overflow-x-auto no-scrollbar pb-2">
+<button class="px-6 py-2.5 rounded-xl bg-secondary-container text-on-secondary-container font-bold text-sm shadow-md transition-transform active:scale-95">All</button>
+<button class="px-6 py-2.5 rounded-xl bg-surface-container-high text-on-surface-variant font-medium text-sm hover:bg-surface-container-highest transition-colors">This Week</button>
+<button class="px-6 py-2.5 rounded-xl bg-surface-container-high text-on-surface-variant font-medium text-sm hover:bg-surface-container-highest transition-colors">This Month</button>
+</div>
+</section>
+<!-- Delivery History Content -->
+<div class="space-y-6">
+<!-- Delivery Card 1 -->
+<div class="bg-surface-container-lowest p-6 rounded-xl shadow-[0_12px_24px_rgba(26,60,107,0.08)] relative overflow-hidden group">
+<div class="flex justify-between items-start mb-4">
+<div class="space-y-1">
+<p class="text-label-md font-medium text-on-surface-variant">Today, 14:22</p>
+<div class="flex items-center gap-2">
+<span class="px-3 py-1 rounded-full bg-primary-fixed text-on-primary-fixed font-bold text-[10px] tracking-wider uppercase">Card</span>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-sm text-secondary-container" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="text-xs font-bold text-on-surface-variant">5.0</span>
+</div>
+</div>
+</div>
+<div class="text-right">
+<p class="text-2xl font-black text-tertiary-container">₦4,250</p>
+<p class="text-[10px] font-bold text-on-surface-variant uppercase tracking-tighter">Gross Earnings</p>
+</div>
+</div>
+<div class="flex items-center gap-4 py-4 mb-2">
+<div class="flex flex-col items-center gap-1">
+<div class="w-3 h-3 rounded-full bg-primary-container"></div>
+<div class="w-0.5 h-8 bg-surface-container-high"></div>
+<div class="w-3 h-3 rounded-full bg-secondary-container"></div>
+</div>
+<div class="flex-1 space-y-4">
+<div>
+<p class="text-[10px] font-bold text-on-surface-variant uppercase tracking-widest leading-none mb-1">Pickup</p>
+<p class="text-sm font-bold text-primary-container">Osogbo Central Mall</p>
+</div>
+<div>
+<p class="text-[10px] font-bold text-on-surface-variant uppercase tracking-widest leading-none mb-1">Delivery</p>
+<p class="text-sm font-bold text-primary-container">Osun State University Gate</p>
+</div>
+</div>
+<div class="hidden sm:block">
+<span class="material-symbols-outlined text-4xl text-surface-container-highest opacity-40">trending_flat</span>
+</div>
+</div>
+<!-- Expanded Details -->
+<div class="mt-4 pt-6 bg-surface-container-low -mx-6 -mb-6 px-6 pb-6">
+<div class="grid grid-cols-2 gap-4">
+<div class="space-y-2">
+<p class="text-[10px] font-bold text-on-surface-variant uppercase tracking-widest">Fare Breakdown</p>
+<div class="space-y-1">
+<div class="flex justify-between text-xs">
+<span class="text-on-surface-variant">Base Fare</span>
+<span class="font-medium">₦1,500</span>
+</div>
+<div class="flex justify-between text-xs">
+<span class="text-on-surface-variant">Distance (12km)</span>
+<span class="font-medium">₦2,200</span>
+</div>
+<div class="flex justify-between text-xs">
+<span class="text-on-surface-variant text-secondary">Tip</span>
+<span class="font-bold text-secondary">+ ₦550</span>
+</div>
+</div>
+</div>
+<div class="flex flex-col justify-end items-end">
+<button class="text-sm font-bold text-primary flex items-center gap-1 hover:opacity-80 transition-opacity">
+                                View Receipt
+                                <span class="material-symbols-outlined text-sm">open_in_new</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Delivery Card 2 (Zebra stripe effect via background shift) -->
+<div class="bg-surface-container-low p-6 rounded-xl relative group">
+<div class="flex justify-between items-start mb-4">
+<div class="space-y-1">
+<p class="text-label-md font-medium text-on-surface-variant">Yesterday, 18:05</p>
+<div class="flex items-center gap-2">
+<span class="px-3 py-1 rounded-full bg-secondary-fixed text-on-secondary-fixed font-bold text-[10px] tracking-wider uppercase">Cash</span>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-sm text-secondary-container" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="text-xs font-bold text-on-surface-variant">4.8</span>
+</div>
+</div>
+</div>
+<div class="text-right">
+<p class="text-2xl font-black text-tertiary-container">₦2,800</p>
+<p class="text-[10px] font-bold text-on-surface-variant uppercase tracking-tighter">Gross Earnings</p>
+</div>
+</div>
+<div class="flex items-center gap-4 py-2">
+<div class="flex-1">
+<div class="flex items-center gap-3">
+<div class="flex-1">
+<p class="text-[10px] font-bold text-on-surface-variant uppercase tracking-widest leading-none mb-1">Route</p>
+<div class="flex items-center gap-2 text-sm font-bold text-primary-container">
+<span>Ola-Iya Junction</span>
+<span class="material-symbols-outlined text-sm">arrow_forward</span>
+<span>Ogo-Oluwa Area</span>
+</div>
+</div>
+</div>
+</div>
+<button class="w-10 h-10 rounded-full bg-surface-container-lowest flex items-center justify-center text-primary-container shadow-sm group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined">expand_more</span>
+</button>
+</div>
+</div>
+<!-- Delivery Card 3 -->
+<div class="bg-surface-container-lowest p-6 rounded-xl shadow-[0_12px_24px_rgba(26,60,107,0.08)] relative">
+<div class="flex justify-between items-start mb-4">
+<div class="space-y-1">
+<p class="text-label-md font-medium text-on-surface-variant">22 Oct, 11:30</p>
+<div class="flex items-center gap-2">
+<span class="px-3 py-1 rounded-full bg-primary-fixed text-on-primary-fixed font-bold text-[10px] tracking-wider uppercase">Card</span>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-sm text-secondary-container" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="text-xs font-bold text-on-surface-variant">5.0</span>
+</div>
+</div>
+</div>
+<div class="text-right">
+<p class="text-2xl font-black text-tertiary-container">₦5,100</p>
+<p class="text-[10px] font-bold text-on-surface-variant uppercase tracking-tighter">Gross Earnings</p>
+</div>
+</div>
+<div class="flex items-center gap-4 py-4 mb-2">
+<div class="flex flex-col items-center gap-1">
+<div class="w-3 h-3 rounded-full bg-primary-container"></div>
+<div class="w-0.5 h-8 bg-surface-container-high"></div>
+<div class="w-3 h-3 rounded-full bg-secondary-container"></div>
+</div>
+<div class="flex-1 space-y-4">
+<div>
+<p class="text-[10px] font-bold text-on-surface-variant uppercase tracking-widest leading-none mb-1">Pickup</p>
+<p class="text-sm font-bold text-primary-container">Aregbe Junction, Osogbo</p>
+</div>
+<div>
+<p class="text-[10px] font-bold text-on-surface-variant uppercase tracking-widest leading-none mb-1">Delivery</p>
+<p class="text-sm font-bold text-primary-container">Secretariat Complex</p>
+</div>
+</div>
+<div class="hidden sm:block">
+<img class="w-16 h-16 rounded-xl object-cover grayscale opacity-60" data-alt="A focused close-up of professional delivery hands holding a digital tablet displaying navigation coordinates. The lighting is moody with deep navy shadows and bright highlights on the screen. The aesthetic is editorial and sophisticated, reinforcing the theme of technology-driven kineticism in a modern Nigerian urban setting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB5WEeYiMjdRcmEvHznAYaoaXnJzKVkYBA_aGZpdih0GHUGk1FzNvGthQ0wD8Bb9T5tpTbQq8Uez59V9fAFeCKLSOpkXZQ_FeOW-Er3XvWMavuqZDDF0ClMYOL3YpxAcbwSzHHV7wAkOClmsc3WYdYhtXu9yxQnHI317DXUBVKARgF_GEcee6YcktpMSh2fznFZI78ejXHGsB7t8Zkw396BYdv3KdSN1KPk2sk9MhXBapP4JX8jq3A9rDk-LdJDyo_PRHnL5bL9DY_h"/>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 pb-4 pt-2 bg-primary-container/90 backdrop-blur-md shadow-[0_-4px_24px_rgba(26,60,107,0.15)] rounded-t-xl">
+<a class="flex flex-col items-center justify-center text-on-primary-fixed-variant opacity-70 px-4 py-1.5 transition-all duration-300 ease-in-out hover:bg-primary-container" href="#">
+<span class="material-symbols-outlined">local_shipping</span>
+<span class="font-label text-label-md font-medium">Orders</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-secondary-container text-on-secondary-container rounded-xl px-4 py-1.5 transition-all duration-300 ease-in-out" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">payments</span>
+<span class="font-label text-label-md font-medium">Earnings</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-primary-fixed-variant opacity-70 px-4 py-1.5 transition-all duration-300 ease-in-out hover:bg-primary-container" href="#">
+<span class="material-symbols-outlined">explore</span>
+<span class="font-label text-label-md font-medium">Map</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-primary-fixed-variant opacity-70 px-4 py-1.5 transition-all duration-300 ease-in-out hover:bg-primary-container" href="#">
+<span class="material-symbols-outlined">person</span>
+<span class="font-label text-label-md font-medium">Profile</span>
+</a>
+</nav>
+</body></html>

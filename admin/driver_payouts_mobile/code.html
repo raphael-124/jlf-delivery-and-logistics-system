@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Work+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-background": "#191c1d",
+                        "outline-variant": "#c4c6d0",
+                        "inverse-primary": "#a9c7ff",
+                        "on-surface-variant": "#43474f",
+                        "tertiary": "#002e06",
+                        "inverse-surface": "#2e3132",
+                        "secondary-fixed-dim": "#ffb786",
+                        "on-error": "#ffffff",
+                        "surface-variant": "#e1e3e4",
+                        "secondary-container": "#fc820c",
+                        "surface-tint": "#405f90",
+                        "tertiary-fixed-dim": "#88d982",
+                        "primary-container": "#1a3c6b",
+                        "on-tertiary-fixed": "#002204",
+                        "on-secondary": "#ffffff",
+                        "primary-fixed": "#d6e3ff",
+                        "tertiary-fixed": "#a3f69c",
+                        "on-error-container": "#93000a",
+                        "secondary-fixed": "#ffdcc6",
+                        "inverse-on-surface": "#f0f1f2",
+                        "surface-bright": "#f8f9fa",
+                        "on-primary-fixed": "#001b3d",
+                        "on-primary-container": "#89a7dd",
+                        "primary": "#002651",
+                        "error": "#ba1a1a",
+                        "on-tertiary-container": "#69b966",
+                        "error-container": "#ffdad6",
+                        "surface": "#f8f9fa",
+                        "on-tertiary": "#ffffff",
+                        "tertiary-container": "#00470e",
+                        "surface-container-high": "#e7e8e9",
+                        "on-secondary-fixed": "#311300",
+                        "on-primary-fixed-variant": "#274776",
+                        "on-primary": "#ffffff",
+                        "surface-container-highest": "#e1e3e4",
+                        "on-secondary-container": "#5e2c00",
+                        "primary-fixed-dim": "#a9c7ff",
+                        "surface-dim": "#d9dadb",
+                        "surface-container-low": "#f3f4f5",
+                        "background": "#f8f9fa",
+                        "surface-container-lowest": "#ffffff",
+                        "on-tertiary-fixed-variant": "#005312",
+                        "on-surface": "#191c1d",
+                        "outline": "#747780",
+                        "on-secondary-fixed-variant": "#723600",
+                        "surface-container": "#edeeef",
+                        "secondary": "#964900"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Plus Jakarta Sans"],
+                        "display": ["Plus Jakarta Sans"],
+                        "body": ["Work Sans"],
+                        "label": ["Work Sans"]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body { font-family: 'Work Sans', sans-serif; }
+        h1, h2, h3 { font-family: 'Plus Jakarta Sans', sans-serif; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface min-h-screen pb-32">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 flex justify-between items-center px-6 h-16 bg-[#002651] dark:bg-slate-950 shadow-[0_12px_24px_rgba(26,60,107,0.08)]">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-white">menu</span>
+<span class="text-xl font-bold tracking-tight text-white headline">Urban Pulse</span>
+</div>
+<div class="w-8 h-8 rounded-full bg-primary-container overflow-hidden ring-2 ring-secondary-container">
+<img alt="User profile photo" data-alt="Close-up professional portrait of a confident male system administrator in a brightly lit modern office setting. The lighting is crisp and high-key, reflecting a light-mode UI aesthetic. The atmosphere is professional and technologically advanced, with a background consisting of blurred digital screens and deep navy blue accents that match the Urban Pulse corporate identity." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDBQD03JRUSu41OvhCOfrSkk-rfXpzDezH4iLHam88HUXIOVYsDaeaaJZV_sESp69K2-DVNDUl9xRUXHvfr3RuRhDWQt278lFbdXqnHDwv1feqWuI6y7hywUuF80RXYOomm_9CF8jh6N6qYCyFq1lPaw0nECklRj-ekJBf_RQyqcMxUL3EsVnnNrZQeUkezANGo7Z8j3c22knaM14F5MW8cFdXzsr_Olf3vW8E8gDry5ZJ-KLv6pbMZiRdVjDyl4VBLWNZi-t09w3AM"/>
+</div>
+</header>
+<main class="pt-20 px-6 max-w-md mx-auto">
+<!-- Dashboard Header -->
+<div class="flex justify-between items-end mb-8">
+<div>
+<span class="text-secondary font-semibold label-md tracking-wider">FINANCIALS</span>
+<h1 class="text-3xl font-extrabold text-primary tracking-tight">Driver Payouts</h1>
+</div>
+<div class="flex items-center gap-2 bg-surface-container-high px-3 py-1.5 rounded-full">
+<span class="text-[10px] font-bold text-primary opacity-60">MANUAL</span>
+<button class="w-10 h-5 bg-primary-container rounded-full relative flex items-center px-1">
+<div class="w-3 h-3 bg-white rounded-full ml-auto"></div>
+</button>
+</div>
+</div>
+<!-- Summary Banner: Bento Style -->
+<section class="mb-10">
+<div class="relative overflow-hidden bg-primary-container rounded-[2rem] p-8 shadow-2xl text-white">
+<div class="absolute -top-12 -right-12 w-48 h-48 bg-secondary-container opacity-20 rounded-full blur-3xl"></div>
+<div class="relative z-10">
+<div class="flex items-center gap-2 mb-2">
+<span class="material-symbols-outlined text-secondary-container" style="font-variation-settings: 'FILL' 1;">payments</span>
+<span class="font-medium text-on-primary-container">Total Pending</span>
+</div>
+<div class="text-4xl font-black mb-6 tracking-tighter">₦4,842,500.00</div>
+<div class="flex items-center justify-between">
+<div class="flex -space-x-3">
+<div class="w-8 h-8 rounded-full border-2 border-primary-container bg-surface-dim overflow-hidden">
+<img alt="Driver 1" data-alt="A portrait of a male courier driver smiling warmly, set against a vibrant city background in Osogbo during the daytime. The lighting is warm and golden, emphasizing the community-driven aspect of the Urban Pulse brand." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDi60HXYxE2OWAq-RTBrC7lFpDT_PGgBbHlsKIvXuhs7QxalNrivWNVbbhckxOt_SfNv6C8Em7UKsNXnzyfoVkbhmDPEd4Hj9Auy6q8FJbRfsgkX2QikffHwHCU039S5hQtaW_ijicQDOOSx9nrZqr3yTp1UH-NnfyecG_ieXLYmp8ni97vW2etLjXLHoU8S2UyAXQ-Fxm4QogMgnzPHd_n8-81yECGs4nMIExNyaJW5nRNNYYilWAKJTaYvLiFbCbEje6BIW469ZOW"/>
+</div>
+<div class="w-8 h-8 rounded-full border-2 border-primary-container bg-surface-dim overflow-hidden">
+<img alt="Driver 2" data-alt="A professional portrait of a female driver wearing a clean uniform, looking directly at the camera with a confident expression. The background shows a modern Nigerian urban landscape with soft architectural lines and high-end lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDkGWvsa2Ial37BNr6z0XWMCpKyWNEwEAfum1U7MKa3MJmoIBH8U-BOO_ndfIwYn49etmr9GBLzi1eQey9UgmyijsIx9CpcKX-2aIU79H7GcenbmQl0gbW1vQn5s3ghgnmhI5s6OisjZSr7MtOOY1g_wHqwy--3f9SeDmX_SrrBIj_mgnoOWJQmfNTKYviuI_7TUlG7ri9Zf6Z1sf92UgLfJjF2lEpUhBb-029EgqrDMD0NQt9Btit-yC-iMrSLtYEh8MbiAWRd1gfK"/>
+</div>
+<div class="w-8 h-8 rounded-full border-2 border-primary-container bg-surface-dim flex items-center justify-center text-[10px] font-bold bg-secondary text-white">+124</div>
+</div>
+<button class="bg-secondary-container text-on-secondary-container px-6 py-3 rounded-xl font-bold text-sm shadow-lg hover:scale-95 transition-transform">
+                            Bulk Approve
+                        </button>
+</div>
+</div>
+</div>
+</section>
+<!-- Driver List -->
+<section class="space-y-6">
+<div class="flex justify-between items-center px-2">
+<h2 class="text-lg font-bold text-primary">Pending Batches</h2>
+<span class="text-xs font-semibold text-secondary">VIEW ALL</span>
+</div>
+<!-- Card 1 -->
+<div class="bg-surface-container-lowest rounded-3xl p-5 shadow-[0_12px_24px_rgba(26,60,107,0.04)] relative">
+<div class="flex items-start justify-between mb-4">
+<div class="flex gap-4">
+<div class="w-12 h-12 rounded-2xl bg-surface-container-high overflow-hidden">
+<img alt="Bayo O." data-alt="Close-up sharp portrait of a male delivery professional in Osun state, featuring natural outdoor sunlight and a focus on high-reliability branding. The aesthetic is clean and high-contrast." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC8suN4k59lKUtQXHfM08Ufut0X6r50j47fCyAGdnfF888AptAXfh4TqYZxm37lFcEoxT3w99nEsEtVFKkIIwIQLRYU6nDCjdHAqlu_HuLEsBMZbBVkAX2Zf_Gssl4KEBOpSAF_Ujjz-2D2hPz1AR6nwf5LqstOWfN9ERQT8sx4UQoH_H4Otd9c_pyjm6fXGdrs975QzcISb_hLl2XS0-ZyqxZDvzjcPEUKpU_k2MUJyoeXaBYAJS4H0K3x5B41R8IQONRnBPXPP4q7"/>
+</div>
+<div>
+<h3 class="font-bold text-primary">Bayo Oladapo</h3>
+<p class="text-xs text-outline font-medium">GTBank • **** 8291</p>
+</div>
+</div>
+<div class="text-right">
+<div class="text-lg font-black text-primary">₦42,500</div>
+<span class="inline-block px-2 py-0.5 bg-yellow-100 text-yellow-800 text-[10px] font-bold rounded-md">PENDING</span>
+</div>
+</div>
+<div class="flex gap-2 pt-4 border-t border-surface-container">
+<button class="flex-1 py-2 text-xs font-bold text-primary bg-surface-container-high rounded-lg">View Details</button>
+<button class="flex-1 py-2 text-xs font-bold text-white bg-primary rounded-lg">Approve</button>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="bg-surface-container-lowest rounded-3xl p-5 shadow-[0_12px_24px_rgba(26,60,107,0.04)] relative">
+<div class="flex items-start justify-between mb-4">
+<div class="flex gap-4">
+<div class="w-12 h-12 rounded-2xl bg-surface-container-high overflow-hidden">
+<img alt="Ifeanyi K." data-alt="A portrait of a male worker with a friendly smile, photographed in a well-lit urban environment with subtle blue and orange light accents. The style is professional and trustworthy." src="https://lh3.googleusercontent.com/aida-public/AB6AXuClPPH_6OaWjTECGtkANuNcOBkrlLro_gh0Txer7u1PlyWwbO7sE5FM3zxEa-_K8cnIe4jbvekIcTMGeaLZHSjBs61sbZJgh2b8Q4Washo7ZqlEUynXIHvR6JPskgb8YopESrTOMCIZIX8qMNuZmPNTNGYr77YrtzW4_W9rGVlDeEwGZH6z7TRZVt7KGR7NAU7sIL-_L4ytJ9cuBApTPrLGG8fKnMapDyb6t27rWH57xQou1438k5LSwO47Zd3gGPu8BWJ7U6KduSnd"/>
+</div>
+<div>
+<h3 class="font-bold text-primary">Ifeanyi Kalu</h3>
+<p class="text-xs text-outline font-medium">Access Bank • **** 0021</p>
+</div>
+</div>
+<div class="text-right">
+<div class="text-lg font-black text-primary">₦128,000</div>
+<span class="inline-block px-2 py-0.5 bg-yellow-100 text-yellow-800 text-[10px] font-bold rounded-md">PENDING</span>
+</div>
+</div>
+<div class="flex gap-2 pt-4 border-t border-surface-container">
+<button class="flex-1 py-2 text-xs font-bold text-primary bg-surface-container-high rounded-lg">View Details</button>
+<button class="flex-1 py-2 text-xs font-bold text-white bg-primary rounded-lg">Approve</button>
+</div>
+</div>
+<!-- Card 3 (Manual Edit Active Style) -->
+<div class="bg-surface-container-lowest rounded-3xl p-5 shadow-[0_12px_24px_rgba(26,60,107,0.04)] ring-2 ring-primary relative">
+<div class="absolute -top-3 left-6 bg-primary text-white text-[9px] font-black px-3 py-1 rounded-full uppercase tracking-widest">Manual Override</div>
+<div class="flex items-start justify-between mb-4">
+<div class="flex gap-4">
+<div class="w-12 h-12 rounded-2xl bg-surface-container-high overflow-hidden">
+<img alt="Sade A." data-alt="Detailed close-up of a professional woman in a sleek corporate environment. High-quality lighting highlights her features, set against a background of sophisticated navy blue and architectural grey tones." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAuwqpP8dS9upYt5WOE-Ty--oJcsveBum7FejNgXYlwwsqJitWuCw8oABWElkapLjw_F_ORjLOjod0cU_mfp1elQH2iG3sX286BSq3WXmFlTnnZ02HnYmCZlIX_kQZsiWhDojHoeP6W3CsJutYkQkL7hgO0ldrengAUpYeu-9mDObJ2rjYXtC13SCwlilogbpw1UL-yWiuJ3PK4Zvm1kWiXjGGU6BNarpcZhB806hO5_F52n5QReXg0MbM9ZdrB9kcXN8-3zjaXQ-lh"/>
+</div>
+<div>
+<h3 class="font-bold text-primary">Sade Adeleke</h3>
+<p class="text-xs text-outline font-medium">Zenith Bank • **** 5543</p>
+</div>
+</div>
+<div class="text-right">
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-xs text-secondary-container">edit</span>
+<div class="text-lg font-black text-primary">₦96,400</div>
+</div>
+<span class="inline-block px-2 py-0.5 bg-yellow-100 text-yellow-800 text-[10px] font-bold rounded-md">PENDING</span>
+</div>
+</div>
+<div class="flex gap-2 pt-4 border-t border-surface-container">
+<button class="flex-1 py-2 text-xs font-bold text-primary bg-surface-container-high rounded-lg">Cancel</button>
+<button class="flex-1 py-2 text-xs font-bold text-white bg-primary rounded-lg">Confirm</button>
+</div>
+</div>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 w-full z-50 flex justify-around items-center px-4 pb-4 pt-2 bg-[#1A3C6B]/90 dark:bg-slate-900/90 backdrop-blur-xl rounded-t-[2rem] shadow-[0_-8px_20px_rgba(0,0,0,0.1)]">
+<div class="flex flex-col items-center justify-center text-white/70 px-5 py-2 hover:text-white transition-all">
+<span class="material-symbols-outlined mb-1">explore</span>
+<span class="label font-semibold text-[11px]">Home</span>
+</div>
+<div class="flex flex-col items-center justify-center text-white/70 px-5 py-2 hover:text-white transition-all">
+<span class="material-symbols-outlined mb-1">receipt_long</span>
+<span class="label font-semibold text-[11px]">Orders</span>
+</div>
+<div class="flex flex-col items-center justify-center bg-[#FC820C] text-[#002651] rounded-2xl px-5 py-2 scale-90 duration-200">
+<span class="material-symbols-outlined mb-1" style="font-variation-settings: 'FILL' 1;">payments</span>
+<span class="label font-semibold text-[11px]">Earnings</span>
+</div>
+<div class="flex flex-col items-center justify-center text-white/70 px-5 py-2 hover:text-white transition-all">
+<span class="material-symbols-outlined mb-1">person</span>
+<span class="label font-semibold text-[11px]">Profile</span>
+</div>
+</nav>
+<!-- Contextual FAB (Suppressed based on rules for Transactional/Details, but kept for main dashboard actions if applicable. Here the screen is task-focused, so following the "suppress on task-focused sub-pages" rule - wait, this is a dashboard view. Rule: Render on Home or Dashboard screens. This is the Payouts Dashboard, keeping it for 'New Payout Request' if needed, but the prompt emphasizes approval flow. Suppressing to focus on Canvas.) -->
+</body></html>

@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>JIT Delivery - Driver Withdrawal</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "background": "#f8f9fa",
+                    "tertiary-fixed": "#a3f69c",
+                    "inverse-surface": "#2e3132",
+                    "on-tertiary-fixed-variant": "#005312",
+                    "on-surface": "#191c1d",
+                    "surface-bright": "#f8f9fa",
+                    "on-secondary-container": "#5e2c00",
+                    "inverse-primary": "#a9c7ff",
+                    "on-error": "#ffffff",
+                    "surface": "#f8f9fa",
+                    "on-surface-variant": "#43474f",
+                    "error": "#ba1a1a",
+                    "surface-dim": "#d9dadb",
+                    "outline-variant": "#c4c6d0",
+                    "on-primary-container": "#89a7dd",
+                    "on-secondary": "#ffffff",
+                    "inverse-on-surface": "#f0f1f2",
+                    "on-secondary-fixed-variant": "#723600",
+                    "tertiary-container": "#00470e",
+                    "on-tertiary-container": "#69b966",
+                    "outline": "#747780",
+                    "surface-container-low": "#f3f4f5",
+                    "surface-container-highest": "#e1e3e4",
+                    "surface-container-high": "#e7e8e9",
+                    "on-primary-fixed": "#001b3d",
+                    "secondary-fixed-dim": "#ffb786",
+                    "secondary-fixed": "#ffdcc6",
+                    "primary-fixed-dim": "#a9c7ff",
+                    "tertiary-fixed-dim": "#88d982",
+                    "primary-container": "#1a3c6b",
+                    "surface-variant": "#e1e3e4",
+                    "on-primary": "#ffffff",
+                    "secondary-container": "#fc820c",
+                    "on-error-container": "#93000a",
+                    "secondary": "#964900",
+                    "surface-tint": "#405f90",
+                    "tertiary": "#002e06",
+                    "primary-fixed": "#d6e3ff",
+                    "on-secondary-fixed": "#311300",
+                    "error-container": "#ffdad6",
+                    "on-background": "#191c1d",
+                    "surface-container": "#edeeef",
+                    "primary": "#002651",
+                    "on-tertiary-fixed": "#002204",
+                    "on-tertiary": "#ffffff",
+                    "on-primary-fixed-variant": "#274776",
+                    "surface-container-lowest": "#ffffff"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Plus Jakarta Sans"],
+                    "display": ["Plus Jakarta Sans"],
+                    "body": ["Work Sans"],
+                    "label": ["Work Sans"]
+            }
+          },
+        },
+      }
+    </script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@700;800&amp;family=Work+Sans:wght@400;500;600&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body { font-family: 'Work Sans', sans-serif; }
+        h1, h2, .font-headline { font-family: 'Plus Jakarta Sans', sans-serif; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background min-h-screen pb-32">
+<!-- TopAppBar Shell -->
+<header class="bg-primary-container shadow-[0_12px_24px_rgba(26,60,107,0.08)] flex justify-between items-center px-6 py-4 w-full z-50 fixed top-0 left-0">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full overflow-hidden bg-surface-container-high border-2 border-on-primary/20">
+<img alt="Driver Profile Photo" class="w-full h-full object-cover" data-alt="A professional close-up portrait of a friendly Nigerian delivery driver in a clean, modern navy uniform. The lighting is bright and natural, reflecting the warm daylight of Osogbo. The background is softly blurred with hints of urban infrastructure. The overall aesthetic is premium, trustworthy, and clear, aligning with a high-end service brand." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBpnUa9FyxiKfpQ1Ia17NZOy2dKLuSCXOACfO1Ku08DEejbqF1hzdWiBLWwgtcTZ-QVbZVgwQSSg-gquZutQuXR4_-Ta_mmZFTQ8vjuSl0bBl0BvKLLQs3ALWrF33ZjSxODR-q19OS0011V_wNHFxbn9KBrA--96sE96pLXSrFFr_B64_6o1YB9XhH77xslmuOAogiN7wPh_yk6Tn2Mwtxs5DsIanit1NrKxhl7XORSO_vKxVa7I289WqrVHXqfbHp5Vg9rUvFisJAu"/>
+</div>
+<h1 class="font-headline font-bold text-xl text-on-primary tracking-tighter">JIT Delivery</h1>
+</div>
+<div class="text-on-primary">
+<span class="material-symbols-outlined" data-icon="sensors">sensors</span>
+</div>
+</header>
+<main class="mt-24 px-6 max-w-lg mx-auto">
+<!-- Balance Hero Section (Asymmetric Layout) -->
+<section class="relative mb-10 overflow-hidden rounded-xl bg-primary-container p-8 text-on-primary shadow-xl">
+<div class="relative z-10">
+<p class="font-label text-label-md font-medium text-on-primary/70 uppercase tracking-widest mb-1">Available Balance</p>
+<h2 class="font-display font-extrabold text-5xl mb-4 text-tertiary-fixed tracking-tight">₦12,450</h2>
+<div class="flex items-center gap-2 text-on-primary/80">
+<span class="material-symbols-outlined text-sm" data-icon="verified_user">verified_user</span>
+<span class="text-sm font-medium">Secured by JIT Financial</span>
+</div>
+</div>
+<!-- Decorative Asymmetric Element -->
+<div class="absolute -right-10 -bottom-10 w-40 h-40 bg-secondary-container opacity-20 rounded-full blur-3xl"></div>
+</section>
+<!-- Withdrawal Method Card (Bento Style) -->
+<div class="grid grid-cols-1 gap-4 mb-8">
+<div class="bg-surface-container-lowest rounded-xl p-6 shadow-[0_12px_24px_rgba(26,60,107,0.04)] border border-outline-variant/10">
+<h3 class="font-headline font-bold text-lg mb-4 text-primary">Destination Account</h3>
+<div class="flex items-center justify-between p-4 bg-surface-container-low rounded-xl">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 bg-white rounded-lg flex items-center justify-center shadow-sm p-2">
+<img alt="Bank Logo" class="w-full h-full object-contain" data-alt="A minimalist logo for a reputable African commercial bank, presented on a clean white square background. The design is geometric and uses professional blue and red tones. The image style is sharp, corporate, and clean-cut, emphasizing security and institutional trust." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBFBkPdQ-7kcXBOS2fn8s1HbL9Y9ADM0-y9CeVTiMBlNzVpsTMsU6eoFpzBR2xfZWWoYdNban4CvERi0YJPMe301d_7ObtVBZgqbBTCCTrDMpkIcuhI_WDq2BAGUwaqtWT3O0YASjLssYdT-LBnu1wuwra712SUn1vKhdZZAhVdGau0ieCsBtXUSTB0DtGLBIRgOl70zBgc2rIBkD_QvabfA6PZ412a0lqQwgYjrtZq_MiKXsuMWEHhbPgW2MjP0B_gIROnruBpzyzC"/>
+</div>
+<div>
+<p class="font-bold text-primary">Access Bank PLC</p>
+<p class="font-label text-outline text-sm">**** **** 8921</p>
+</div>
+</div>
+<span class="material-symbols-outlined text-primary" data-icon="chevron_right">chevron_right</span>
+</div>
+</div>
+</div>
+<!-- Quick Amount Selection -->
+<section class="mb-8">
+<h3 class="font-headline font-bold text-lg mb-4 text-primary">Withdrawal Amount</h3>
+<div class="grid grid-cols-2 gap-4 mb-6">
+<button class="py-4 border-2 border-secondary-container text-secondary font-bold rounded-xl active:scale-95 transition-transform bg-white">
+                    ₦1,000
+                </button>
+<button class="py-4 border-2 border-secondary-container text-secondary font-bold rounded-xl active:scale-95 transition-transform bg-white">
+                    ₦5,000
+                </button>
+<button class="py-4 border-2 border-secondary-container text-secondary font-bold rounded-xl active:scale-95 transition-transform bg-white">
+                    ₦10,000
+                </button>
+<button class="py-4 border-2 border-secondary-container text-secondary font-bold rounded-xl active:scale-95 transition-transform bg-white">
+                    All
+                </button>
+</div>
+<!-- Custom Input Field -->
+<div class="relative">
+<span class="absolute left-4 top-1/2 -translate-y-1/2 font-headline font-bold text-2xl text-primary">₦</span>
+<input class="w-full pl-12 pr-6 py-5 bg-surface-container-high border-none rounded-xl font-bold text-xl text-primary focus:ring-2 focus:ring-secondary-container transition-all" placeholder="Enter amount" type="number"/>
+</div>
+</section>
+<!-- Transaction Fee Notice -->
+<div class="flex items-center justify-between mb-10 px-2 text-outline font-medium text-sm">
+<span>Transaction Fee</span>
+<span>₦50.00</span>
+</div>
+<!-- CTA Button -->
+<button class="w-full bg-secondary-container text-on-secondary-container py-5 rounded-xl font-headline font-bold text-lg shadow-lg active:scale-[0.98] transition-all flex items-center justify-center gap-3">
+<span class="material-symbols-outlined" data-icon="lock" style="font-variation-settings: 'FILL' 1;">lock</span>
+            Confirm Withdrawal
+        </button>
+<p class="mt-6 text-center text-outline text-xs leading-relaxed px-10">
+            Funds will be transferred instantly to your registered bank account. Transaction limits and bank charges apply.
+        </p>
+</main>
+<!-- BottomNavBar Shell -->
+<nav class="bg-primary-container/95 backdrop-blur-md fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 pb-6 pt-3 shadow-[0_-8px_20px_rgba(26,60,107,0.1)] rounded-t-xl">
+<div class="flex flex-col items-center justify-center text-on-primary/60 px-6 py-2 transition-all hover:text-on-primary active:scale-90 duration-200">
+<span class="material-symbols-outlined" data-icon="home">home</span>
+<span class="font-label text-label-md font-medium">Home</span>
+</div>
+<div class="flex flex-col items-center justify-center bg-secondary-container text-on-secondary-container rounded-xl px-6 py-2 transition-all duration-300 active:scale-90">
+<span class="material-symbols-outlined" data-icon="payments" style="font-variation-settings: 'FILL' 1;">payments</span>
+<span class="font-label text-label-md font-medium">Earnings</span>
+</div>
+<div class="flex flex-col items-center justify-center text-on-primary/60 px-6 py-2 transition-all hover:text-on-primary active:scale-90 duration-200">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+<span class="font-label text-label-md font-medium">Profile</span>
+</div>
+</nav>
+</body></html>

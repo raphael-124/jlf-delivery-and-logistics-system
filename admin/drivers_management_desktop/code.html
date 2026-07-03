@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Urban Pulse - Drivers Management</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Work+Sans:wght@300;400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "surface-dim": "#d9dadb",
+                      "secondary-container": "#fc820c",
+                      "inverse-on-surface": "#f0f1f2",
+                      "tertiary-fixed": "#a3f69c",
+                      "surface-container": "#edeeef",
+                      "on-primary-container": "#89a7dd",
+                      "surface-container-low": "#f3f4f5",
+                      "inverse-surface": "#2e3132",
+                      "on-primary-fixed-variant": "#274776",
+                      "on-secondary-fixed-variant": "#723600",
+                      "background": "#f8f9fa",
+                      "surface-tint": "#405f90",
+                      "on-tertiary-fixed": "#002204",
+                      "primary": "#002651",
+                      "on-primary": "#ffffff",
+                      "surface-container-lowest": "#ffffff",
+                      "on-primary-fixed": "#001b3d",
+                      "surface-container-high": "#e7e8e9",
+                      "primary-container": "#1a3c6b",
+                      "on-tertiary-fixed-variant": "#005312",
+                      "on-surface": "#191c1d",
+                      "tertiary-container": "#00470e",
+                      "secondary": "#964900",
+                      "on-tertiary-container": "#69b966",
+                      "on-surface-variant": "#43474f",
+                      "on-error": "#ffffff",
+                      "surface": "#f8f9fa",
+                      "inverse-primary": "#a9c7ff",
+                      "error-container": "#ffdad6",
+                      "on-tertiary": "#ffffff",
+                      "surface-bright": "#f8f9fa",
+                      "secondary-fixed-dim": "#ffb786",
+                      "on-secondary": "#ffffff",
+                      "surface-variant": "#e1e3e4",
+                      "surface-container-highest": "#e1e3e4",
+                      "tertiary": "#002e06",
+                      "primary-fixed": "#d6e3ff",
+                      "on-error-container": "#93000a",
+                      "error": "#ba1a1a",
+                      "tertiary-fixed-dim": "#88d982",
+                      "primary-fixed-dim": "#a9c7ff",
+                      "outline-variant": "#c4c6d0",
+                      "on-secondary-container": "#5e2c00",
+                      "outline": "#747780",
+                      "on-background": "#191c1d",
+                      "secondary-fixed": "#ffdcc6",
+                      "on-secondary-fixed": "#311300"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "fontFamily": {
+                      "headline": ["Plus Jakarta Sans"],
+                      "display": ["Plus Jakarta Sans"],
+                      "body": ["Work Sans"],
+                      "label": ["Work Sans"]
+              }
+            },
+          },
+        }
+    </script>
+<style>
+        body { font-family: 'Work Sans', sans-serif; }
+        h1, h2, h3, .font-headline { font-family: 'Plus Jakarta Sans', sans-serif; }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .hide-scrollbar::-webkit-scrollbar { display: none; }
+        .hide-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+</head>
+<body class="bg-background text-on-background min-h-screen flex overflow-hidden">
+<!-- NavigationDrawer (The Anchor) -->
+<aside class="hidden md:flex flex-col h-screen w-80 bg-white dark:bg-slate-900 shadow-2xl z-40 rounded-r-3xl shrink-0">
+<div class="px-8 py-10 flex flex-col h-full">
+<div class="mb-12">
+<h1 class="text-2xl font-black text-[#002651] dark:text-white">Urban Pulse</h1>
+<p class="text-sm text-outline font-medium mt-1 uppercase tracking-widest">Osun Central Hub</p>
+</div>
+<!-- Profile Header -->
+<div class="flex items-center gap-4 mb-10 p-4 rounded-2xl bg-surface-container-low">
+<div class="w-12 h-12 rounded-full overflow-hidden bg-primary-container flex-shrink-0">
+<img alt="System Admin" data-alt="A professional portrait of a senior logistics administrator with a warm, confident expression. He is wearing a sharp navy blue suit against a clean, modern office backdrop with soft, warm lighting that emphasizes a high-end corporate aesthetic. The overall mood is authoritative and reliable, consistent with a premium management interface." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA545z1ULNypb1flu5cMmAbNIf7IIHY_o3xPIQxINPZdZdezQvUlohGTyLYjs6gAKF5MzN2WhvNPneAiV_XoelKst6YKfMKI8XGykBI0A_fhHKmrrTG1Oe5oRPI-mlzN9iZYIaJQNsodRpnxXPMcYeSFnIyKLHwVSNDbJj2fOowGfdrFnwiYZlL6z_i07HB-Z6yIysdi1AgAyvl3AGMaDuAQliqkaNTpFpJraZTtrnCAGBo70eevlf1UP2QoLTHFJWw4ImEv4QvNTVD"/>
+</div>
+<div class="flex flex-col">
+<span class="font-headline font-bold text-primary">System Admin</span>
+<span class="text-xs text-outline">v1.0.2</span>
+</div>
+</div>
+<nav class="flex-1 space-y-2">
+<a class="flex items-center gap-4 px-5 py-3.5 text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800 rounded-xl mx-2 my-1 hover:translate-x-1 transition-transform group" href="#">
+<span class="material-symbols-outlined group-hover:text-primary">dashboard</span>
+<span class="font-medium">Dashboard</span>
+</a>
+<a class="flex items-center gap-4 px-5 py-3.5 text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800 rounded-xl mx-2 my-1 hover:translate-x-1 transition-transform group" href="#">
+<span class="material-symbols-outlined group-hover:text-primary">person</span>
+<span class="font-medium">Riders</span>
+</a>
+<a class="flex items-center gap-4 px-5 py-3.5 bg-[#002651] text-white rounded-xl mx-2 my-1 opacity-80 transition-all" href="#">
+<span class="material-symbols-outlined">directions_bike</span>
+<span class="font-medium">Drivers</span>
+</a>
+<a class="flex items-center gap-4 px-5 py-3.5 text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800 rounded-xl mx-2 my-1 hover:translate-x-1 transition-transform group" href="#">
+<span class="material-symbols-outlined group-hover:text-primary">verified_user</span>
+<span class="font-medium">Approvals</span>
+</a>
+<a class="flex items-center gap-4 px-5 py-3.5 text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800 rounded-xl mx-2 my-1 hover:translate-x-1 transition-transform group" href="#">
+<span class="material-symbols-outlined group-hover:text-primary">payments</span>
+<span class="font-medium">Pricing</span>
+</a>
+<a class="flex items-center gap-4 px-5 py-3.5 text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800 rounded-xl mx-2 my-1 hover:translate-x-1 transition-transform group" href="#">
+<span class="material-symbols-outlined group-hover:text-primary">gpp_maybe</span>
+<span class="font-medium">Safety</span>
+</a>
+</nav>
+</div>
+</aside>
+<main class="flex-1 flex flex-col min-w-0 relative h-screen">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 flex justify-between items-center px-8 h-16 bg-[#002651] dark:bg-slate-950 shadow-[0_12px_24px_rgba(26,60,107,0.08)]">
+<div class="flex items-center gap-6">
+<button class="md:hidden text-white">
+<span class="material-symbols-outlined">menu</span>
+</button>
+<span class="text-xl font-bold tracking-tight text-white font-headline">Urban Pulse</span>
+</div>
+<div class="flex items-center gap-6">
+<div class="hidden lg:flex items-center gap-6 text-slate-300 font-medium">
+<a class="hover:text-white transition-colors" href="#">Overview</a>
+<a class="text-[#FC820C] font-semibold" href="#">Drivers Fleet</a>
+<a class="hover:text-white transition-colors" href="#">Analytics</a>
+</div>
+<div class="w-10 h-10 rounded-full bg-secondary-container border-2 border-white/20 overflow-hidden cursor-pointer hover:scale-105 transition-transform">
+<img alt="User profile photo" data-alt="Close up portrait of a male administrative user with a focused expression, wearing professional attire. The lighting is bright and clear, reflecting a sophisticated digital environment. The background is a blurred high-tech workspace, emphasizing efficiency and modern management." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDpjuyzvSX9L_sGF9rljAgDn7iS5ecqB9O8dXGO7dnc0QbbcxHuc64i94JiMfGGqYUKfLfycbNF5JE6el1C4bKi7KId5ISWlDFAQXolW5WueIzMJGRBGLtUUFX_xvGjpUTuejeQ7ohZ8gO9qJb4e2kVAhKxRdOIc8rTLiFRfF7bckZfhzBYiVzq40Nc4GI1n47vnvhi9LZ9htCmsKiuVFXSbH1BF4sNLAS5ZDJz6TB6RT5gVUhwMEAYS9-x79i_YsoFbZfSU-1x7fa4"/>
+</div>
+</div>
+</header>
+<!-- Main Content Area -->
+<div class="mt-16 p-8 overflow-y-auto h-full hide-scrollbar">
+<!-- Breadcrumbs & Actions -->
+<div class="flex justify-between items-end mb-8">
+<div>
+<h2 class="text-4xl font-extrabold text-primary font-headline tracking-tight">Drivers Management</h2>
+<p class="text-outline mt-1">Fleet overview and verification status for Osun State drivers.</p>
+</div>
+<div class="flex gap-4">
+<button class="bg-surface-container-highest px-6 py-3 rounded-xl font-semibold text-primary flex items-center gap-2 hover:bg-surface-dim transition-colors">
+<span class="material-symbols-outlined text-[20px]">filter_list</span>
+                        Filter
+                    </button>
+<button class="bg-secondary-container text-on-secondary-container px-8 py-3 rounded-xl font-bold flex items-center gap-2 shadow-lg shadow-secondary-container/20 hover:scale-105 transition-transform">
+<span class="material-symbols-outlined text-[20px]">add</span>
+                        Onboard Driver
+                    </button>
+</div>
+</div>
+<!-- Bento Stats Grid -->
+<div class="grid grid-cols-1 md:grid-cols-4 gap-6 mb-10">
+<div class="bg-primary-container p-6 rounded-3xl text-white relative overflow-hidden group">
+<div class="relative z-10">
+<p class="text-on-primary-container text-sm font-semibold mb-1 uppercase tracking-wider">Active Fleet</p>
+<p class="text-4xl font-black font-headline">1,284</p>
+</div>
+<span class="material-symbols-outlined absolute -right-4 -bottom-4 text-8xl opacity-10 rotate-12 group-hover:rotate-0 transition-transform duration-500">local_taxi</span>
+</div>
+<div class="bg-white p-6 rounded-3xl shadow-[0_12px_24px_rgba(26,60,107,0.04)]">
+<p class="text-outline text-sm font-semibold mb-1 uppercase tracking-wider">Pending Approval</p>
+<p class="text-4xl font-black font-headline text-secondary-container">42</p>
+</div>
+<div class="bg-white p-6 rounded-3xl shadow-[0_12px_24px_rgba(26,60,107,0.04)]">
+<p class="text-outline text-sm font-semibold mb-1 uppercase tracking-wider">Online Now</p>
+<p class="text-4xl font-black font-headline text-primary">892</p>
+</div>
+<div class="bg-white p-6 rounded-3xl shadow-[0_12px_24px_rgba(26,60,107,0.04)]">
+<p class="text-outline text-sm font-semibold mb-1 uppercase tracking-wider">Avg. Rating</p>
+<div class="flex items-baseline gap-2">
+<p class="text-4xl font-black font-headline text-primary">4.8</p>
+<span class="material-symbols-outlined text-secondary-container" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+</div>
+</div>
+<!-- Drivers Table (No-Line Mandate) -->
+<div class="bg-white rounded-[2.5rem] shadow-[0_20px_50px_rgba(26,60,107,0.06)] overflow-hidden">
+<div class="overflow-x-auto">
+<table class="w-full text-left border-collapse">
+<thead>
+<tr class="bg-surface-container-low text-outline text-xs font-bold uppercase tracking-widest">
+<th class="px-8 py-6">Name</th>
+<th class="px-6 py-6">Phone</th>
+<th class="px-6 py-6">Vehicle Type</th>
+<th class="px-6 py-6 text-center">Status</th>
+<th class="px-6 py-6">Rating</th>
+<th class="px-6 py-6">Deliveries</th>
+<th class="px-6 py-6">Online</th>
+<th class="px-8 py-6"></th>
+</tr>
+</thead>
+<tbody class="divide-y-0">
+<!-- Driver Row 1 -->
+<tr class="group hover:bg-surface-container-low cursor-pointer transition-colors duration-200">
+<td class="px-8 py-6">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center overflow-hidden">
+<img alt="Adebayo T." data-alt="Portrait of a male driver from Nigeria with a friendly and reliable appearance. The lighting is natural and warm, suggesting a bright outdoor day. The aesthetic is clean and professional, aligned with a premium fleet management service. He is wearing a simple polo shirt." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA9jmVy7EGiyLq8Kd7HxPEMDNLZzJ_bTqH_QiJoMjFtm3TJlPHcB7-YIWVekeR6G8DhjCKylaWuatFxSrKInCO0YZQvEk-3ShMe8MbhoDTzdMeOnrn1eDVjAKYa7w8fqNAIdzGFcOsx5bqTVUB-WO51aQzdZhB29Us4ATWId7gdm3JEQPgftwjGiLnaPyNXJ1SdRca-NbwxVozO3GQRxhy2ifhSMjK-J8h7o37XOxSLrGJUSHnWvQR404qFTWmVo9oZPYrdxjwi6h2k"/>
+</div>
+<div>
+<p class="font-bold text-primary text-base">Adebayo Tunde</p>
+<p class="text-xs text-outline font-medium">Osogbo ID: #8829</p>
+</div>
+</div>
+</td>
+<td class="px-6 py-6 text-sm text-on-surface font-medium">+234 802 334 1290</td>
+<td class="px-6 py-6">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-outline text-[18px]">moped</span>
+<span class="text-sm font-semibold">Motorbike</span>
+</div>
+</td>
+<td class="px-6 py-6 text-center">
+<span class="px-4 py-1.5 rounded-full text-[11px] font-bold bg-tertiary-fixed-dim text-on-tertiary-fixed-variant uppercase tracking-wider">Approved</span>
+</td>
+<td class="px-6 py-6">
+<div class="flex items-center gap-1">
+<span class="font-bold text-primary">4.9</span>
+<span class="material-symbols-outlined text-secondary-container text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+</td>
+<td class="px-6 py-6 font-bold text-primary">1,420</td>
+<td class="px-6 py-6">
+<div class="flex items-center gap-2">
+<div class="w-2.5 h-2.5 rounded-full bg-green-500 animate-pulse"></div>
+<span class="text-xs font-semibold text-outline">Active</span>
+</div>
+</td>
+<td class="px-8 py-6 text-right">
+<button class="p-2 rounded-lg hover:bg-white transition-colors">
+<span class="material-symbols-outlined text-outline">chevron_right</span>
+</button>
+</td>
+</tr>
+<!-- Driver Row 2 (Subtle shift background) -->
+<tr class="bg-surface-container-lowest group hover:bg-surface-container-low cursor-pointer transition-colors duration-200">
+<td class="px-8 py-6">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center overflow-hidden">
+<img alt="Chioma E." data-alt="Portrait of a female Nigerian delivery driver with an energetic and competent look. The lighting is soft and high-key, providing a modern and bright feel. Her expression is welcoming and professional, fitting the high-end editorial interface. The background is a clean, neutral city street." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB4COKonrbsySc0gYyVQx-sH1aaqIW0lJESQKEY7TXWF1fFKs7k9J8SscMlG6LuXfOMZ3CqUlFc4dMfC9hxCzFIoXJM0di2FQ0Firas1bNq0JIbJfOVsINLqGntVmYq-x0yizOGf0BQoAmShBktVaenaaXA20Ay_i3zkq4FRV_oygh57CxGGEdvhMJyoqm0o83J6zkA5s9eD0-NoTOGmeyo-Xgj2s6FX-x-bVkOwN7TCJrqZaJvMwgemdNRoQVF6-xOTujJBhLVYOOK"/>
+</div>
+<div>
+<p class="font-bold text-primary text-base">Chioma Eze</p>
+<p class="text-xs text-outline font-medium">Ife ID: #7124</p>
+</div>
+</div>
+</td>
+<td class="px-6 py-6 text-sm text-on-surface font-medium">+234 905 441 9901</td>
+<td class="px-6 py-6">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-outline text-[18px]">local_taxi</span>
+<span class="text-sm font-semibold">Sedan</span>
+</div>
+</td>
+<td class="px-6 py-6 text-center">
+<span class="px-4 py-1.5 rounded-full text-[11px] font-bold bg-secondary-fixed text-on-secondary-fixed-variant uppercase tracking-wider">Pending</span>
+</td>
+<td class="px-6 py-6">
+<div class="flex items-center gap-1">
+<span class="font-bold text-primary">--</span>
+<span class="material-symbols-outlined text-outline text-[16px]">star</span>
+</div>
+</td>
+<td class="px-6 py-6 font-bold text-primary">0</td>
+<td class="px-6 py-6">
+<div class="flex items-center gap-2 text-outline">
+<div class="w-2.5 h-2.5 rounded-full bg-surface-dim"></div>
+<span class="text-xs font-semibold">Offline</span>
+</div>
+</td>
+<td class="px-8 py-6 text-right">
+<button class="p-2 rounded-lg hover:bg-white transition-colors">
+<span class="material-symbols-outlined text-outline">chevron_right</span>
+</button>
+</td>
+</tr>
+<!-- Driver Row 3 -->
+<tr class="group hover:bg-surface-container-low cursor-pointer transition-colors duration-200">
+<td class="px-8 py-6">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center overflow-hidden">
+<img alt="Olawale J." data-alt="Close up portrait of a middle-aged male driver from Nigeria. He has a calm, trustworthy face. The lighting is cinematic with deep shadows and warm highlights, suggesting a late afternoon urban setting. The overall style is sophisticated and high-quality." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBp_NQ6vivkQ-azn5ss39snly0Rg5aLlnRSQmg48KZrnT79NIdnNcHHGVc1_PYsHD5SwKZ6xw_IFgLxC9u3Q6YaK-rlbmB7qDjKRWtUcJYJ4UUHmbkUvwMP9NZqh33rpMoitVN4QjRgQIBwX0gxh3TPpsN5XjpOTKkobpBIr12Lv10vwrjm5FE2mkCFKKmUKxJ-we91hrt_0HkgBTnLutgcdmuaJIKFjoW7kWLqEHV2xRs8lSkzoUpMOPXsGj8GiGWSD1MRtTBXRV9c"/>
+</div>
+<div>
+<p class="font-bold text-primary text-base">Olawale Jimoh</p>
+<p class="text-xs text-outline font-medium">Ilesa ID: #9042</p>
+</div>
+</div>
+</td>
+<td class="px-6 py-6 text-sm text-on-surface font-medium">+234 806 112 3345</td>
+<td class="px-6 py-6">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-outline text-[18px]">electric_rickshaw</span>
+<span class="text-sm font-semibold">Tricycle</span>
+</div>
+</td>
+<td class="px-6 py-6 text-center">
+<span class="px-4 py-1.5 rounded-full text-[11px] font-bold bg-tertiary-fixed-dim text-on-tertiary-fixed-variant uppercase tracking-wider">Approved</span>
+</td>
+<td class="px-6 py-6">
+<div class="flex items-center gap-1">
+<span class="font-bold text-primary">4.7</span>
+<span class="material-symbols-outlined text-secondary-container text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+</td>
+<td class="px-6 py-6 font-bold text-primary">892</td>
+<td class="px-6 py-6">
+<div class="flex items-center gap-2">
+<div class="w-2.5 h-2.5 rounded-full bg-green-500 animate-pulse"></div>
+<span class="text-xs font-semibold text-outline">Active</span>
+</div>
+</td>
+<td class="px-8 py-6 text-right">
+<button class="p-2 rounded-lg hover:bg-white transition-colors">
+<span class="material-symbols-outlined text-outline">chevron_right</span>
+</button>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<!-- Pagination -->
+<div class="px-8 py-6 bg-surface-container-low flex justify-between items-center border-t border-outline-variant/10">
+<p class="text-sm text-outline">Showing 3 of 1,284 drivers</p>
+<div class="flex gap-2">
+<button class="p-2 rounded-xl bg-white text-outline shadow-sm hover:text-primary transition-colors">
+<span class="material-symbols-outlined">chevron_left</span>
+</button>
+<button class="px-4 py-2 rounded-xl bg-primary text-white text-sm font-bold">1</button>
+<button class="px-4 py-2 rounded-xl bg-white text-outline text-sm font-bold hover:bg-surface-dim transition-colors">2</button>
+<button class="px-4 py-2 rounded-xl bg-white text-outline text-sm font-bold hover:bg-surface-dim transition-colors">3</button>
+<button class="p-2 rounded-xl bg-white text-outline shadow-sm hover:text-primary transition-colors">
+<span class="material-symbols-outlined">chevron_right</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Detail Drawer (Simulated Open State) -->
+<div class="fixed inset-y-0 right-0 w-[480px] bg-white shadow-2xl z-[60] transform translate-x-0 transition-transform duration-500 ease-in-out border-l border-outline-variant/10 rounded-l-[3rem] overflow-hidden flex flex-col">
+<!-- Drawer Header -->
+<div class="p-8 bg-primary-container text-white">
+<div class="flex justify-between items-start mb-6">
+<button class="p-2 rounded-full hover:bg-white/10 transition-colors">
+<span class="material-symbols-outlined">close</span>
+</button>
+<div class="flex gap-2">
+<button class="p-2 rounded-full hover:bg-white/10 transition-colors">
+<span class="material-symbols-outlined">edit</span>
+</button>
+<button class="p-2 rounded-full hover:bg-white/10 transition-colors">
+<span class="material-symbols-outlined">more_vert</span>
+</button>
+</div>
+</div>
+<div class="flex gap-6 items-center">
+<div class="w-24 h-24 rounded-3xl overflow-hidden border-4 border-white/20">
+<img alt="Adebayo Tunde Large" data-alt="Detailed high-resolution portrait of a driver in profile. The lighting is sophisticated, with clear definition and high contrast. The image conveys trust and professionalism, using a palette that mirrors the app's deep navy and bright orange accents. The subject appears ready and capable." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCbyBAvvHI3mVusOPZimccwiBMy5AKJwDg7HEnkomBEKLvjAoghxlqrBM1TaITDgPTMkJEkTnzNDTdtZzSqVWtN2ueWyU-BSUpWvYblN1XgiOzrCyzevESxRpLw1PdxceURP9x3OI4OG5VdESPgs_ovARb9GAaWQISH4dV4eRCA3Vl-YEeDx6Asil7-3S_FHl8-Aed8Z_BoO9Jo1mCeeQkSLD-gdl2kCfF0MBLPaGdu3tNaPTPDHlbhkAuReKf4EQnQFAzHEZF_ROmX"/>
+</div>
+<div>
+<h3 class="text-3xl font-black font-headline">Adebayo Tunde</h3>
+<p class="text-on-primary-container font-medium text-sm">Verified Premium Driver</p>
+<div class="flex items-center gap-4 mt-2">
+<span class="flex items-center gap-1 text-secondary-container font-bold">
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+                                4.9
+                            </span>
+<span class="text-on-primary-container/60 text-xs">•</span>
+<span class="text-white/80 font-semibold text-sm">1,420 Trips</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Drawer Tabs -->
+<div class="flex px-8 mt-6">
+<button class="flex-1 py-4 text-sm font-bold text-outline border-b-4 border-transparent hover:text-primary transition-colors">Overview</button>
+<button class="flex-1 py-4 text-sm font-bold text-primary border-b-4 border-secondary-container">Documents</button>
+<button class="flex-1 py-4 text-sm font-bold text-outline border-b-4 border-transparent hover:text-primary transition-colors">Earnings</button>
+<button class="flex-1 py-4 text-sm font-bold text-outline border-b-4 border-transparent hover:text-primary transition-colors">Reviews</button>
+</div>
+<!-- Documents Tab Content -->
+<div class="flex-1 overflow-y-auto p-8 hide-scrollbar">
+<div class="space-y-6">
+<div class="bg-surface-container-low p-6 rounded-3xl group cursor-pointer hover:bg-surface-container transition-colors">
+<div class="flex justify-between items-center mb-4">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-xl bg-primary-container text-white flex items-center justify-center">
+<span class="material-symbols-outlined">badge</span>
+</div>
+<div>
+<p class="font-bold text-primary">Driver's License</p>
+<p class="text-xs text-outline font-medium">Expires: 24 Oct 2025</p>
+</div>
+</div>
+<span class="text-xs font-bold text-green-600 bg-green-100 px-3 py-1 rounded-full uppercase tracking-wider">Valid</span>
+</div>
+<div class="aspect-video w-full rounded-2xl bg-surface-dim overflow-hidden relative">
+<div class="absolute inset-0 flex items-center justify-center bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity">
+<button class="bg-white text-primary px-6 py-2 rounded-xl font-bold flex items-center gap-2">
+<span class="material-symbols-outlined">visibility</span>
+                                    View Document
+                                </button>
+</div>
+<div class="w-full h-full bg-gradient-to-br from-slate-200 to-slate-400"></div>
+</div>
+</div>
+<div class="bg-surface-container-low p-6 rounded-3xl group cursor-pointer hover:bg-surface-container transition-colors">
+<div class="flex justify-between items-center mb-4">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-xl bg-primary-container text-white flex items-center justify-center">
+<span class="material-symbols-outlined">description</span>
+</div>
+<div>
+<p class="font-bold text-primary">Vehicle Registration</p>
+<p class="text-xs text-outline font-medium">Updated: 12 Jan 2024</p>
+</div>
+</div>
+<span class="text-xs font-bold text-green-600 bg-green-100 px-3 py-1 rounded-full uppercase tracking-wider">Valid</span>
+</div>
+<div class="aspect-video w-full rounded-2xl bg-surface-dim overflow-hidden relative">
+<div class="absolute inset-0 flex items-center justify-center bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity">
+<button class="bg-white text-primary px-6 py-2 rounded-xl font-bold flex items-center gap-2">
+<span class="material-symbols-outlined">visibility</span>
+                                    View Document
+                                </button>
+</div>
+<div class="w-full h-full bg-gradient-to-br from-slate-200 to-slate-400"></div>
+</div>
+</div>
+<div class="bg-surface-container-low p-6 rounded-3xl group cursor-pointer hover:bg-surface-container transition-colors">
+<div class="flex justify-between items-center">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-xl bg-primary-container text-white flex items-center justify-center">
+<span class="material-symbols-outlined">security</span>
+</div>
+<div>
+<p class="font-bold text-primary">Insurance Policy</p>
+<p class="text-xs text-outline font-medium">Expires: 15 Aug 2024</p>
+</div>
+</div>
+<span class="text-xs font-bold text-secondary-container bg-secondary-fixed px-3 py-1 rounded-full uppercase tracking-wider">Expiring Soon</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Drawer Footer Actions -->
+<div class="p-8 bg-white border-t border-outline-variant/10 flex gap-4">
+<button class="flex-1 bg-surface-container-highest text-primary font-bold py-4 rounded-2xl hover:bg-surface-dim transition-colors">
+                    Suspend Account
+                </button>
+<button class="flex-1 bg-primary text-white font-bold py-4 rounded-2xl hover:opacity-90 transition-opacity">
+                    Message Driver
+                </button>
+</div>
+</div>
+<!-- Drawer Overlay -->
+<div class="fixed inset-0 bg-primary/20 backdrop-blur-sm z-[55]"></div>
+</main>
+<!-- BottomNavBar (Hidden on desktop, shown on mobile) -->
+<nav class="md:hidden fixed bottom-0 w-full z-50 flex justify-around items-center px-4 pb-4 pt-2 bg-[#1A3C6B]/90 dark:bg-slate-900/90 backdrop-blur-xl rounded-t-[2rem] shadow-[0_-8px_20px_rgba(0,0,0,0.1)]">
+<a class="flex flex-col items-center justify-center text-white/70 px-5 py-2 hover:text-white transition-all" href="#">
+<span class="material-symbols-outlined">explore</span>
+<span class="font-semibold text-[11px] mt-1">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-white/70 px-5 py-2 hover:text-white transition-all" href="#">
+<span class="material-symbols-outlined">receipt_long</span>
+<span class="font-semibold text-[11px] mt-1">Orders</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-[#FC820C] text-[#002651] rounded-2xl px-5 py-2 scale-90" href="#">
+<span class="material-symbols-outlined">payments</span>
+<span class="font-semibold text-[11px] mt-1">Earnings</span>
+</a>
+<a class="flex flex-col items-center justify-center text-white/70 px-5 py-2 hover:text-white transition-all" href="#">
+<span class="material-symbols-outlined">person</span>
+<span class="font-semibold text-[11px] mt-1">Profile</span>
+</a>
+</nav>
+</body></html>

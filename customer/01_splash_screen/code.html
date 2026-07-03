@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>JLF Delivery - Splash Screen</title>
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.googleapis.com/gstatic" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@700;800&amp;family=Work+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-dim": "#d9dadb",
+                    "surface-container-highest": "#e1e3e4",
+                    "primary-container": "#1a3c6b",
+                    "outline": "#747780",
+                    "on-surface-variant": "#43474f",
+                    "on-primary": "#ffffff",
+                    "on-tertiary-fixed": "#002204",
+                    "secondary-fixed": "#ffdcc6",
+                    "surface-bright": "#f8f9fa",
+                    "on-secondary-fixed": "#311300",
+                    "secondary-container": "#fc820c",
+                    "inverse-primary": "#a9c7ff",
+                    "on-primary-fixed": "#001b3d",
+                    "surface-container-high": "#e7e8e9",
+                    "surface-tint": "#405f90",
+                    "surface-variant": "#e1e3e4",
+                    "on-error-container": "#93000a",
+                    "background": "#f8f9fa",
+                    "tertiary-fixed": "#a3f69c",
+                    "on-secondary-container": "#5e2c00",
+                    "inverse-on-surface": "#f0f1f2",
+                    "tertiary-container": "#00470e",
+                    "on-primary-fixed-variant": "#274776",
+                    "surface": "#f8f9fa",
+                    "secondary": "#964900",
+                    "on-tertiary-container": "#69b966",
+                    "tertiary": "#002e06",
+                    "error": "#ba1a1a",
+                    "on-background": "#191c1d",
+                    "secondary-fixed-dim": "#ffb786",
+                    "on-error": "#ffffff",
+                    "surface-container-low": "#f3f4f5",
+                    "surface-container": "#edeeef",
+                    "on-tertiary-fixed-variant": "#005312",
+                    "error-container": "#ffdad6",
+                    "outline-variant": "#c4c6d0",
+                    "tertiary-fixed-dim": "#88d982",
+                    "primary-fixed": "#d6e3ff",
+                    "on-surface": "#191c1d",
+                    "inverse-surface": "#2e3132",
+                    "on-tertiary": "#ffffff",
+                    "primary-fixed-dim": "#a9c7ff",
+                    "primary": "#002651",
+                    "on-secondary-fixed-variant": "#723600",
+                    "on-secondary": "#ffffff",
+                    "on-primary-container": "#89a7dd",
+                    "surface-container-lowest": "#ffffff"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Plus Jakarta Sans"],
+                    "display": ["Plus Jakarta Sans"],
+                    "body": ["Work Sans"],
+                    "label": ["Work Sans"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            font-family: 'Work Sans', sans-serif;
+            background-color: #1a3c6b;
+        }
+    </style>
+</head>
+<body class="antialiased overflow-hidden">
+<!-- Main Content Canvas (Splash Screen) -->
+<!-- Applying Shared Component logic: Shell is suppressed for Transactional/Splash screens -->
+<main class="relative h-screen w-full flex flex-col items-center justify-center bg-primary-container">
+<!-- Animated Background Pulse (Subtle depth Layering) -->
+<div class="absolute inset-0 overflow-hidden pointer-events-none">
+<div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-primary rounded-full opacity-20 blur-3xl"></div>
+</div>
+<!-- Branding Container -->
+<div class="relative z-10 flex flex-col items-center justify-center space-y-8 px-8 text-center">
+<!-- Logo Section -->
+<div class="relative group">
+<!-- Decorative Glow -->
+<div class="absolute inset-0 bg-secondary-container/20 blur-2xl rounded-full scale-125 group-hover:scale-150 transition-transform duration-700"></div>
+<!-- Main Branding Asset -->
+<div class="relative bg-surface-container-lowest p-6 rounded-full shadow-2xl transition-transform hover:scale-105 duration-500">
+<img alt="JLF Delivery Logo" class="h-24 w-auto object-contain brightness-0 contrast-200" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDA1TKeT8yFbeZcfOdYyb1c4-7-pHjnepciRpQZRLok6rDf0TL2gwcxUxJ_cyGOSMF5UZFcanmIPf-vdJjkVEOY2nBLycN5-oBwTOq33bKecm7LPSym0vVj3v9ByEXpQ3hk9IKTP2m6cRKfzsB3aGuyy_hHRgABW3VqEAvBiHbdAc8fEkZP91R2LPdN-DMRnoK8LLOzfDvJZgVGDZXWWaE6GdqhjvJOPnJ5GpmYELdhDDWrX2s0fODvuCO2yKUTAr4p5Ltte0SdXPqx"/>
+</div>
+</div>
+<!-- Typography Cluster -->
+<div class="space-y-3">
+<h1 class="font-headline font-extrabold text-4xl md:text-5xl tracking-tight text-on-primary">
+                    JLF Delivery
+                </h1>
+<!-- Tagline using Secondary Container (Orange) as requested -->
+<p class="font-body font-bold text-lg md:text-xl text-secondary-container tracking-[0.2em] uppercase">
+                    Just In Time
+                </p>
+</div>
+</div>
+<!-- Loader Component (Digital Pulse aesthetic) -->
+<div class="absolute bottom-16 flex flex-col items-center gap-4">
+<div class="flex gap-1.5">
+<div class="w-2 h-2 rounded-full bg-secondary-container animate-[bounce_1s_infinite_100ms]"></div>
+<div class="w-2 h-2 rounded-full bg-secondary-container animate-[bounce_1s_infinite_200ms]"></div>
+<div class="w-2 h-2 rounded-full bg-secondary-container animate-[bounce_1s_infinite_300ms]"></div>
+</div>
+<span class="font-label text-on-primary-container/60 text-[10px] tracking-widest uppercase">Connecting to Osun Pulse</span>
+</div>
+<!-- Decorative Nigerian Graphic Element (Asymmetric Localism) -->
+<div class="absolute -bottom-10 -right-10 w-64 h-64 opacity-5 pointer-events-none">
+<svg class="w-full h-full fill-white" viewbox="0 0 100 100">
+<path d="M0,0 L100,0 L100,100 L0,100 Z M50,10 L90,50 L50,90 L10,50 Z"></path>
+</svg>
+</div>
+</main>
+<!-- Implementation Note: Navigation shells (TopAppBar, BottomNavBar) are suppressed for Splash Screen as per "Automatic Suppression" rule in the Hierarchy. -->
+</body></html>

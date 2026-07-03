@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Broadcast Notifications | JLF Logistics Admin</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&amp;family=Work+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-dim": "#d9dadb",
+                    "secondary-container": "#fc820c",
+                    "inverse-on-surface": "#f0f1f2",
+                    "tertiary-fixed": "#a3f69c",
+                    "surface-container": "#edeeef",
+                    "on-primary-container": "#89a7dd",
+                    "surface-container-low": "#f3f4f5",
+                    "inverse-surface": "#2e3132",
+                    "on-primary-fixed-variant": "#274776",
+                    "on-secondary-fixed-variant": "#723600",
+                    "background": "#f8f9fa",
+                    "surface-tint": "#405f90",
+                    "on-tertiary-fixed": "#002204",
+                    "primary": "#002651",
+                    "on-primary": "#ffffff",
+                    "surface-container-lowest": "#ffffff",
+                    "on-primary-fixed": "#001b3d",
+                    "surface-container-high": "#e7e8e9",
+                    "primary-container": "#1a3c6b",
+                    "on-tertiary-fixed-variant": "#005312",
+                    "on-surface": "#191c1d",
+                    "tertiary-container": "#00470e",
+                    "secondary": "#964900",
+                    "on-tertiary-container": "#69b966",
+                    "on-surface-variant": "#43474f",
+                    "on-error": "#ffffff",
+                    "surface": "#f8f9fa",
+                    "inverse-primary": "#a9c7ff",
+                    "error-container": "#ffdad6",
+                    "on-tertiary": "#ffffff",
+                    "surface-bright": "#f8f9fa",
+                    "secondary-fixed-dim": "#ffb786",
+                    "on-secondary": "#ffffff",
+                    "surface-variant": "#e1e3e4",
+                    "surface-container-highest": "#e1e3e4",
+                    "tertiary": "#002e06",
+                    "primary-fixed": "#d6e3ff",
+                    "on-error-container": "#93000a",
+                    "error": "#ba1a1a",
+                    "tertiary-fixed-dim": "#88d982",
+                    "primary-fixed-dim": "#a9c7ff",
+                    "outline-variant": "#c4c6d0",
+                    "on-secondary-container": "#5e2c00",
+                    "outline": "#747780",
+                    "on-background": "#191c1d",
+                    "secondary-fixed": "#ffdcc6",
+                    "on-secondary-fixed": "#311300"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Plus Jakarta Sans"],
+                    "display": ["Plus Jakarta Sans"],
+                    "body": ["Work Sans"],
+                    "label": ["Work Sans"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body { font-family: 'Work Sans', sans-serif; background-color: #f8f9fa; }
+        h1, h2, h3, h4 { font-family: 'Plus Jakarta Sans', sans-serif; }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+        .glass-panel { backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); }
+    </style>
+</head>
+<body class="text-on-surface">
+<!-- SideNavBar Shell -->
+<aside class="fixed left-0 top-0 h-screen w-64 hidden lg:flex flex-col bg-primary-container shadow-[12px_0_24px_rgba(26,60,107,0.08)] py-6 z-50">
+<div class="px-6 mb-10">
+<h1 class="text-2xl font-headline font-bold text-on-primary">JLF Delivery</h1>
+<p class="text-label-md font-label text-on-primary-container opacity-80">Osogbo Logistics Hub</p>
+</div>
+<nav class="flex-1 space-y-1">
+<a class="flex items-center gap-3 text-on-primary-container hover:text-white px-4 py-3 mx-2 hover:bg-primary/50 transition-colors duration-200" href="#">
+<span class="material-symbols-outlined">dashboard</span>
+<span class="text-label-md font-label">Dashboard</span>
+</a>
+<a class="flex items-center gap-3 text-on-primary-container hover:text-white px-4 py-3 mx-2 hover:bg-primary/50 transition-colors duration-200" href="#">
+<span class="material-symbols-outlined">local_shipping</span>
+<span class="text-label-md font-label">Shipments</span>
+</a>
+<a class="flex items-center gap-3 text-on-primary-container hover:text-white px-4 py-3 mx-2 hover:bg-primary/50 transition-colors duration-200" href="#">
+<span class="material-symbols-outlined">garage</span>
+<span class="text-label-md font-label">Fleet</span>
+</a>
+<a class="flex items-center gap-3 text-on-primary-container hover:text-white px-4 py-3 mx-2 hover:bg-primary/50 transition-colors duration-200" href="#">
+<span class="material-symbols-outlined">person_pin_circle</span>
+<span class="text-label-md font-label">Drivers</span>
+</a>
+<a class="flex items-center gap-3 bg-secondary-container text-on-secondary-container rounded-xl px-4 py-3 mx-2 scale-95 transition-transform duration-150" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">notifications</span>
+<span class="text-label-md font-label font-bold">Notifications</span>
+</a>
+<a class="flex items-center gap-3 text-on-primary-container hover:text-white px-4 py-3 mx-2 hover:bg-primary/50 transition-colors duration-200" href="#">
+<span class="material-symbols-outlined">settings</span>
+<span class="text-label-md font-label">Settings</span>
+</a>
+</nav>
+<div class="px-4 mt-auto space-y-2">
+<button class="w-full bg-error text-on-error py-3 rounded-xl font-bold flex items-center justify-center gap-2 mb-6">
+<span class="material-symbols-outlined">emergency</span>
+                Emergency SOS
+            </button>
+<a class="flex items-center gap-3 text-on-primary-container px-4 py-2 hover:text-white transition-colors" href="#">
+<span class="material-symbols-outlined">contact_support</span>
+<span class="text-label-md font-label">Support</span>
+</a>
+<a class="flex items-center gap-3 text-on-primary-container px-4 py-2 hover:text-white transition-colors" href="#">
+<span class="material-symbols-outlined">logout</span>
+<span class="text-label-md font-label">Logout</span>
+</a>
+</div>
+</aside>
+<!-- TopNavBar Shell -->
+<header class="fixed top-0 right-0 left-0 lg:pl-64 z-40 bg-surface shadow-none border-none">
+<div class="flex justify-between items-center w-full px-6 py-4 bg-surface-container-low">
+<div class="flex items-center gap-4">
+<h2 class="text-xl font-headline font-black text-primary">Broadcast Pulse</h2>
+</div>
+<div class="flex items-center gap-6">
+<div class="relative hidden md:block">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-on-surface-variant">search</span>
+<input class="bg-surface-container-high border-none rounded-full py-2 pl-10 pr-4 w-64 text-label-md focus:ring-2 focus:ring-primary" placeholder="Search logs..." type="text"/>
+</div>
+<div class="flex items-center gap-3">
+<button class="text-on-surface-variant hover:text-secondary transition-colors">
+<span class="material-symbols-outlined">notifications</span>
+</button>
+<button class="text-on-surface-variant hover:text-secondary transition-colors">
+<span class="material-symbols-outlined">help_outline</span>
+</button>
+<div class="h-10 w-10 rounded-full overflow-hidden border-2 border-secondary-container">
+<img alt="Admin User" data-alt="A professional portrait of a confident West African male logistics manager in his 40s wearing a crisp white shirt. The background is a modern, high-tech logistics control room with soft bokeh of digital screens. High-key lighting highlights his features with a clean, light-mode corporate aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB9sPzEjSMP92us-cGVhEveh1sSa8DN9mMUcr4wRuYlfCux0tTeOYHvpI5P7HXrh0spwbsqUye6LnPvDVUgXYUaAyQxqav1HwolD8Y9FGpLEPBjQLulnufyZJsJARunB6lHGGHZskoYupqcoq3wLJPLisI8CVhG0eWegVZ3XFTccPkT3BSIA33YhVAYap8BPaWELSxjIHOFhdo1ReCUSX95v4PICEjb9FWjOfwP58mbg_Gr6348rW81WSFxEN2sVE1SJ8K9Pqiz7eYM"/>
+</div>
+</div>
+</div>
+</div>
+</header>
+<!-- Main Content Canvas -->
+<main class="pt-24 pb-20 lg:pl-64 min-h-screen px-6">
+<div class="max-w-7xl mx-auto space-y-8">
+<!-- Composer & Preview Section -->
+<div class="grid grid-cols-1 xl:grid-cols-12 gap-8 items-start">
+<!-- Composer Card -->
+<div class="xl:col-span-8 bg-surface-container-lowest rounded-[2rem] p-8 shadow-[12px_0_24px_rgba(26,60,107,0.08)]">
+<div class="mb-8">
+<h3 class="text-headline-md font-bold text-primary mb-2">New Broadcast Message</h3>
+<p class="text-body-lg text-on-surface-variant">Send real-time updates to your fleet and customers across Osun State.</p>
+</div>
+<div class="space-y-6">
+<!-- Audience Selection -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+<div class="space-y-2">
+<label class="text-label-md font-bold text-primary ml-1">Target Audience</label>
+<div class="relative">
+<select class="w-full bg-surface-container-low border-none rounded-xl py-4 px-4 text-body-lg appearance-none focus:ring-2 focus:ring-secondary-container">
+<option>All Active Drivers</option>
+<option>Customer Base (Osogbo)</option>
+<option>Emergency Contacts</option>
+<option>Fleet Managers Only</option>
+</select>
+<span class="material-symbols-outlined absolute right-4 top-1/2 -translate-y-1/2 pointer-events-none">expand_more</span>
+</div>
+</div>
+<div class="space-y-2">
+<label class="text-label-md font-bold text-primary ml-1">Priority Level</label>
+<div class="flex gap-2">
+<button class="flex-1 py-3 px-4 rounded-xl bg-surface-container-high text-on-surface-variant font-bold border-2 border-transparent hover:border-secondary-container transition-all">Normal</button>
+<button class="flex-1 py-3 px-4 rounded-xl bg-error-container text-on-error-container font-bold border-2 border-error/20">Critical</button>
+</div>
+</div>
+</div>
+<!-- Message Body -->
+<div class="space-y-2">
+<label class="text-label-md font-bold text-primary ml-1">Message Content</label>
+<textarea class="w-full bg-surface-container-low border-none rounded-2xl p-6 text-body-lg focus:ring-2 focus:ring-secondary-container placeholder:opacity-50" placeholder="Type your broadcast message here..." rows="5"></textarea>
+<div class="flex justify-between items-center px-1">
+<span class="text-label-md text-on-surface-variant">0 / 160 characters</span>
+<div class="flex gap-2">
+<button class="text-primary hover:text-secondary flex items-center gap-1">
+<span class="material-symbols-outlined text-xl">image</span>
+<span class="text-label-md font-bold">Add Media</span>
+</button>
+<button class="text-primary hover:text-secondary flex items-center gap-1">
+<span class="material-symbols-outlined text-xl">link</span>
+<span class="text-label-md font-bold">Insert Link</span>
+</button>
+</div>
+</div>
+</div>
+<div class="flex items-center justify-between pt-4">
+<div class="flex items-center gap-4">
+<div class="flex -space-x-3">
+<img alt="Avatar" class="w-10 h-10 rounded-full border-2 border-white" data-alt="A small circular avatar of a young tech-savvy professional male with short cropped hair and glasses. Clear daylight lighting with a clean white studio background to match the professional light-mode UI." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAvkua2KRNFKQBc_7NHUln-guEj1bEzf7E0x5tQVygqe84WtdmP4JE0BY7TlaQYR9XPxV3j5z4C4BlTQpJWF0XuJ6plCqBpvF4NnJHPI4nUeCWrecgcqLLkLGd74hPM2N4e0IbrK1cDfz_L_vvoxetFO7jRqE8aJQNYTBB-u2TNbxDecy64PTb6UxAnx6FO4u7q6yLFti13STuI0P7VuaLnrVI8GFOssX8LB4eOEm-4EPNIeLTQgLa4_VCDu0BECRg1t4YczmyaDzDz"/>
+<img alt="Avatar" class="w-10 h-10 rounded-full border-2 border-white" data-alt="A small circular avatar of a professional West African woman with braided hair and a warm smile. Soft natural lighting from a side window, emphasizing a bright, professional aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBmONK7IAmNOnGHSGW_5eVMmGf0eqiHtyVyK3PKDNRxYlEPpQjd0ICsA6vk1U3N1scQAdVtlstZ3BWqCPwY0Xnn5OBxALOGsswT4_OYXw7RZwo-s04hklj-BOIR-R6Du-prAC_lCTd1QaiFylK1WBWlOtPLzpgzu3pQJQC3cBHRpLpHGAXEDZ3OZmLiLWmONuSyQSIuRGanvjkdoZyeHWDP7op_qGT59HdQhX6ZNt6yZ2ht3_LsdEmdw-N06JDkgERtHwrBMKipIite"/>
+<div class="w-10 h-10 rounded-full border-2 border-white bg-primary text-on-primary flex items-center justify-center text-[10px] font-bold">+2.4k</div>
+</div>
+<span class="text-label-md text-on-surface-variant">Recipients ready</span>
+</div>
+<button class="bg-secondary-container text-on-secondary-container h-14 px-10 rounded-xl font-bold flex items-center gap-3 hover:scale-105 active:scale-95 transition-all shadow-lg">
+<span class="material-symbols-outlined">send</span>
+                                Broadcast Now
+                            </button>
+</div>
+</div>
+</div>
+<!-- Phone Mockup Preview -->
+<div class="xl:col-span-4 flex justify-center items-center">
+<div class="relative w-[300px] h-[600px] bg-primary rounded-[3rem] border-[8px] border-primary-container shadow-2xl p-4 overflow-hidden">
+<!-- Phone Notch -->
+<div class="absolute top-0 left-1/2 -translate-x-1/2 w-32 h-6 bg-primary-container rounded-b-2xl z-10"></div>
+<!-- Lock Screen Style Background -->
+<div class="absolute inset-0 bg-cover bg-center" data-alt="A stunning, artistic aerial view of a vibrant African landscape at sunset, featuring rich orange and deep navy blue tones. The terrain is textured with flowing rivers and scattered acacia trees, captured in a high-resolution, editorial photography style." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDAsQQOzTYU_XVixQWeN_rrqP9WNQ6RcZHwOETxF0RdHrfQ7uRo2lHk2mXyLbO_gu8mTdoVIbeVj7pdOGPcX0nV6gYp5Gh6s5JZxUb1XAm7QSi_roZYdG52UZgVsU4P6zHXSoz-UAUGjmfEDv4G-xWG0yLBGHkci3HjDvv_JogOxRZkESVGXHApgxPu0ZSTppvC8gUZy7FO8zS8UFln0NxSl_NWGfiJWfX-rP8-0GkW3SYoAuPtoWNT-qIli3F7Y5vwn_wFp_6D26sc')">
+<div class="absolute inset-0 bg-primary/20 backdrop-blur-sm"></div>
+</div>
+<!-- Content Area -->
+<div class="relative z-10 h-full flex flex-col pt-16 px-4">
+<div class="text-center mb-8">
+<h4 class="text-on-primary text-4xl font-headline font-bold">14:02</h4>
+<p class="text-on-primary opacity-80">Monday, October 21</p>
+</div>
+<!-- Notification Bubble -->
+<div class="bg-white/90 glass-panel p-4 rounded-2xl shadow-lg border border-white/20 animate-pulse">
+<div class="flex items-center gap-2 mb-2">
+<div class="w-6 h-6 bg-secondary-container rounded-md flex items-center justify-center">
+<span class="material-symbols-outlined text-white text-xs">local_shipping</span>
+</div>
+<span class="text-xs font-bold text-primary">JLF LOGISTICS</span>
+<span class="text-[10px] text-on-surface-variant ml-auto">now</span>
+</div>
+<h5 class="text-sm font-bold text-primary mb-1">Heavy Traffic Alert: Osogbo South</h5>
+<p class="text-xs text-on-surface-variant leading-relaxed">Major congestion on Gbongan-Osogbo Rd. All drivers advised to use Oke-Fia bypass. Expect 20min delays.</p>
+</div>
+<div class="mt-4 bg-white/90 glass-panel p-4 rounded-2xl shadow-lg border border-white/20">
+<div class="flex items-center gap-2 mb-2">
+<div class="w-6 h-6 bg-secondary-container rounded-md flex items-center justify-center">
+<span class="material-symbols-outlined text-white text-xs">payments</span>
+</div>
+<span class="text-xs font-bold text-primary">JLF LOGISTICS</span>
+<span class="text-[10px] text-on-surface-variant ml-auto">2h ago</span>
+</div>
+<h5 class="text-sm font-bold text-primary mb-1">Weekend Bonus Credited!</h5>
+<p class="text-xs text-on-surface-variant leading-relaxed">Top performing drivers this week have received a ₦5,000 performance bonus. Check wallet.</p>
+</div>
+</div>
+<!-- Home Indicator -->
+<div class="absolute bottom-2 left-1/2 -translate-x-1/2 w-32 h-1 bg-on-primary/40 rounded-full"></div>
+</div>
+</div>
+</div>
+<!-- History Section -->
+<div class="bg-surface-container-lowest rounded-[2rem] overflow-hidden shadow-[12px_0_24px_rgba(26,60,107,0.08)]">
+<div class="px-8 py-6 flex justify-between items-center border-none">
+<div>
+<h3 class="text-headline-sm font-bold text-primary">Broadcast History</h3>
+<p class="text-label-md text-on-surface-variant">Detailed log of past communications</p>
+</div>
+<div class="flex gap-2">
+<button class="bg-surface-container-high text-on-surface-variant p-3 rounded-xl hover:bg-surface-variant transition-colors">
+<span class="material-symbols-outlined">filter_list</span>
+</button>
+<button class="bg-surface-container-high text-on-surface-variant p-3 rounded-xl hover:bg-surface-variant transition-colors">
+<span class="material-symbols-outlined">download</span>
+</button>
+</div>
+</div>
+<div class="overflow-x-auto">
+<table class="w-full">
+<thead>
+<tr class="bg-surface-container-low text-left">
+<th class="px-8 py-4 text-label-md font-bold text-primary">Message Preview</th>
+<th class="px-8 py-4 text-label-md font-bold text-primary">Audience</th>
+<th class="px-8 py-4 text-label-md font-bold text-primary">Sent Date</th>
+<th class="px-8 py-4 text-label-md font-bold text-primary">Reach</th>
+<th class="px-8 py-4 text-label-md font-bold text-primary">Status</th>
+<th class="px-8 py-4 text-label-md font-bold text-primary">Actions</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-surface-container">
+<tr class="hover:bg-surface-container/30 transition-colors">
+<td class="px-8 py-6 max-w-xs">
+<p class="text-body-md font-medium text-primary truncate">Heavy Traffic Alert: Osogbo South bypass needed...</p>
+</td>
+<td class="px-8 py-6">
+<span class="px-3 py-1 bg-primary-fixed text-on-primary-fixed rounded-full text-[10px] font-bold uppercase tracking-wider">All Drivers</span>
+</td>
+<td class="px-8 py-6">
+<p class="text-body-md text-on-surface-variant">Oct 21, 14:02</p>
+</td>
+<td class="px-8 py-6">
+<div class="flex items-center gap-2">
+<div class="w-24 h-2 bg-surface-container-high rounded-full overflow-hidden">
+<div class="bg-secondary-container h-full" style="width: 92%"></div>
+</div>
+<span class="text-label-md font-bold">92%</span>
+</div>
+</td>
+<td class="px-8 py-6">
+<span class="flex items-center gap-1 text-on-tertiary-fixed-variant">
+<span class="material-symbols-outlined text-sm">check_circle</span>
+                                        Delivered
+                                    </span>
+</td>
+<td class="px-8 py-6 text-right">
+<button class="text-on-surface-variant hover:text-primary"><span class="material-symbols-outlined">more_vert</span></button>
+</td>
+</tr>
+<tr class="bg-surface-container-low/20 hover:bg-surface-container/30 transition-colors">
+<td class="px-8 py-6 max-w-xs">
+<p class="text-body-md font-medium text-primary truncate">Weekend Bonus Credited! Top performing drivers...</p>
+</td>
+<td class="px-8 py-6">
+<span class="px-3 py-1 bg-secondary-fixed text-on-secondary-fixed rounded-full text-[10px] font-bold uppercase tracking-wider">Top 50 Drivers</span>
+</td>
+<td class="px-8 py-6">
+<p class="text-body-md text-on-surface-variant">Oct 21, 12:00</p>
+</td>
+<td class="px-8 py-6">
+<div class="flex items-center gap-2">
+<div class="w-24 h-2 bg-surface-container-high rounded-full overflow-hidden">
+<div class="bg-secondary-container h-full" style="width: 100%"></div>
+</div>
+<span class="text-label-md font-bold">100%</span>
+</div>
+</td>
+<td class="px-8 py-6">
+<span class="flex items-center gap-1 text-on-tertiary-fixed-variant">
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">verified</span>
+                                        Successful
+                                    </span>
+</td>
+<td class="px-8 py-6 text-right">
+<button class="text-on-surface-variant hover:text-primary"><span class="material-symbols-outlined">more_vert</span></button>
+</td>
+</tr>
+<tr class="hover:bg-surface-container/30 transition-colors">
+<td class="px-8 py-6 max-w-xs">
+<p class="text-body-md font-medium text-primary truncate">App Update: New tracking features available...</p>
+</td>
+<td class="px-8 py-6">
+<span class="px-3 py-1 bg-surface-variant text-on-surface-variant rounded-full text-[10px] font-bold uppercase tracking-wider">All Users</span>
+</td>
+<td class="px-8 py-6">
+<p class="text-body-md text-on-surface-variant">Oct 20, 09:15</p>
+</td>
+<td class="px-8 py-6">
+<div class="flex items-center gap-2">
+<div class="w-24 h-2 bg-surface-container-high rounded-full overflow-hidden">
+<div class="bg-secondary-container h-full" style="width: 85%"></div>
+</div>
+<span class="text-label-md font-bold">85%</span>
+</div>
+</td>
+<td class="px-8 py-6">
+<span class="flex items-center gap-1 text-on-tertiary-fixed-variant">
+<span class="material-symbols-outlined text-sm">check_circle</span>
+                                        Delivered
+                                    </span>
+</td>
+<td class="px-8 py-6 text-right">
+<button class="text-on-surface-variant hover:text-primary"><span class="material-symbols-outlined">more_vert</span></button>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>
+</main>
+<!-- BottomNavBar Shell (Mobile only) -->
+<nav class="fixed bottom-0 left-0 w-full flex lg:hidden justify-around items-center px-4 py-3 bg-primary-container/90 backdrop-blur-xl z-50 rounded-t-xl shadow-2xl">
+<a class="flex flex-col items-center justify-center text-on-primary-container p-2" href="#">
+<span class="material-symbols-outlined">home</span>
+<span class="text-label-md font-label">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-primary-container p-2" href="#">
+<span class="material-symbols-outlined">package_2</span>
+<span class="text-label-md font-label">Orders</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-secondary-container text-on-secondary-container rounded-xl p-2 scale-90 transition-all" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">notifications</span>
+<span class="text-label-md font-label">Alerts</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-primary-container p-2" href="#">
+<span class="material-symbols-outlined">menu</span>
+<span class="text-label-md font-label">Menu</span>
+</a>
+</nav>
+</body></html>

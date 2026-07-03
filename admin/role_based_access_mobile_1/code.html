@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Urban Pulse Admin Management</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Work+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-dim": "#d9dadb",
+                        "secondary-container": "#fc820c",
+                        "inverse-on-surface": "#f0f1f2",
+                        "tertiary-fixed": "#a3f69c",
+                        "surface-container": "#edeeef",
+                        "on-primary-container": "#89a7dd",
+                        "surface-container-low": "#f3f4f5",
+                        "inverse-surface": "#2e3132",
+                        "on-primary-fixed-variant": "#274776",
+                        "on-secondary-fixed-variant": "#723600",
+                        "background": "#f8f9fa",
+                        "surface-tint": "#405f90",
+                        "on-tertiary-fixed": "#002204",
+                        "primary": "#002651",
+                        "on-primary": "#ffffff",
+                        "surface-container-lowest": "#ffffff",
+                        "on-primary-fixed": "#001b3d",
+                        "surface-container-high": "#e7e8e9",
+                        "primary-container": "#1a3c6b",
+                        "on-tertiary-fixed-variant": "#005312",
+                        "on-surface": "#191c1d",
+                        "tertiary-container": "#00470e",
+                        "secondary": "#964900",
+                        "on-tertiary-container": "#69b966",
+                        "on-surface-variant": "#43474f",
+                        "on-error": "#ffffff",
+                        "surface": "#f8f9fa",
+                        "inverse-primary": "#a9c7ff",
+                        "error-container": "#ffdad6",
+                        "on-tertiary": "#ffffff",
+                        "surface-bright": "#f8f9fa",
+                        "secondary-fixed-dim": "#ffb786",
+                        "on-secondary": "#ffffff",
+                        "surface-variant": "#e1e3e4",
+                        "surface-container-highest": "#e1e3e4",
+                        "tertiary": "#002e06",
+                        "primary-fixed": "#d6e3ff",
+                        "on-error-container": "#93000a",
+                        "error": "#ba1a1a",
+                        "tertiary-fixed-dim": "#88d982",
+                        "primary-fixed-dim": "#a9c7ff",
+                        "outline-variant": "#c4c6d0",
+                        "on-secondary-container": "#5e2c00",
+                        "outline": "#747780",
+                        "on-background": "#191c1d",
+                        "secondary-fixed": "#ffdcc6",
+                        "on-secondary-fixed": "#311300"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Plus Jakarta Sans"],
+                        "display": ["Plus Jakarta Sans"],
+                        "body": ["Work Sans"],
+                        "label": ["Work Sans"]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            vertical-align: middle;
+        }
+        body { font-family: 'Work Sans', sans-serif; }
+        h1, h2, h3 { font-family: 'Plus Jakarta Sans', sans-serif; }
+        .ios-frame {
+            width: 393px;
+            height: 852px;
+            border: 12px solid #2e3132;
+            border-radius: 55px;
+            position: relative;
+            overflow: hidden;
+            background: #f8f9fa;
+            box-shadow: 0 50px 100px -20px rgba(0,0,0,0.25);
+        }
+        .dynamic-island {
+            width: 120px;
+            height: 35px;
+            background: #000;
+            border-radius: 20px;
+            position: absolute;
+            top: 10px;
+            left: 50%;
+            transform: translateX(-50%);
+            z-index: 100;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-slate-200 flex items-center justify-center min-h-screen p-4">
+<!-- iPhone 14 Pro Frame -->
+<div class="ios-frame flex flex-col">
+<div class="dynamic-island"></div>
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 flex justify-between items-center px-6 h-16 bg-[#002651] dark:bg-slate-950 shadow-[0_12px_24px_rgba(26,60,107,0.08)]">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-white">menu</span>
+<h1 class="text-xl font-bold tracking-tight text-white">Urban Pulse</h1>
+</div>
+<div class="w-8 h-8 rounded-full overflow-hidden bg-white/20">
+<img alt="User profile photo" class="w-full h-full object-cover" data-alt="A sharp, professional headshot of a young African tech executive against a minimalist studio background with soft directional lighting. The person is wearing a clean navy blazer, reflecting a sophisticated corporate aesthetic. The overall mood is authoritative and modern, utilizing a high-key lighting setup that matches a premium light-mode UI design." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCewofbP3HY8--mwZ0t-PVWHF4C4WdTFSI4pic2iwIdhAyEwZymkGdpT4lGXovMZV4DMZysTl3JHN75a0nGcbB7F-jRFyTKFW9Ym65ryz3CwiNjlj2fbe0Mj_ZWY9PTGDr1EdMwmtsKP4T6Fm8_JvURPQPPRhZYRbMuIWxwdxKP_XcfJGo9MpwTg_uRjZN5brolHBbHrgUEwFE4eLb75hU_-rDrrjrvQQuQPc5q-5fgwgnqZCU3GyyoPq4rCUFdccJ1Mof9gaDVroj3"/>
+</div>
+</header>
+<!-- Main Content Canvas -->
+<main class="flex-1 overflow-y-auto pt-20 pb-28 px-4 bg-surface-container-low">
+<div class="mb-6">
+<p class="text-secondary font-semibold text-sm tracking-widest mb-1">SECURITY HUB</p>
+<h2 class="text-2xl font-extrabold text-primary">System Admins</h2>
+<div class="mt-4 flex gap-2 overflow-x-auto pb-2 scrollbar-hide">
+<span class="bg-primary text-white px-4 py-1.5 rounded-full text-xs font-bold whitespace-nowrap">All Roles</span>
+<span class="bg-surface-container-high text-on-surface-variant px-4 py-1.5 rounded-full text-xs font-medium whitespace-nowrap">Super Admin</span>
+<span class="bg-surface-container-high text-on-surface-variant px-4 py-1.5 rounded-full text-xs font-medium whitespace-nowrap">Fleet Manager</span>
+</div>
+</div>
+<!-- Bento Card Grid -->
+<div class="grid grid-cols-1 gap-4">
+<!-- Admin Card 1 -->
+<div class="bg-surface-container-lowest p-5 rounded-3xl shadow-[0_12px_24px_rgba(26,60,107,0.08)] group relative overflow-hidden">
+<div class="absolute top-0 right-0 w-24 h-24 bg-primary/5 rounded-bl-full -mr-8 -mt-8 transition-transform group-hover:scale-110"></div>
+<div class="flex items-start justify-between relative z-10">
+<div class="flex gap-4">
+<div class="w-14 h-14 rounded-2xl overflow-hidden border-2 border-primary-container/10">
+<img alt="Admin user" class="w-full h-full object-cover" data-alt="A portrait of a senior system administrator in a contemporary office setting with large windows overlooking a vibrant city in Nigeria. Soft afternoon sunlight highlights the sharp features and professional attire. The atmosphere is calm, tech-focused, and highly organized, maintaining a premium editorial feel with deep navy accents." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA9KGr1dn1LH7zk9gXKF_r17XrajS0xOunsIYp8sXcYti_q3mBj0LZY_jExzmrvKA9IbHhYruJz58pLcTHehZ-YEiHFRWAF6I5T024b8-saV1cr1Hhlf2MOoP1JU7QjeA3EElrKhpE5bhBGqiOIg3Lx6fsxUB-HEhPiqAbrAfUonTph4qKmJ_pCgYAs_nNjMc8pYl53ykqwFWshcWssDQeUKUDshGs5UOUXhAlo8XCxSViBR_8vrYn6BqwEdptXO0GN17eFPmOhmiEL"/>
+</div>
+<div>
+<h3 class="font-bold text-primary text-lg">Olumide Adebayo</h3>
+<p class="text-on-surface-variant text-xs mb-2">olumide.a@urbanpulse.com</p>
+<span class="inline-flex items-center gap-1.5 bg-secondary-fixed text-on-secondary-fixed px-2.5 py-0.5 rounded-lg text-[10px] font-black tracking-wider uppercase">
+                                    SUPER ADMIN
+                                </span>
+</div>
+</div>
+<div class="flex flex-col items-end">
+<span class="flex items-center gap-1 text-tertiary-container text-[11px] font-bold bg-tertiary-fixed/30 px-2 py-0.5 rounded-full">
+<span class="w-1.5 h-1.5 rounded-full bg-on-tertiary-fixed-variant animate-pulse"></span>
+                                ACTIVE
+                            </span>
+<button class="mt-4 text-primary-container">
+<span class="material-symbols-outlined">more_vert</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Admin Card 2 -->
+<div class="bg-surface-container-lowest p-5 rounded-3xl shadow-[0_12px_24px_rgba(26,60,107,0.08)] group relative overflow-hidden">
+<div class="flex items-start justify-between relative z-10">
+<div class="flex gap-4">
+<div class="w-14 h-14 rounded-2xl overflow-hidden border-2 border-primary-container/10">
+<img alt="Admin user" class="w-full h-full object-cover" data-alt="A professional woman with a confident expression, sitting in a bright, modern glass-walled conference room. The lighting is clean and balanced, emphasizing a professional yet accessible persona. The color palette includes sophisticated neutrals and pops of deep navy blue, perfectly aligned with a corporate mobile application interface." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCibK4Kdj8dNt2r2FBd3xaqpHUzzx9kNSR6k5dzi5aymXIc8EkqyfU8ST6blZ2cKxLiVCEBsm3F97-GCRX9OiMnQs_dDnPWai_DmwV1Ag5zM_WHEbz3nEndWJUrY0h-qtLkI_er6M7muTt_ozRMN1x2nbJeXPkucXzX7yqduU2RXl7qKxE7ulE8NyBalAoHUIfDRUTkgL5wxY8IekQXhtwG_UmojLJz3pOa6f9JkWXe7PZCR4n-LcEBXtRcKiSZQoKDSNXAZpyl9hhn"/>
+</div>
+<div>
+<h3 class="font-bold text-primary text-lg">Chidi Okoro</h3>
+<p class="text-on-surface-variant text-xs mb-2">c.okoro@urbanpulse.com</p>
+<span class="inline-flex items-center gap-1.5 bg-primary-fixed text-on-primary-fixed-variant px-2.5 py-0.5 rounded-lg text-[10px] font-black tracking-wider uppercase">
+                                    FLEET MANAGER
+                                </span>
+</div>
+</div>
+<div class="flex flex-col items-end">
+<span class="flex items-center gap-1 text-on-surface-variant text-[11px] font-bold bg-surface-container-high px-2 py-0.5 rounded-full">
+<span class="w-1.5 h-1.5 rounded-full bg-outline"></span>
+                                OFFLINE
+                            </span>
+<button class="mt-4 text-primary-container">
+<span class="material-symbols-outlined">more_vert</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Admin Card 3 (Zebra alternative style) -->
+<div class="bg-surface-container-high/40 p-5 rounded-3xl group relative overflow-hidden">
+<div class="flex items-start justify-between relative z-10">
+<div class="flex gap-4">
+<div class="w-14 h-14 rounded-2xl overflow-hidden border-2 border-primary-container/10">
+<img alt="Admin user" class="w-full h-full object-cover" data-alt="A sharp, wide-angle cinematic shot of a young male professional walking through a high-tech lobby. The environment is sleek with polished stone floors and integrated LED lighting. The image captures a sense of dynamic movement and urban kineticism, using a sophisticated color palette of steel grays and deep blues." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCG_CkkYpNOFSl9ut_p3rk5nWp9cPAhm1ODgNWdvTCfrgQkpQ_z4M_WrZO7TmAC94H0PhrVvxMCHQPW5dH6UYJKo1l_W0WIKV39uiQAJLUC1nxRsXsqSueuK12-cUE21t1bUmt2qZyHr52JvpjS7Bw0SFYPVhh_gL_qVIrL3op6tVsJZAGC3EsL2xQZQyDoXDjnqoAVumREd2JRDeC8nU32kKwwbhUdzk-uGURBPB55zs2PqZUGHOsKutKIvD4ynLsHvpIMvj2oiwSy"/>
+</div>
+<div>
+<h3 class="font-bold text-primary text-lg">Zainab Bello</h3>
+<p class="text-on-surface-variant text-xs mb-2">z.bello@urbanpulse.com</p>
+<span class="inline-flex items-center gap-1.5 bg-primary-fixed text-on-primary-fixed-variant px-2.5 py-0.5 rounded-lg text-[10px] font-black tracking-wider uppercase">
+                                    DISPATCHER
+                                </span>
+</div>
+</div>
+<div class="flex flex-col items-end">
+<span class="flex items-center gap-1 text-tertiary-container text-[11px] font-bold bg-tertiary-fixed/30 px-2 py-0.5 rounded-full">
+<span class="w-1.5 h-1.5 rounded-full bg-on-tertiary-fixed-variant animate-pulse"></span>
+                                ACTIVE
+                            </span>
+<button class="mt-4 text-primary-container">
+<span class="material-symbols-outlined">more_vert</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Detail View Bottom Sheet (Visible Mockup) -->
+<div class="fixed inset-x-0 bottom-0 z-[60] h-[60%] bg-white rounded-t-[3rem] shadow-[0_-20px_50px_rgba(0,0,0,0.15)] flex flex-col transform transition-transform translate-y-[92%] hover:translate-y-[20%] duration-500">
+<div class="w-full flex justify-center py-4">
+<div class="w-12 h-1.5 bg-surface-container-high rounded-full"></div>
+</div>
+<div class="px-8 overflow-y-auto">
+<div class="flex flex-col items-center mb-6">
+<div class="w-24 h-24 rounded-[2rem] overflow-hidden mb-4 border-4 border-surface-container shadow-xl">
+<img alt="Admin detail" class="w-full h-full object-cover" data-alt="Close up detailed portrait of a professional man with sharp features. The lighting is editorial and moody, highlighting skin texture and the crisp fabric of a white shirt. The background is a soft-focus architectural detail of a modern building, utilizing a color scheme of deep navy and bright orange accents." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDrZ1Ykz8UdzBvbhHejyrR2IYY9quAuQwG1fGPAuvw5Q5aRbbXBfQs4K7Lk1LcsLMcsjhgPTd7H94_zgRcGYm6Zsp5VEsH0eaQf6wecolt0C7z5lXJzdi_sXDJStBmYQjlPAg4LixnT2xFBxU8z_5YqVJ9EhfxEykjY-N2heNVnvZlytNya5BMkBvgrfQ1b0aJRphgANbVmPORRKNDhOk-tcw2rFWxy4nRYOY0_0a61hVUhqQREZ7TYje-ClPt3RI200Zuv1Q6JHZg6"/>
+</div>
+<h2 class="text-2xl font-black text-primary">Olumide Adebayo</h2>
+<span class="text-secondary font-bold text-sm">System Architect &amp; Super Admin</span>
+</div>
+<div class="space-y-6 mb-8">
+<div class="flex items-center justify-between p-4 bg-surface-container-low rounded-2xl">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary">mail</span>
+<div>
+<p class="text-[10px] font-bold text-on-surface-variant uppercase">Email Address</p>
+<p class="text-sm font-semibold">olumide.a@urbanpulse.com</p>
+</div>
+</div>
+<span class="material-symbols-outlined text-outline-variant">content_copy</span>
+</div>
+<div class="flex items-center justify-between p-4 bg-surface-container-low rounded-2xl">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary">verified_user</span>
+<div>
+<p class="text-[10px] font-bold text-on-surface-variant uppercase">Access Level</p>
+<p class="text-sm font-semibold">Full Tier 3 Permissions</p>
+</div>
+</div>
+<span class="material-symbols-outlined text-secondary">shield</span>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<button class="bg-surface-container text-primary font-bold py-4 rounded-2xl text-sm flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-lg">edit</span>
+                                Edit
+                            </button>
+<button class="bg-error/10 text-error font-bold py-4 rounded-2xl text-sm flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-lg">block</span>
+                                Suspend
+                            </button>
+</div>
+</div>
+</div>
+</div>
+<!-- Floating Action Button -->
+<button class="fixed bottom-24 right-6 w-16 h-16 bg-secondary-container text-on-secondary-container rounded-3xl shadow-[0_12px_24px_rgba(252,130,12,0.3)] flex items-center justify-center z-[55] active:scale-95 transition-transform">
+<span class="material-symbols-outlined text-3xl font-bold" style="font-variation-settings: 'wght' 700;">add</span>
+</button>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 w-full z-50 flex justify-around items-center px-4 pb-4 pt-2 bg-[#1A3C6B]/90 dark:bg-slate-900/90 backdrop-blur-xl rounded-t-[2rem] shadow-[0_-8px_20px_rgba(0,0,0,0.1)]">
+<a class="flex flex-col items-center justify-center text-white/70 px-5 py-2 hover:text-white transition-all" href="#">
+<span class="material-symbols-outlined">explore</span>
+<span class="text-[11px] font-semibold mt-1">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-white/70 px-5 py-2 hover:text-white transition-all" href="#">
+<span class="material-symbols-outlined">receipt_long</span>
+<span class="text-[11px] font-semibold mt-1">Orders</span>
+</a>
+<a class="flex flex-col items-center justify-center text-white/70 px-5 py-2 hover:text-white transition-all" href="#">
+<span class="material-symbols-outlined">payments</span>
+<span class="text-[11px] font-semibold mt-1">Earnings</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-[#FC820C] text-[#002651] rounded-2xl px-5 py-2 scale-90 duration-200" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">person</span>
+<span class="text-[11px] font-semibold mt-1">Profile</span>
+</a>
+</nav>
+<!-- iOS Indicator -->
+<div class="absolute bottom-1.5 left-1/2 transform -translateX-1/2 w-32 h-1 bg-black/20 rounded-full z-[60]"></div>
+</div>
+</body></html>

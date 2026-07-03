@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Dispatch Center - Urban Pulse</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Work+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-background": "#191c1d",
+                        "outline-variant": "#c4c6d0",
+                        "inverse-primary": "#a9c7ff",
+                        "on-surface-variant": "#43474f",
+                        "tertiary": "#002e06",
+                        "inverse-surface": "#2e3132",
+                        "secondary-fixed-dim": "#ffb786",
+                        "on-error": "#ffffff",
+                        "surface-variant": "#e1e3e4",
+                        "secondary-container": "#fc820c",
+                        "surface-tint": "#405f90",
+                        "tertiary-fixed-dim": "#88d982",
+                        "primary-container": "#1a3c6b",
+                        "on-tertiary-fixed": "#002204",
+                        "on-secondary": "#ffffff",
+                        "primary-fixed": "#d6e3ff",
+                        "tertiary-fixed": "#a3f69c",
+                        "on-error-container": "#93000a",
+                        "secondary-fixed": "#ffdcc6",
+                        "inverse-on-surface": "#f0f1f2",
+                        "surface-bright": "#f8f9fa",
+                        "on-primary-fixed": "#001b3d",
+                        "on-primary-container": "#89a7dd",
+                        "primary": "#002651",
+                        "error": "#ba1a1a",
+                        "on-tertiary-container": "#69b966",
+                        "error-container": "#ffdad6",
+                        "surface": "#f8f9fa",
+                        "on-tertiary": "#ffffff",
+                        "tertiary-container": "#00470e",
+                        "surface-container-high": "#e7e8e9",
+                        "on-secondary-fixed": "#311300",
+                        "on-primary-fixed-variant": "#274776",
+                        "on-primary": "#ffffff",
+                        "surface-container-highest": "#e1e3e4",
+                        "on-secondary-container": "#5e2c00",
+                        "primary-fixed-dim": "#a9c7ff",
+                        "surface-dim": "#d9dadb",
+                        "surface-container-low": "#f3f4f5",
+                        "background": "#f8f9fa",
+                        "surface-container-lowest": "#ffffff",
+                        "on-tertiary-fixed-variant": "#005312",
+                        "on-surface": "#191c1d",
+                        "outline": "#747780",
+                        "on-secondary-fixed-variant": "#723600",
+                        "surface-container": "#edeeef",
+                        "secondary": "#964900"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Plus Jakarta Sans"],
+                        "display": ["Plus Jakarta Sans"],
+                        "body": ["Work Sans"],
+                        "label": ["Work Sans"]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body { font-family: 'Work Sans', sans-serif; }
+        h1, h2, h3 { font-family: 'Plus Jakarta Sans', sans-serif; }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .map-gradient-overlay {
+            background: linear-gradient(to bottom, rgba(0,38,81,0.4) 0%, rgba(248,249,250,0) 25%, rgba(248,249,250,0) 70%, rgba(248,249,250,1) 95%);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background overflow-hidden">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 flex justify-between items-center px-6 h-16 bg-[#002651] dark:bg-slate-950 shadow-[0_12px_24px_rgba(26,60,107,0.08)]">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-white">menu</span>
+<h1 class="text-xl font-bold tracking-tight text-white">Urban Pulse</h1>
+</div>
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded-full overflow-hidden border-2 border-[#FC820C]">
+<img alt="User profile photo" data-alt="A professional studio portrait of a confident West African man in his 30s. He is wearing a modern charcoal suit with a crisp white shirt. The background is a soft, out-of-focus office setting with warm ambient lighting. The overall mood is authoritative and clean, fitting a premium administrative interface." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCAMdXJAfTPOgrapjGCQtWbEAFFMFmPawFasiI7znMsa5y149tgkwIG-0VemQDBKrn4nqJYn5cjFPemBk2_Bo1kyt2EAH85t2UUlJrv1ZOFOdTCzIz500xbrtmtHaI9GFdFNs80MFOSbehe9WAaOKPakhYfQ9RBJfSztuxeOKKEG0Ik7zAsY_Z-RQFbD_03U8NAPRdTOuV7-AXj03xA0TFPmbRWY45yKapXNRh6Aa09psvXZSGJb7dOhBT3SNhMoQj72VKDCmGCkljQ"/>
+</div>
+</div>
+</header>
+<!-- Main Map Canvas -->
+<main class="relative w-full h-screen pt-16 pb-24">
+<!-- Interactive Map Section -->
+<div class="absolute inset-0 z-0">
+<img class="w-full h-full object-cover grayscale brightness-75" data-alt="A detailed aerial satellite map view of an urban metropolitan area with complex road networks and clusters of buildings. The aesthetic is tech-focused with high contrast, desaturated colors, and a slight blue tint. Glowing lines represent traffic flow and connectivity, symbolizing the digital pulse of the city infrastructure." data-location="Osogbo" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD8dMSnb3JCx-SpjzG_eVOmWhaLwBM6HfYsS6vvT6_-A4rQG3TUh8JgcHbRyN1WdZZ8uMhQT7hpT9dTAsho9flvG_O989ZbuDwy-lTDkJtMs1yhFCL1_IpW_cDnyhlgy4YumaPVmoQ2mq-UJWfGfVij1tQdnj06ceEtwX4jOu7g00TRGxr5c_5v2-GZ2PYK4c_UrB9kmlNmXI1s38BUfJJQzdcfoOhVqrktrK7WWtPog-g9zXj5h4sD2R9sCy6AHH-wtg9HECtcUpPN"/>
+<div class="absolute inset-0 map-gradient-overlay pointer-events-none"></div>
+<!-- Map Pins Overlay -->
+<div class="absolute inset-0 p-8">
+<!-- Driver Pin 1 -->
+<div class="absolute top-1/4 left-1/3 flex flex-col items-center group">
+<div class="bg-primary p-1 rounded-full shadow-lg border-2 border-white scale-110">
+<span class="material-symbols-outlined text-white text-[18px]">directions_bike</span>
+</div>
+<div class="mt-2 bg-primary text-white text-[10px] font-bold px-2 py-0.5 rounded-full shadow-sm">ACTIVE</div>
+</div>
+<!-- Driver Pin 2 (Nearby Selection) -->
+<div class="absolute top-1/2 left-2/3 flex flex-col items-center animate-pulse">
+<div class="bg-secondary-container p-1 rounded-full shadow-lg border-2 border-white scale-125">
+<span class="material-symbols-outlined text-on-secondary-container text-[20px]" style="font-variation-settings: 'FILL' 1;">directions_bike</span>
+</div>
+<div class="mt-2 bg-secondary-container text-on-secondary-container text-[10px] font-bold px-2 py-0.5 rounded-full shadow-sm">4 MIN</div>
+</div>
+<!-- Order Pin -->
+<div class="absolute bottom-1/3 left-1/2 flex flex-col items-center">
+<div class="bg-white p-1 rounded-full shadow-xl border-2 border-error">
+<span class="material-symbols-outlined text-error text-[20px]">shopping_bag</span>
+</div>
+<div class="mt-2 bg-error text-white text-[10px] font-bold px-2 py-0.5 rounded-full shadow-sm">NEW ORDER</div>
+</div>
+</div>
+</div>
+<!-- Floating Action Overlay -->
+<div class="absolute top-20 right-6 z-10 flex flex-col gap-3">
+<button class="w-12 h-12 bg-white rounded-full shadow-lg flex items-center justify-center text-primary-container">
+<span class="material-symbols-outlined">my_location</span>
+</button>
+<button class="w-12 h-12 bg-white rounded-full shadow-lg flex items-center justify-center text-primary-container">
+<span class="material-symbols-outlined">layers</span>
+</button>
+</div>
+<!-- Auto-Assign Floating Button -->
+<div class="absolute top-20 left-6 z-10">
+<button class="bg-secondary-container text-on-secondary-container px-6 py-3 rounded-full shadow-xl flex items-center gap-2 font-bold text-sm tracking-wide active:scale-95 transition-transform">
+<span class="material-symbols-outlined text-[20px]">bolt</span>
+                Auto-Assign
+            </button>
+</div>
+<!-- Bottom Sheet (Orders List) -->
+<div class="absolute bottom-20 inset-x-0 z-20 transition-all duration-300 transform translate-y-0">
+<div class="bg-white rounded-t-[2.5rem] shadow-[0_-12px_40px_rgba(0,38,81,0.15)] pb-12 pt-4 px-6 max-h-[618px] overflow-y-auto">
+<!-- Drag Handle -->
+<div class="w-12 h-1.5 bg-surface-container-high rounded-full mx-auto mb-6"></div>
+<div class="flex justify-between items-end mb-6">
+<div>
+<h2 class="text-2xl font-extrabold text-primary tracking-tight">Unassigned Orders</h2>
+<p class="text-on-surface-variant text-sm font-medium">12 tasks requiring dispatch</p>
+</div>
+<span class="text-secondary-container material-symbols-outlined scale-125">filter_list</span>
+</div>
+<!-- Orders Carousel/List -->
+<div class="space-y-4">
+<!-- Order Item: Selected -->
+<div class="bg-primary-container p-5 rounded-[1.5rem] shadow-lg flex items-center gap-4 border-2 border-secondary-container">
+<div class="w-14 h-14 bg-white/10 rounded-2xl flex items-center justify-center">
+<span class="material-symbols-outlined text-secondary-container text-3xl">package_2</span>
+</div>
+<div class="flex-1">
+<div class="flex justify-between items-start">
+<h3 class="text-white font-bold text-lg">#ORD-4921</h3>
+<span class="bg-secondary-container text-on-secondary-container text-[10px] font-black px-2 py-0.5 rounded-md">PRIORITY</span>
+</div>
+<p class="text-on-primary-container text-sm">Oja-Oba Market → Ataoja Estate</p>
+<div class="flex items-center gap-3 mt-2">
+<span class="text-secondary-container font-bold text-sm">₦4,200</span>
+<span class="text-white/50 text-xs">• 2.4km</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-white">chevron_right</span>
+</div>
+<!-- Order Item: Standard -->
+<div class="bg-surface-container-lowest p-5 rounded-[1.5rem] shadow-sm flex items-center gap-4">
+<div class="w-14 h-14 bg-surface-container-high rounded-2xl flex items-center justify-center">
+<span class="material-symbols-outlined text-primary text-3xl">fastfood</span>
+</div>
+<div class="flex-1">
+<h3 class="text-primary font-bold text-lg">#ORD-5012</h3>
+<p class="text-on-surface-variant text-sm">Bolaji Street → Osogbo High School</p>
+<div class="flex items-center gap-3 mt-2">
+<span class="text-primary font-bold text-sm">₦2,800</span>
+<span class="text-on-surface-variant text-xs">• 1.1km</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-outline">chevron_right</span>
+</div>
+<!-- Order Item: Zebra Stripe -->
+<div class="bg-surface-container-low p-5 rounded-[1.5rem] shadow-sm flex items-center gap-4">
+<div class="w-14 h-14 bg-surface-container-high rounded-2xl flex items-center justify-center">
+<span class="material-symbols-outlined text-primary text-3xl">medication</span>
+</div>
+<div class="flex-1">
+<h3 class="text-primary font-bold text-lg">#ORD-5034</h3>
+<p class="text-on-surface-variant text-sm">General Hospital → Gbodofon Area</p>
+<div class="flex items-center gap-3 mt-2">
+<span class="text-primary font-bold text-sm">₦3,500</span>
+<span class="text-on-surface-variant text-xs">• 3.8km</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-outline">chevron_right</span>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 w-full z-50 flex justify-around items-center px-4 pb-4 pt-2 bg-[#1A3C6B]/90 dark:bg-slate-900/90 backdrop-blur-xl rounded-t-[2rem] shadow-[0_-8px_20px_rgba(0,0,0,0.1)]">
+<a class="flex flex-col items-center justify-center text-white/70 px-5 py-2 hover:text-white transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="explore">explore</span>
+<span class="text-[11px] font-semibold">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-[#FC820C] text-[#002651] rounded-2xl px-5 py-2 scale-90 duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="receipt_long">receipt_long</span>
+<span class="text-[11px] font-semibold">Orders</span>
+</a>
+<a class="flex flex-col items-center justify-center text-white/70 px-5 py-2 hover:text-white transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="payments">payments</span>
+<span class="text-[11px] font-semibold">Earnings</span>
+</a>
+<a class="flex flex-col items-center justify-center text-white/70 px-5 py-2 hover:text-white transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+<span class="text-[11px] font-semibold">Profile</span>
+</a>
+</nav>
+<!-- Map Stylings & Helper script to inject Material Symbols -->
+<script>
+        document.querySelectorAll('[data-icon]').forEach(el => {
+            const iconName = el.getAttribute('data-icon');
+            const iconSpan = document.createElement('span');
+            iconSpan.className = 'material-symbols-outlined';
+            iconSpan.textContent = iconName;
+            
+            if (el.getAttribute('data-weight') === 'fill') {
+                iconSpan.style.fontVariationSettings = "'FILL' 1";
+            }
+            
+            // If the element is already an icon placeholder, replace its content
+            if (el.tagName === 'SPAN' && el.classList.contains('material-symbols-outlined')) {
+                el.textContent = iconName;
+            }
+        });
+    </script>
+</body></html>

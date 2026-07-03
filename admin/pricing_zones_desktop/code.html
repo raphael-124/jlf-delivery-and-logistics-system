@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Pricing Zones | JLF Logistics Admin</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Work+Sans:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        body { font-family: 'Work Sans', sans-serif; }
+        h1, h2, h3, h4 { font-family: 'Plus Jakarta Sans', sans-serif; }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+        .glass-panel { backdrop-filter: blur(20px); background: rgba(26, 60, 107, 0.9); }
+        .custom-scrollbar::-webkit-scrollbar { width: 6px; }
+        .custom-scrollbar::-webkit-scrollbar-track { background: transparent; }
+        .custom-scrollbar::-webkit-scrollbar-thumb { background: #e7e8e9; border-radius: 10px; }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "surface-dim": "#d9dadb",
+                      "secondary-container": "#fc820c",
+                      "inverse-on-surface": "#f0f1f2",
+                      "tertiary-fixed": "#a3f69c",
+                      "surface-container": "#edeeef",
+                      "on-primary-container": "#89a7dd",
+                      "surface-container-low": "#f3f4f5",
+                      "inverse-surface": "#2e3132",
+                      "on-primary-fixed-variant": "#274776",
+                      "on-secondary-fixed-variant": "#723600",
+                      "background": "#f8f9fa",
+                      "surface-tint": "#405f90",
+                      "on-tertiary-fixed": "#002204",
+                      "primary": "#002651",
+                      "on-primary": "#ffffff",
+                      "surface-container-lowest": "#ffffff",
+                      "on-primary-fixed": "#001b3d",
+                      "surface-container-high": "#e7e8e9",
+                      "primary-container": "#1a3c6b",
+                      "on-tertiary-fixed-variant": "#005312",
+                      "on-surface": "#191c1d",
+                      "tertiary-container": "#00470e",
+                      "secondary": "#964900",
+                      "on-tertiary-container": "#69b966",
+                      "on-surface-variant": "#43474f",
+                      "on-error": "#ffffff",
+                      "surface": "#f8f9fa",
+                      "inverse-primary": "#a9c7ff",
+                      "error-container": "#ffdad6",
+                      "on-tertiary": "#ffffff",
+                      "surface-bright": "#f8f9fa",
+                      "secondary-fixed-dim": "#ffb786",
+                      "on-secondary": "#ffffff",
+                      "surface-variant": "#e1e3e4",
+                      "surface-container-highest": "#e1e3e4",
+                      "tertiary": "#002e06",
+                      "primary-fixed": "#d6e3ff",
+                      "on-error-container": "#93000a",
+                      "error": "#ba1a1a",
+                      "tertiary-fixed-dim": "#88d982",
+                      "primary-fixed-dim": "#a9c7ff",
+                      "outline-variant": "#c4c6d0",
+                      "on-secondary-container": "#5e2c00",
+                      "outline": "#747780",
+                      "on-background": "#191c1d",
+                      "secondary-fixed": "#ffdcc6",
+                      "on-secondary-fixed": "#311300"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "fontFamily": {
+                      "headline": ["Plus Jakarta Sans"],
+                      "display": ["Plus Jakarta Sans"],
+                      "body": ["Work Sans"],
+                      "label": ["Work Sans"]
+              }
+            },
+          },
+        }
+    </script>
+</head>
+<body class="bg-background text-on-background antialiased custom-scrollbar">
+<!-- SideNavBar -->
+<aside class="fixed left-0 top-0 h-screen w-64 hidden lg:flex flex-col bg-primary-container shadow-[12px_0_24px_rgba(26,60,107,0.08)] py-6 z-50">
+<div class="px-6 mb-10">
+<h1 class="text-2xl font-headline font-bold text-on-primary">JLF Delivery</h1>
+<p class="text-on-primary-container text-label-md opacity-80">Osogbo Logistics Hub</p>
+</div>
+<nav class="flex-1 space-y-2">
+<a class="flex items-center gap-3 text-on-primary-container hover:text-white px-4 py-3 mx-2 hover:bg-primary/50 transition-colors duration-200" href="#">
+<span class="material-symbols-outlined">dashboard</span>
+<span class="font-label text-label-md">Dashboard</span>
+</a>
+<a class="flex items-center gap-3 text-on-primary-container hover:text-white px-4 py-3 mx-2 hover:bg-primary/50 transition-colors duration-200" href="#">
+<span class="material-symbols-outlined">local_shipping</span>
+<span class="font-label text-label-md">Shipments</span>
+</a>
+<a class="flex items-center gap-3 text-on-primary-container hover:text-white px-4 py-3 mx-2 hover:bg-primary/50 transition-colors duration-200" href="#">
+<span class="material-symbols-outlined">garage</span>
+<span class="font-label text-label-md">Fleet</span>
+</a>
+<a class="flex items-center gap-3 text-on-primary-container hover:text-white px-4 py-3 mx-2 hover:bg-primary/50 transition-colors duration-200" href="#">
+<span class="material-symbols-outlined">person_pin_circle</span>
+<span class="font-label text-label-md">Drivers</span>
+</a>
+<a class="flex items-center gap-3 bg-secondary-container text-on-secondary-container rounded-xl px-4 py-3 mx-2 scale-95 transition-transform duration-150 shadow-lg" href="#">
+<span class="material-symbols-outlined">payments</span>
+<span class="font-label text-label-md font-bold">Finances</span>
+</a>
+<a class="flex items-center gap-3 text-on-primary-container hover:text-white px-4 py-3 mx-2 hover:bg-primary/50 transition-colors duration-200" href="#">
+<span class="material-symbols-outlined">settings</span>
+<span class="font-label text-label-md">Settings</span>
+</a>
+</nav>
+<div class="px-4 mt-auto space-y-2">
+<button class="w-full py-4 bg-error text-on-error rounded-xl font-bold flex items-center justify-center gap-2 shadow-lg mb-6">
+<span class="material-symbols-outlined">emergency_share</span>
+                Emergency SOS
+            </button>
+<a class="flex items-center gap-3 text-on-primary-container hover:text-white px-4 py-2 transition-colors duration-200" href="#">
+<span class="material-symbols-outlined">contact_support</span>
+<span class="text-label-md">Support</span>
+</a>
+<a class="flex items-center gap-3 text-on-primary-container hover:text-white px-4 py-2 transition-colors duration-200" href="#">
+<span class="material-symbols-outlined">logout</span>
+<span class="text-label-md">Logout</span>
+</a>
+</div>
+</aside>
+<!-- Main Canvas -->
+<main class="lg:pl-64 min-h-screen">
+<!-- TopNavBar -->
+<header class="sticky top-0 z-40 bg-surface-container-low flex justify-between items-center w-full px-8 py-4">
+<div class="flex items-center gap-4">
+<h2 class="text-xl font-headline font-black text-primary">JLF Logistics Admin</h2>
+<div class="h-6 w-px bg-outline-variant opacity-20"></div>
+<nav class="hidden md:flex gap-6">
+<a class="text-secondary font-bold text-label-md" href="#">Pricing Zones</a>
+<a class="text-on-surface-variant hover:text-secondary transition-colors text-label-md" href="#">Payouts</a>
+<a class="text-on-surface-variant hover:text-secondary transition-colors text-label-md" href="#">Tax Records</a>
+</nav>
+</div>
+<div class="flex items-center gap-6">
+<div class="relative hidden sm:block">
+<input class="bg-surface-container-high border-none rounded-full pl-10 pr-4 py-2 text-sm focus:ring-2 ring-primary w-64 transition-all" placeholder="Search parameters..." type="text"/>
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-on-surface-variant text-lg">search</span>
+</div>
+<div class="flex items-center gap-3">
+<button class="material-symbols-outlined text-on-surface-variant hover:text-primary transition-colors">notifications</button>
+<button class="material-symbols-outlined text-on-surface-variant hover:text-primary transition-colors">help_outline</button>
+<div class="w-10 h-10 rounded-full overflow-hidden border-2 border-secondary-container">
+<img alt="Admin Profile" data-alt="A professional headshot of a mature African man in a tailored navy blue suit against a soft-focus corporate background. The lighting is warm and authoritative, reflecting a high-end managerial persona. The image has a clean, editorial aesthetic with sharp focus and professional color grading in line with a premium logistics brand." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAQP5mE2yliPAQtAx0nsZlVS4ZX37Ecqy7DS62e0ZcRPjqIfAAzTGLgMFkPyOh9h18PG5W9aBGXkEqFOgbuN3SUUv24FN0ZYm85CULQHM0b65BhhAGUed3pSbvkL1FpwwX2P20u8xCS2W-eJxe3ZdjEG5KyvMh_GDml4qirYBxUTPi-TW1sE5QubfMY8_zj_UP1oouUQ8oRR7neeBG5P8VWEvYX3jJ-7VBpvfBCXHyL3fkHmZdiSlzZaj4t_0oPGZTSF8jKtZAl8KE1"/>
+</div>
+</div>
+</div>
+</header>
+<!-- Content Body -->
+<div class="p-8 max-w-7xl mx-auto space-y-8">
+<!-- Page Header & Zone Selector -->
+<section class="flex flex-col md:flex-row md:items-end justify-between gap-6">
+<div class="space-y-1">
+<p class="text-secondary font-bold tracking-widest text-label-md uppercase">Financial Configuration</p>
+<h3 class="text-headline-md font-bold text-primary">Dynamic Pricing Zones</h3>
+</div>
+<div class="flex gap-2 bg-surface-container-high p-1.5 rounded-2xl">
+<button class="bg-surface-container-lowest text-primary font-bold px-6 py-2.5 rounded-xl shadow-sm text-sm">Osogbo Central</button>
+<button class="text-on-surface-variant hover:bg-surface-container-low px-6 py-2.5 rounded-xl text-sm transition-all">Ede Outskirts</button>
+<button class="text-on-surface-variant hover:bg-surface-container-low px-6 py-2.5 rounded-xl text-sm transition-all">Ilesa Terminal</button>
+<button class="flex items-center justify-center p-2.5 bg-primary text-on-primary rounded-xl hover:opacity-90 transition-all">
+<span class="material-symbols-outlined text-sm">add</span>
+</button>
+</div>
+</section>
+<!-- Main Layout Grid -->
+<div class="grid grid-cols-1 xl:grid-cols-12 gap-8 items-start">
+<!-- Left Column: Table & Surge Inputs (Bento Style) -->
+<div class="xl:col-span-8 space-y-8">
+<!-- Pricing Table -->
+<div class="bg-surface-container-lowest rounded-3xl overflow-hidden shadow-[12px_12px_24px_rgba(26,60,107,0.04)]">
+<div class="px-8 py-6 flex justify-between items-center border-b border-surface-container">
+<h4 class="font-headline font-bold text-primary flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary">distance</span>
+                                Vehicle Rate Matrix
+                            </h4>
+<span class="bg-secondary-container/10 text-on-secondary-container px-3 py-1 rounded-full text-xs font-bold uppercase">Zone: Osogbo Central</span>
+</div>
+<div class="overflow-x-auto">
+<table class="w-full text-left border-collapse">
+<thead class="bg-surface-container-low">
+<tr>
+<th class="px-8 py-4 font-bold text-label-md text-on-surface-variant uppercase tracking-wider">Vehicle Type</th>
+<th class="px-8 py-4 font-bold text-label-md text-on-surface-variant uppercase tracking-wider">Base Fare</th>
+<th class="px-8 py-4 font-bold text-label-md text-on-surface-variant uppercase tracking-wider">Per KM</th>
+<th class="px-8 py-4 font-bold text-label-md text-on-surface-variant uppercase tracking-wider">Wait/Min</th>
+<th class="px-8 py-4"></th>
+</tr>
+</thead>
+<tbody class="divide-y divide-surface-container">
+<tr class="hover:bg-surface-container-low transition-colors group">
+<td class="px-8 py-6">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 bg-primary/5 rounded-xl flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">electric_moped</span>
+</div>
+<span class="font-bold text-primary">Express Bike</span>
+</div>
+</td>
+<td class="px-8 py-6">
+<div class="flex items-center gap-1 font-headline font-semibold text-primary">
+<span class="text-lg">₦</span>
+<input class="w-20 bg-transparent border-none p-0 focus:ring-0 text-lg" type="number" value="450"/>
+</div>
+</td>
+<td class="px-8 py-6">
+<div class="flex items-center gap-1 font-headline text-on-surface-variant">
+<span>₦</span>
+<input class="w-20 bg-transparent border-none p-0 focus:ring-0" type="number" value="120"/>
+</div>
+</td>
+<td class="px-8 py-6">
+<div class="flex items-center gap-1 font-headline text-on-surface-variant">
+<span>₦</span>
+<input class="w-20 bg-transparent border-none p-0 focus:ring-0" type="number" value="15"/>
+</div>
+</td>
+<td class="px-8 py-6 text-right">
+<button class="opacity-0 group-hover:opacity-100 material-symbols-outlined text-outline hover:text-primary transition-all">edit</button>
+</td>
+</tr>
+<tr class="bg-surface-container-low transition-colors group">
+<td class="px-8 py-6">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 bg-primary/5 rounded-xl flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">local_shipping</span>
+</div>
+<span class="font-bold text-primary">Standard Van</span>
+</div>
+</td>
+<td class="px-8 py-6">
+<div class="flex items-center gap-1 font-headline font-semibold text-primary">
+<span class="text-lg">₦</span>
+<input class="w-20 bg-transparent border-none p-0 focus:ring-0 text-lg" type="number" value="1200"/>
+</div>
+</td>
+<td class="px-8 py-6">
+<div class="flex items-center gap-1 font-headline text-on-surface-variant">
+<span>₦</span>
+<input class="w-20 bg-transparent border-none p-0 focus:ring-0" type="number" value="280"/>
+</div>
+</td>
+<td class="px-8 py-6">
+<div class="flex items-center gap-1 font-headline text-on-surface-variant">
+<span>₦</span>
+<input class="w-20 bg-transparent border-none p-0 focus:ring-0" type="number" value="35"/>
+</div>
+</td>
+<td class="px-8 py-6 text-right">
+<button class="opacity-100 material-symbols-outlined text-secondary font-bold">check_circle</button>
+</td>
+</tr>
+<tr class="hover:bg-surface-container-low transition-colors group">
+<td class="px-8 py-6">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 bg-primary/5 rounded-xl flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">box</span>
+</div>
+<span class="font-bold text-primary">Heavy Truck</span>
+</div>
+</td>
+<td class="px-8 py-6">
+<div class="flex items-center gap-1 font-headline font-semibold text-primary">
+<span class="text-lg">₦</span>
+<input class="w-20 bg-transparent border-none p-0 focus:ring-0 text-lg" type="number" value="4500"/>
+</div>
+</td>
+<td class="px-8 py-6">
+<div class="flex items-center gap-1 font-headline text-on-surface-variant">
+<span>₦</span>
+<input class="w-20 bg-transparent border-none p-0 focus:ring-0" type="number" value="850"/>
+</div>
+</td>
+<td class="px-8 py-6">
+<div class="flex items-center gap-1 font-headline text-on-surface-variant">
+<span>₦</span>
+<input class="w-20 bg-transparent border-none p-0 focus:ring-0" type="number" value="120"/>
+</div>
+</td>
+<td class="px-8 py-6 text-right">
+<button class="opacity-0 group-hover:opacity-100 material-symbols-outlined text-outline hover:text-primary transition-all">edit</button>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<!-- Surge Logic Inputs -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+<div class="bg-surface-container-lowest p-8 rounded-3xl space-y-6 shadow-[12px_12px_24px_rgba(26,60,107,0.04)]">
+<h4 class="font-bold text-primary flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary">trending_up</span>
+                                Demand-Based Surge
+                            </h4>
+<div class="space-y-4">
+<div class="space-y-2">
+<label class="text-label-md text-on-surface-variant font-medium">Activation Threshold (Requests/min)</label>
+<input class="w-full h-2 bg-surface-container rounded-lg appearance-none cursor-pointer accent-secondary-container" type="range"/>
+<div class="flex justify-between text-xs font-bold text-primary">
+<span>10 Req</span>
+<span>50 Req</span>
+</div>
+</div>
+<div class="space-y-2 pt-4">
+<label class="text-label-md text-on-surface-variant font-medium">Surge Multiplier</label>
+<div class="flex items-center gap-4">
+<input class="w-full border-none bg-surface-container-low rounded-xl px-4 py-3 font-bold text-primary focus:ring-2 ring-primary" type="text" value="1.5x"/>
+<div class="w-px h-8 bg-outline-variant opacity-20"></div>
+<span class="text-xs text-secondary font-bold whitespace-nowrap">MAX CAP: 2.5x</span>
+</div>
+</div>
+</div>
+</div>
+<div class="bg-surface-container-lowest p-8 rounded-3xl space-y-6 shadow-[12px_12px_24px_rgba(26,60,107,0.04)] border-2 border-primary/5">
+<h4 class="font-bold text-primary flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary">schedule</span>
+                                Time-Window Logic
+                            </h4>
+<div class="space-y-4">
+<div class="flex items-center justify-between p-4 bg-surface-container-low rounded-2xl">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary">nights_stay</span>
+<span class="font-medium text-sm">Late Night (22:00 - 04:00)</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="text-xs font-bold text-on-surface-variant">+₦200</span>
+<label class="relative inline-flex items-center cursor-pointer">
+<input checked="" class="sr-only peer" type="checkbox"/>
+<div class="w-9 h-5 bg-surface-dim peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-4 after:w-4 after:transition-all peer-checked:bg-secondary-container"></div>
+</label>
+</div>
+</div>
+<div class="flex items-center justify-between p-4 bg-surface-container-low rounded-2xl">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary">wb_sunny</span>
+<span class="font-medium text-sm">Rush Hour (07:00 - 09:00)</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="text-xs font-bold text-on-surface-variant">1.2x</span>
+<label class="relative inline-flex items-center cursor-pointer">
+<input class="sr-only peer" type="checkbox"/>
+<div class="w-9 h-5 bg-surface-dim peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-4 after:w-4 after:transition-all peer-checked:bg-secondary-container"></div>
+</label>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Right Column: Live Preview & Map -->
+<aside class="xl:col-span-4 space-y-8 sticky top-24">
+<!-- Calculator Card -->
+<div class="bg-primary-container text-on-primary rounded-3xl p-8 shadow-2xl relative overflow-hidden">
+<!-- Decorative glow -->
+<div class="absolute -top-12 -right-12 w-48 h-48 bg-secondary-container opacity-20 blur-3xl rounded-full"></div>
+<div class="relative z-10 space-y-8">
+<div class="flex justify-between items-start">
+<div>
+<h4 class="text-on-primary-container font-bold text-label-md uppercase tracking-wider">Live Fare Preview</h4>
+<p class="text-2xl font-headline font-black mt-2">Simulation Mode</p>
+</div>
+<div class="bg-surface-container-lowest/10 p-2 rounded-xl backdrop-blur-md">
+<span class="material-symbols-outlined">calculate</span>
+</div>
+</div>
+<div class="space-y-4">
+<div class="flex justify-between text-sm opacity-70">
+<span>Distance (12.4 km)</span>
+<span>₦1,488.00</span>
+</div>
+<div class="flex justify-between text-sm opacity-70">
+<span>Base Fare (Standard Van)</span>
+<span>₦1,200.00</span>
+</div>
+<div class="flex justify-between text-sm text-secondary-container font-bold">
+<span class="flex items-center gap-1">
+<span class="material-symbols-outlined text-sm">bolt</span>
+                                        Surge Active (1.5x)
+                                    </span>
+<span>+₦1,344.00</span>
+</div>
+<div class="h-px bg-on-primary/10"></div>
+<div class="flex justify-between items-end pt-2">
+<span class="font-bold text-lg">Total Fare</span>
+<span class="text-4xl font-headline font-black text-secondary-container">₦4,032</span>
+</div>
+</div>
+<button class="w-full bg-secondary-container text-on-secondary-container font-black py-4 rounded-2xl hover:scale-[1.02] transition-transform shadow-xl">
+                                PUBLISH NEW RATES
+                            </button>
+</div>
+</div>
+<!-- Zone Visualizer -->
+<div class="bg-surface-container-lowest rounded-3xl overflow-hidden shadow-[12px_12px_24px_rgba(26,60,107,0.04)] h-64 relative group">
+<img alt="Pricing Zone Map" class="w-full h-full object-cover grayscale brightness-50 group-hover:grayscale-0 group-hover:brightness-100 transition-all duration-700" data-alt="A stylized digital map of a bustling West African metropolitan area like Osogbo, featuring vibrant orange heat-maps overlaying major transportation arteries. The map uses a sophisticated deep navy and slate grey color palette, with glowing nodes representing logistics hubs. The aesthetic is modern, tech-driven, and high-contrast, suggesting advanced real-time data tracking." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCJWS8BZ4C3UeU2SWcky-67bZIL9aT1YL31Uw3EdvaBvssMsRhG68EVIZPh577KYPrH0adVD60cqZQ_NsD6pPyQ2kfdA0bndMqwEcc8LNUvdqaYMPRU75Yt3QEuyId6_waSCQtqlrNnjogjQFkRbUJgg9R1cP9w7R8Qzs7FYDTlro5E_Ij1WNEuADZrEIxw3L2OoED0PDmXaQPngzKDSbZ6IodukPrZ1-c8drpWV2gfKTdV-7KiWZvF_8JFE9symw_9nf4Mp-n9K2dw"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary-container/80 to-transparent p-6 flex flex-col justify-end">
+<p class="text-white font-bold flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary-container" style="font-variation-settings: 'FILL' 1;">location_on</span>
+                                Osogbo Central Boundaries
+                            </p>
+<p class="text-on-primary-container text-xs">Active Polygon: 14.2 sq km</p>
+</div>
+<div class="absolute top-4 right-4 bg-white/10 backdrop-blur-md px-3 py-1.5 rounded-full border border-white/20">
+<span class="text-[10px] text-white font-black uppercase tracking-tighter">Live Traffic</span>
+</div>
+</div>
+</aside>
+</div>
+</div>
+</main>
+<!-- BottomNavBar (Mobile Only) -->
+<nav class="fixed bottom-0 left-0 w-full flex justify-around items-center px-4 py-3 bg-primary-container/90 backdrop-blur-xl lg:hidden z-50 rounded-t-xl shadow-2xl">
+<button class="flex flex-col items-center justify-center text-on-primary-container p-2 hover:bg-primary transition-all">
+<span class="material-symbols-outlined">home</span>
+<span class="text-label-md font-label">Home</span>
+</button>
+<button class="flex flex-col items-center justify-center text-on-primary-container p-2 hover:bg-primary transition-all">
+<span class="material-symbols-outlined">package_2</span>
+<span class="text-label-md font-label">Orders</span>
+</button>
+<button class="flex flex-col items-center justify-center bg-secondary-container text-on-secondary-container rounded-xl p-2 scale-90 transition-all">
+<span class="material-symbols-outlined">map</span>
+<span class="text-label-md font-label">Map</span>
+</button>
+<button class="flex flex-col items-center justify-center text-on-primary-container p-2 hover:bg-primary transition-all">
+<span class="material-symbols-outlined">menu</span>
+<span class="text-label-md font-label">Menu</span>
+</button>
+</nav>
+</body></html>

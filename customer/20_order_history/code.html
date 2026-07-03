@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>JLF Delivery - Order History</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&amp;family=Work+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-dim": "#d9dadb",
+                        "surface-container-highest": "#e1e3e4",
+                        "primary-container": "#1a3c6b",
+                        "outline": "#747780",
+                        "on-surface-variant": "#43474f",
+                        "on-primary": "#ffffff",
+                        "on-tertiary-fixed": "#002204",
+                        "secondary-fixed": "#ffdcc6",
+                        "surface-bright": "#f8f9fa",
+                        "on-secondary-fixed": "#311300",
+                        "secondary-container": "#fc820c",
+                        "inverse-primary": "#a9c7ff",
+                        "on-primary-fixed": "#001b3d",
+                        "surface-container-high": "#e7e8e9",
+                        "surface-tint": "#405f90",
+                        "surface-variant": "#e1e3e4",
+                        "on-error-container": "#93000a",
+                        "background": "#f8f9fa",
+                        "tertiary-fixed": "#a3f69c",
+                        "on-secondary-container": "#5e2c00",
+                        "inverse-on-surface": "#f0f1f2",
+                        "tertiary-container": "#00470e",
+                        "on-primary-fixed-variant": "#274776",
+                        "surface": "#f8f9fa",
+                        "secondary": "#964900",
+                        "on-tertiary-container": "#69b966",
+                        "tertiary": "#002e06",
+                        "error": "#ba1a1a",
+                        "on-background": "#191c1d",
+                        "secondary-fixed-dim": "#ffb786",
+                        "on-error": "#ffffff",
+                        "surface-container-low": "#f3f4f5",
+                        "surface-container": "#edeeef",
+                        "on-tertiary-fixed-variant": "#005312",
+                        "error-container": "#ffdad6",
+                        "outline-variant": "#c4c6d0",
+                        "tertiary-fixed-dim": "#88d982",
+                        "primary-fixed": "#d6e3ff",
+                        "on-surface": "#191c1d",
+                        "inverse-surface": "#2e3132",
+                        "on-tertiary": "#ffffff",
+                        "primary-fixed-dim": "#a9c7ff",
+                        "primary": "#002651",
+                        "on-secondary-fixed-variant": "#723600",
+                        "on-secondary": "#ffffff",
+                        "on-primary-container": "#89a7dd",
+                        "surface-container-lowest": "#ffffff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Plus Jakarta Sans"],
+                        "display": ["Plus Jakarta Sans"],
+                        "body": ["Work Sans"],
+                        "label": ["Work Sans"]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body { font-family: 'Work Sans', sans-serif; }
+        h1, h2, h3 { font-family: 'Plus Jakarta Sans', sans-serif; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background min-h-screen pb-24">
+<!-- TopAppBar -->
+<header class="w-full top-0 sticky bg-primary-container dark:bg-primary flex justify-between items-center px-4 h-16 z-50">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full overflow-hidden bg-surface-container-high border-2 border-on-primary/20">
+<img alt="Profile" data-alt="A professional and friendly portrait of a young West African man wearing a modern, minimalist polo shirt. The lighting is soft and cinematic, highlighting clear skin and a confident smile against a blurred architectural background in Osogbo. The style is premium editorial photography with a color palette that subtly echoes deep navy and clean whites." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDY-QKMrK160X9-Pww1Wr5ag5eDHQmuwROuQ8U-H9gc20TnerGgVCQ2kF_NBFvEFGArivNg_FA41PafGjrwEXryZy0WPP2GoJVkpJV7SPhjXTVK0-WJcSkQXpFeViL7H8KLKIwzJlV8yvdbtjjO6oQR89ENlqqDtBf9eN3Kpx5brEYnozWY4R7a1ot4VVdbBNA7nGphyq_MzXWq6e8gogWCQKAVusBgMZUIgjYoS6hT7JV1OuBZxtPOcT4lz-S531Sz29wKITonIP3V"/>
+</div>
+<span class="font-headline font-bold text-xl text-on-primary">JLF Delivery</span>
+</div>
+<button class="text-on-primary hover:opacity-80 transition-opacity active:scale-95 transition-transform">
+<span class="material-symbols-outlined" data-icon="notifications">notifications</span>
+</button>
+</header>
+<main class="max-w-2xl mx-auto px-4 pt-8">
+<!-- Page Headline -->
+<h1 class="font-display font-extrabold text-3xl text-primary tracking-tight mb-8">Order History</h1>
+<!-- Filter Tabs -->
+<nav class="flex space-x-2 overflow-x-auto pb-4 mb-6 no-scrollbar">
+<button class="px-6 py-2.5 rounded-full bg-primary text-on-primary font-semibold text-sm whitespace-nowrap active:scale-95 transition-all">
+                All
+            </button>
+<button class="px-6 py-2.5 rounded-full bg-surface-container-high text-on-surface-variant font-medium text-sm whitespace-nowrap hover:bg-surface-container-highest transition-colors">
+                Active
+            </button>
+<button class="px-6 py-2.5 rounded-full bg-surface-container-high text-on-surface-variant font-medium text-sm whitespace-nowrap hover:bg-surface-container-highest transition-colors">
+                Completed
+            </button>
+<button class="px-6 py-2.5 rounded-full bg-surface-container-high text-on-surface-variant font-medium text-sm whitespace-nowrap hover:bg-surface-container-highest transition-colors">
+                Cancelled
+            </button>
+</nav>
+<!-- Order List -->
+<div class="space-y-6">
+<!-- Active Order Card -->
+<div class="bg-surface-container-lowest p-5 rounded-xl shadow-[0_12px_24px_rgba(26,60,107,0.08)] relative overflow-hidden">
+<div class="absolute top-0 right-0 h-1 w-24 bg-secondary-container"></div>
+<div class="flex justify-between items-start mb-4">
+<div class="flex gap-4">
+<div class="w-14 h-14 rounded-xl bg-surface-container flex items-center justify-center overflow-hidden">
+<img alt="Store Logo" data-alt="Close up of a gourmet jollof rice dish with grilled chicken, presented on a modern ceramic plate. The lighting is warm and natural, suggesting a high-end restaurant in Lagos. The image is cropped asymmetrically to emphasize movement and culinary artistry, fitting a premium urban delivery app aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAdpLeBhumaarI313_8a9jRtqWtDYXfOUDaNQRnJDsnAfIK4-StMHs0x5G1EGn5R08u8iiNVoZcaS400RYEGm7kyUdS7i9NdqEID2gGt3vfUuMwNgUZt2fogOOkgLhXBISMzWo7ANnsrXsgGOSNe8OtymkZYg8vysVOzSRdWT9KYThoVDr0NtY_C0o_y48I4JmilcIjBeP85XXy2zu0nI9ZzBtorlw2FOyDV_JJxUUyfwYFgAxy9hukoiSDmxQ-7L_KAaBgkYBmYtUk"/>
+</div>
+<div>
+<h3 class="font-headline font-bold text-lg text-primary">Iyan Palace Gourmet</h3>
+<p class="text-sm text-outline font-medium">May 24, 2024 • 14:30</p>
+</div>
+</div>
+<span class="px-3 py-1 bg-secondary-container/10 text-on-secondary-container text-xs font-bold rounded-full uppercase tracking-wider">
+                        In Progress
+                    </span>
+</div>
+<div class="flex items-center justify-between pt-4 border-t border-outline-variant/20">
+<div class="text-primary font-bold text-lg">₦12,500.00</div>
+<button class="font-bold text-primary hover:opacity-80 transition-opacity flex items-center gap-1">
+                        Track Order <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</button>
+</div>
+</div>
+<!-- Completed Order Card -->
+<div class="bg-surface-container-lowest p-5 rounded-xl shadow-[0_4px_12px_rgba(26,60,107,0.04)]">
+<div class="flex justify-between items-start mb-4">
+<div class="flex gap-4">
+<div class="w-14 h-14 rounded-xl bg-surface-container flex items-center justify-center overflow-hidden">
+<img alt="Store Logo" data-alt="A stack of artisanal burgers with melting cheese and fresh greens, shot in a high-contrast style with moody, dramatic lighting. The focus is sharp on the textures of the brioche bun. The background is a sophisticated dark neutral tone, maintaining the deep navy and white brand identity of a premium service." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAGEy-olZOFK4-3M7yj3J1Lnemdzxt_0gV7j5JfuDL3PRJalOoaIEZFQk7zrgi1802oeopuPnItuhbbUEqzE2ov-tEJVNrM1gy44dV8ow919iBiPv8PBysSy1_UYaK7qTfJJ9XwdGq1vTzm7mThU0kU4JEO7Awx7cLAXYAq59IcSa6w2a1vctn44jNVG84_uDVl44GQnAhqiZK_qnhGICE6VgyO3ZO_dp9zxiaZPRbEErvrYbciLuVM7rUr8LfkpSKJFFU5PBY0CKns"/>
+</div>
+<div>
+<h3 class="font-headline font-bold text-lg text-primary">Burger Republic</h3>
+<p class="text-sm text-outline font-medium">May 22, 2024 • 19:15</p>
+</div>
+</div>
+<span class="px-3 py-1 bg-tertiary-fixed text-on-tertiary-fixed-variant text-xs font-bold rounded-full uppercase tracking-wider">
+                        Delivered
+                    </span>
+</div>
+<div class="flex items-center justify-between pt-4 border-t border-outline-variant/20">
+<div class="text-primary font-bold text-lg">₦8,450.00</div>
+<div class="flex gap-4">
+<button class="font-bold text-primary hover:opacity-80 transition-opacity active:scale-95">Details</button>
+<button class="font-bold text-secondary hover:opacity-80 transition-opacity active:scale-95">Re-order</button>
+</div>
+</div>
+</div>
+<!-- Another Completed Order Card (Zebra striping concept using tonal shift) -->
+<div class="bg-surface-container-low p-5 rounded-xl">
+<div class="flex justify-between items-start mb-4">
+<div class="flex gap-4">
+<div class="w-14 h-14 rounded-xl bg-surface-container-lowest flex items-center justify-center overflow-hidden">
+<img alt="Store Logo" data-alt="A minimalist overhead view of high-quality grocery items like organic avocados, citrus fruits, and fresh baked bread in a reusable mesh bag. The aesthetic is clean, bright, and airy, utilizing a high-key light mode style. The colors are natural but vibrant, framed in a sophisticated, modern layout." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB6_r5PNdqXeoR0s5iUut1vTR51FwIfhnJ-k7j8ext7rHlmgldfgU99XoCHfIPTRkxwyN40cCoDEOhckrgubPHWjen-4b_SVMm9L8pWILUh3E9_K8B-rKJNvcC-ax78H72M0s_oJGVzmowQMnuGUbFMjtw-nO73JqlzfRl9Omr9q9uwwy1deIrJrvHUMs9KMJHjmFaO2WtnMzaqN4NBI4xKSHQdbmXejfRDtstwYNozVFGL9QTCRzFl4h53PlHG9-6U_MAJNYaKKzGC"/>
+</div>
+<div>
+<h3 class="font-headline font-bold text-lg text-primary">Fresh Mart Express</h3>
+<p class="text-sm text-outline font-medium">May 18, 2024 • 09:45</p>
+</div>
+</div>
+<span class="px-3 py-1 bg-tertiary-fixed text-on-tertiary-fixed-variant text-xs font-bold rounded-full uppercase tracking-wider">
+                        Delivered
+                    </span>
+</div>
+<div class="flex items-center justify-between pt-4 border-t border-outline-variant/20">
+<div class="text-primary font-bold text-lg">₦22,100.00</div>
+<div class="flex gap-4">
+<button class="font-bold text-primary hover:opacity-80 transition-opacity active:scale-95">Details</button>
+<button class="font-bold text-secondary hover:opacity-80 transition-opacity active:scale-95">Re-order</button>
+</div>
+</div>
+</div>
+<!-- Cancelled Order Card -->
+<div class="bg-surface-container-lowest p-5 rounded-xl shadow-[0_4px_12px_rgba(26,60,107,0.04)] opacity-75">
+<div class="flex justify-between items-start mb-4">
+<div class="flex gap-4">
+<div class="w-14 h-14 rounded-xl bg-surface-container flex items-center justify-center overflow-hidden grayscale">
+<img alt="Store Logo" data-alt="A stylish presentation of assorted colorful donuts and pastries on a minimalist marble surface. The lighting is soft and diffuse, creating a high-end lifestyle feel. The image is slightly desaturated to fit a cancelled state UI, but maintains the premium geometric framing and sophisticated aesthetic of the app." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDs6yKEdhbcXAiFAr2k8CpiO5gI5AOh7DUl0q21tv56vQXtjfW3EpKJRwnln1kRCxKJxOKXW44m11LzWBAJ4qb362oE54MTvkoxGNV3UAimyow2CZ__JX0IT6zvJm6F4yza7jOMMjDmW51k40A04CDemgMW7L1S4NRW3qcxYstUTDQZ2opDpRK4irFamIiuTsFK2hIVnlYb-hDyaWWbGN6NhqklqwyipuMzCFaQ7bh14xgmfH-QvHrPdYJh42Etrcc04dvkcCFgpN3K"/>
+</div>
+<div>
+<h3 class="font-headline font-bold text-lg text-primary">Sweet Sensation</h3>
+<p class="text-sm text-outline font-medium">May 15, 2024 • 16:20</p>
+</div>
+</div>
+<span class="px-3 py-1 bg-error-container text-on-error-container text-xs font-bold rounded-full uppercase tracking-wider">
+                        Cancelled
+                    </span>
+</div>
+<div class="flex items-center justify-between pt-4 border-t border-outline-variant/20">
+<div class="text-primary font-bold text-lg">₦4,200.00</div>
+<button class="font-bold text-secondary hover:opacity-80 transition-opacity active:scale-95">Re-order</button>
+</div>
+</div>
+</div>
+<!-- Empty State - Hidden by default, included for completeness -->
+<div class="hidden flex flex-col items-center justify-center py-20 text-center px-8">
+<div class="w-48 h-48 mb-8 relative">
+<div class="absolute inset-0 bg-primary/5 rounded-full blur-3xl"></div>
+<span class="material-symbols-outlined text-[120px] text-primary/20 relative z-10">receipt_long</span>
+</div>
+<h2 class="font-headline font-extrabold text-2xl text-primary mb-2">No orders yet</h2>
+<p class="text-on-surface-variant font-medium mb-8">When you place orders, they will appear here for you to track and manage.</p>
+<button class="bg-secondary-container text-on-secondary-container h-14 px-10 rounded-xl font-bold text-lg shadow-lg active:scale-95 transition-transform">
+                Start Ordering
+            </button>
+</div>
+</main>
+<!-- NavigationDrawer (Off-screen / Logic placeholder) -->
+<div class="fixed inset-y-0 left-0 z-[60] flex flex-col p-6 h-full w-80 rounded-r-xl bg-surface shadow-xl -translate-x-full transition-transform duration-300" id="drawer">
+<div class="mb-8 flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-primary-container border-2 border-primary overflow-hidden">
+<img alt="driver profile" data-alt="A friendly and professional portrait of a delivery partner in a clean, modern uniform. He is smiling warmly against a bright, sun-drenched outdoor background in Osogbo. The style is crisp and authentic, reflecting trust and premium service through high-quality photography and natural lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAqwAUh7RtFOEb2Dxj28f8cHyPH_r-LDBBp8W9veEy6P97zyOYRuHDWRq0-D2qDHtnvllIfj2vwM1N139aGL4JJ3H-IfBnD6o5N08MsiVuPZFuFBN_l5KrJmhNXiFQqHJBqkR38ewAf4BlP1LsKGlQ8ZaEekHadHh0kViEUmFWiMACXbxTKjbh6FpssARLeD83vxI7hNGchvxGF_bjasR0zK9QEbWTDj2eSbAypXxu0Q4GuRlFfQIj-l7M2Rn0on8pvNFwzX5QXH9UI"/>
+</div>
+<div>
+<h4 class="font-headline font-black text-primary">Osun Rider</h4>
+<div class="flex items-center gap-2">
+<span class="text-sm text-on-surface-variant font-medium">Verified Partner</span>
+<span class="text-xs font-bold text-secondary">4.9 ★</span>
+</div>
+</div>
+</div>
+<nav class="space-y-1">
+<a class="flex items-center gap-4 p-3 text-on-surface-variant hover:bg-surface-container-high transition-colors font-body text-body-lg" href="#">
+<span class="material-symbols-outlined">sell</span> Promotions
+            </a>
+<a class="flex items-center gap-4 p-3 bg-secondary-container/10 text-secondary font-bold rounded-lg font-body text-body-lg" href="#">
+<span class="material-symbols-outlined">history</span> History
+            </a>
+<a class="flex items-center gap-4 p-3 text-on-surface-variant hover:bg-surface-container-high transition-colors font-body text-body-lg" href="#">
+<span class="material-symbols-outlined">payments</span> Payment
+            </a>
+<a class="flex items-center gap-4 p-3 text-on-surface-variant hover:bg-surface-container-high transition-colors font-body text-body-lg" href="#">
+<span class="material-symbols-outlined">support_agent</span> Support
+            </a>
+<a class="flex items-center gap-4 p-3 text-on-surface-variant hover:bg-surface-container-high transition-colors font-body text-body-lg" href="#">
+<span class="material-symbols-outlined">shield</span> Safety
+            </a>
+</nav>
+</div>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 w-full flex justify-around items-center px-6 py-3 pb-safe bg-primary-container/90 dark:bg-primary/95 z-50 backdrop-blur-md shadow-[0_-12px_24px_rgba(26,60,107,0.08)]">
+<a class="flex flex-col items-center justify-center text-on-primary-fixed-variant hover:text-secondary-container transition-colors active:scale-90 transition-all duration-200" href="#">
+<span class="material-symbols-outlined">home</span>
+<span class="font-label text-xs mt-1">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-secondary-container text-on-secondary-container rounded-xl px-4 py-1.5 active:scale-90 transition-all duration-200" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">package_2</span>
+<span class="font-label text-xs mt-1 font-bold">Orders</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-primary-fixed-variant hover:text-secondary-container transition-colors active:scale-90 transition-all duration-200" href="#">
+<span class="material-symbols-outlined">person</span>
+<span class="font-label text-xs mt-1">Profile</span>
+</a>
+</nav>
+</body></html>

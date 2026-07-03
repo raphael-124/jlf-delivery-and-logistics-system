@@ -1,0 +1,306 @@
+@import "tailwindcss";
+
+@theme {
+  --color-surface-dim: #d9dadb;
+  --color-surface-container-highest: #e1e3e4;
+  --color-primary-container: #1a3c6b;
+  --color-outline: #747780;
+  --color-on-surface-variant: #43474f;
+  --color-on-primary: #ffffff;
+  --color-on-tertiary-fixed: #002204;
+  --color-secondary-fixed: #ffdcc6;
+  --color-surface-bright: #f8f9fa;
+  --color-on-secondary-fixed: #311300;
+  --color-secondary-container: #fc820c;
+  --color-inverse-primary: #a9c7ff;
+  --color-on-primary-fixed: #001b3d;
+  --color-surface-container-high: #e7e8e9;
+  --color-surface-tint: #405f90;
+  --color-surface-variant: #e1e3e4;
+  --color-on-error-container: #93000a;
+  --color-background: transparent;
+  --color-tertiary-fixed: #a3f69c;
+  --color-on-secondary-container: #5e2c00;
+  --color-inverse-on-surface: #f0f1f2;
+  --color-tertiary-container: #00470e;
+  --color-on-primary-fixed-variant: #274776;
+  --color-surface: #f8f9fa;
+  --color-secondary: #964900;
+  --color-on-tertiary-container: #69b966;
+  --color-tertiary: #002e06;
+  --color-error: #ba1a1a;
+  --color-on-background: #191c1d;
+  --color-secondary-fixed-dim: #ffb786;
+  --color-on-error: #ffffff;
+  --color-surface-container-low: #f3f4f5;
+  --color-surface-container: #edeeef;
+  --color-on-tertiary-fixed-variant: #005312;
+  --color-error-container: #ffdad6;
+  --color-outline-variant: #c4c6d0;
+  --color-tertiary-fixed-dim: #88d982;
+  --color-primary-fixed: #d6e3ff;
+  --color-on-surface: #191c1d;
+  --color-inverse-surface: #2e3132;
+  --color-on-tertiary: #ffffff;
+  --color-primary-fixed-dim: #a9c7ff;
+  --color-primary: #002651;
+  --color-on-secondary-fixed-variant: #723600;
+  --color-on-secondary: #ffffff;
+  --color-on-primary-container: #89a7dd;
+  --color-surface-container-lowest: #ffffff;
+
+  --radius-DEFAULT: 0.25rem;
+  --radius-lg: 0.5rem;
+  --radius-xl: 0.75rem;
+  --radius-full: 9999px;
+
+  --font-headline: "Plus Jakarta Sans", sans-serif;
+  --font-display: "Plus Jakarta Sans", sans-serif;
+  --font-body: "Work Sans", sans-serif;
+  --font-label: "Work Sans", sans-serif;
+}
+
+/* ======================================================
+   DARK MODE OVERRIDES — applied when .dark is on <html>
+   ====================================================== */
+.dark {
+  --color-background: transparent;
+  --color-surface: #111827;
+  --color-surface-bright: #1f2937;
+  --color-surface-dim: #0b1120;
+  --color-surface-container-lowest: #0d1117;
+  --color-surface-container-low: #161d2a;
+  --color-surface-container: #1a2236;
+  --color-surface-container-high: #202a3f;
+  --color-surface-container-highest: #263048;
+  --color-surface-variant: #2a3650;
+  --color-on-surface: #e2e8f0;
+  --color-on-surface-variant: #94a3b8;
+  --color-on-background: #e2e8f0;
+  --color-primary: #89a7dd;
+  --color-on-primary: #001b3d;
+  --color-primary-container: #1e3d6f;
+  --color-on-primary-container: #a9c7ff;
+  --color-secondary-container: #fc820c;
+  --color-on-secondary-container: #fff3e8;
+  --color-outline: #4a5568;
+  --color-outline-variant: #2d3748;
+  --color-inverse-surface: #e2e8f0;
+  --color-inverse-on-surface: #1a2236;
+  --color-error: #f87171;
+  --color-on-error: #450a0a;
+  --color-error-container: #7f1d1d;
+  --color-on-error-container: #fca5a5;
+}
+
+@layer base {
+  html, body, #root {
+    min-height: 100%;
+    background: linear-gradient(135deg, #eef2f9 0%, #f8f9fa 55%, #fdf3eb 100%);
+    background-attachment: fixed;
+    transition: background 0.4s ease;
+  }
+  html.dark, html.dark body, html.dark #root {
+    background: linear-gradient(135deg, #0b1120 0%, #111827 55%, #0d1f0f 100%);
+    background-attachment: fixed;
+  }
+  body {
+    @apply text-on-surface font-body antialiased;
+    transition: color 0.3s ease, background-color 0.3s ease;
+  }
+  * {
+    transition-property: background-color, border-color, color, fill, stroke;
+    transition-timing-function: ease;
+    transition-duration: 200ms;
+  }
+}
+
+/* ======================================================
+   BACKGROUND ANIMATION KEYFRAMES
+   ====================================================== */
+
+/* Slow morphing blob drift */
+@keyframes blob1 {
+  0%   { transform: translate(0, 0) scale(1); }
+  33%  { transform: translate(60px, 40px) scale(1.12); }
+  66%  { transform: translate(-30px, 80px) scale(0.92); }
+  100% { transform: translate(0, 0) scale(1); }
+}
+@keyframes blob2 {
+  0%   { transform: translate(0, 0) scale(1); }
+  33%  { transform: translate(-50px, -60px) scale(1.08); }
+  66%  { transform: translate(40px, 30px) scale(0.94); }
+  100% { transform: translate(0, 0) scale(1); }
+}
+@keyframes blob3 {
+  0%   { transform: translate(0, 0) scale(1); }
+  50%  { transform: translate(70px, -50px) scale(1.1); }
+  100% { transform: translate(0, 0) scale(1); }
+}
+@keyframes blob4 {
+  0%   { transform: translate(0, 0) scale(1); }
+  40%  { transform: translate(-40px, 60px) scale(1.15); }
+  80%  { transform: translate(30px, -30px) scale(0.9); }
+  100% { transform: translate(0, 0) scale(1); }
+}
+
+/* Float animations for icons */
+@keyframes floatSlow {
+  0%   { transform: translateY(0px) rotate(0deg); }
+  50%  { transform: translateY(-22px) rotate(4deg); }
+  100% { transform: translateY(0px) rotate(0deg); }
+}
+@keyframes floatMedium {
+  0%   { transform: translateY(0px) rotate(0deg); }
+  50%  { transform: translateY(-16px) rotate(-5deg); }
+  100% { transform: translateY(0px) rotate(0deg); }
+}
+@keyframes floatSlower {
+  0%   { transform: translateY(0px) rotate(0deg); }
+  50%  { transform: translateY(-28px) rotate(6deg); }
+  100% { transform: translateY(0px) rotate(0deg); }
+}
+@keyframes floatFast {
+  0%   { transform: translateY(0px) rotate(0deg); }
+  50%  { transform: translateY(-12px) rotate(-3deg); }
+  100% { transform: translateY(0px) rotate(0deg); }
+}
+
+/* SVG route line dash animations */
+@keyframes dashFlow {
+  to { stroke-dashoffset: -300; }
+}
+@keyframes dashFlowReverse {
+  to { stroke-dashoffset: 300; }
+}
+
+/* Pulsing glow orbs */
+@keyframes pulseOrb {
+  0%, 100% { transform: scale(1); opacity: 0.20; }
+  50%       { transform: scale(1.8); opacity: 0.05; }
+}
+@keyframes pulseOrbDelay {
+  0%, 100% { transform: scale(1); opacity: 0.18; }
+  50%       { transform: scale(2.2); opacity: 0.04; }
+}
+
+/* ======================================================
+   ANIMATION UTILITY CLASSES
+   ====================================================== */
+.animate-blob-1 {
+  animation: blob1 28s infinite ease-in-out;
+}
+.animate-blob-2 {
+  animation: blob2 22s infinite ease-in-out;
+}
+.animate-blob-3 {
+  animation: blob3 34s infinite ease-in-out;
+}
+.animate-blob-4 {
+  animation: blob4 18s infinite ease-in-out;
+}
+.animate-float-slow {
+  animation: floatSlow 8s infinite ease-in-out;
+}
+.animate-float-medium {
+  animation: floatMedium 6s infinite ease-in-out;
+}
+.animate-float-slower {
+  animation: floatSlower 11s infinite ease-in-out;
+}
+.animate-float-fast {
+  animation: floatFast 4.5s infinite ease-in-out;
+}
+.animate-dash-flow {
+  animation: dashFlow 28s infinite linear;
+}
+.animate-dash-flow-reverse {
+  animation: dashFlowReverse 22s infinite linear;
+}
+.animate-pulse-orb {
+  animation: pulseOrb 5s infinite ease-in-out;
+}
+.animate-pulse-orb-delay {
+  animation: pulseOrbDelay 7s infinite ease-in-out 2s;
+}
+
+/* ======================================================
+   SCROLLBAR UTILITIES
+   ====================================================== */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* ======================================================
+   TOAST ANIMATIONS
+   ====================================================== */
+@keyframes toastIn {
+  from { opacity: 0; transform: translateY(-16px) scale(0.95); }
+  to   { opacity: 1; transform: translateY(0)     scale(1);    }
+}
+@keyframes toastOut {
+  from { opacity: 1; transform: translateY(0)      scale(1);    }
+  to   { opacity: 0; transform: translateY(-10px) scale(0.97); }
+}
+.animate-toast-in {
+  animation: toastIn 0.3s cubic-bezier(0.34, 1.56, 0.64, 1) both;
+}
+.animate-toast-out {
+  animation: toastOut 0.3s ease-in both;
+}
+
+/* ======================================================
+   SKELETON SHIMMER
+   ====================================================== */
+@keyframes shimmer {
+  0%   { background-position: -400px 0; }
+  100% { background-position:  400px 0; }
+}
+.skeleton {
+  background: linear-gradient(
+    90deg,
+    var(--color-surface-container-high) 25%,
+    var(--color-surface-container-highest) 50%,
+    var(--color-surface-container-high) 75%
+  );
+  background-size: 800px 100%;
+  animation: shimmer 1.6s infinite ease-in-out;
+  border-radius: 0.5rem;
+}
+
+/* ======================================================
+   BOTTOM NAV SAFE AREA
+   ====================================================== */
+.safe-area-bottom {
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+/* Push main screen content above bottom nav */
+.has-bottom-nav {
+  padding-bottom: 68px;
+}
+
+/* ======================================================
+   ADDITIONAL PREMIUM INTERACTIVE ANIMATIONS
+   ====================================================== */
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(12px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+.animate-fade-in-up {
+  animation: fadeInUp 0.4s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+.hover-lift {
+  transition: transform 0.25s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.25s ease;
+}
+.hover-lift:hover {
+  transform: translateY(-4px) scale(1.01);
+  box-shadow: 0 16px 32px rgba(26,60,107,0.08);
+}
+.active-press:active {
+  transform: translateY(0) scale(0.98);
+}

@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Urban Pulse | Admin Accounts Management</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Work+Sans:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-dim": "#d9dadb",
+                        "secondary-container": "#fc820c",
+                        "inverse-on-surface": "#f0f1f2",
+                        "tertiary-fixed": "#a3f69c",
+                        "surface-container": "#edeeef",
+                        "on-primary-container": "#89a7dd",
+                        "surface-container-low": "#f3f4f5",
+                        "inverse-surface": "#2e3132",
+                        "on-primary-fixed-variant": "#274776",
+                        "on-secondary-fixed-variant": "#723600",
+                        "background": "#f8f9fa",
+                        "surface-tint": "#405f90",
+                        "on-tertiary-fixed": "#002204",
+                        "primary": "#002651",
+                        "on-primary": "#ffffff",
+                        "surface-container-lowest": "#ffffff",
+                        "on-primary-fixed": "#001b3d",
+                        "surface-container-high": "#e7e8e9",
+                        "primary-container": "#1a3c6b",
+                        "on-tertiary-fixed-variant": "#005312",
+                        "on-surface": "#191c1d",
+                        "tertiary-container": "#00470e",
+                        "secondary": "#964900",
+                        "on-tertiary-container": "#69b966",
+                        "on-surface-variant": "#43474f",
+                        "on-error": "#ffffff",
+                        "surface": "#f8f9fa",
+                        "inverse-primary": "#a9c7ff",
+                        "error-container": "#ffdad6",
+                        "on-tertiary": "#ffffff",
+                        "surface-bright": "#f8f9fa",
+                        "secondary-fixed-dim": "#ffb786",
+                        "on-secondary": "#ffffff",
+                        "surface-variant": "#e1e3e4",
+                        "surface-container-highest": "#e1e3e4",
+                        "tertiary": "#002e06",
+                        "primary-fixed": "#d6e3ff",
+                        "on-error-container": "#93000a",
+                        "error": "#ba1a1a",
+                        "tertiary-fixed-dim": "#88d982",
+                        "primary-fixed-dim": "#a9c7ff",
+                        "outline-variant": "#c4c6d0",
+                        "on-secondary-container": "#5e2c00",
+                        "outline": "#747780",
+                        "on-background": "#191c1d",
+                        "secondary-fixed": "#ffdcc6",
+                        "on-secondary-fixed": "#311300"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Plus Jakarta Sans"],
+                        "display": ["Plus Jakarta Sans"],
+                        "body": ["Work Sans"],
+                        "label": ["Work Sans"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body { font-family: 'Work Sans', sans-serif; }
+        h1, h2, h3, h4 { font-family: 'Plus Jakarta Sans', sans-serif; }
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+    </style>
+</head>
+<body class="bg-background text-on-background min-h-screen flex overflow-hidden">
+<!-- NavigationDrawer Shell -->
+<aside class="hidden md:flex flex-col h-screen w-80 bg-surface-container-lowest dark:bg-slate-900 shadow-2xl z-40 relative">
+<div class="flex flex-col h-full py-8">
+<div class="px-8 mb-10">
+<span class="text-2xl font-black text-[#002651] dark:text-white">Urban Pulse</span>
+</div>
+<!-- Profile Header -->
+<div class="px-8 flex items-center gap-4 mb-10">
+<div class="w-12 h-12 rounded-full overflow-hidden bg-primary-container">
+<img alt="Admin user avatar" class="w-full h-full object-cover" data-alt="A professional headshot of a mature Nigerian male executive with a confident and kind expression, wearing a crisp white dress shirt. He is set against a softly blurred urban office background with warm afternoon sunlight filtering through the windows, creating a premium and trustworthy professional atmosphere." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA0UaG2OXseFJYrzC_31zxyEtUrJ83e2yC-ULVCY_NQRgv-JxTUgnmSjqV6OeUNAmZi96582cyI9MvUV40d3KG4aHW9DQAJ0QDb6-m-zKZPViUCPdPAcZmhFrKsyG4V1q0QbJWSQR2fzXqVS0HJbzcZnqxYW7g1VvaaT79bC7ikVE2vT661P00MKH5ujHo8kSWRAdU15oMbLVFtspsfXJOjvXUgIWYMWDCJ-BDiQDDSEmYk7-cyGaENtnaBCaasuC107-pj08Roq90r"/>
+</div>
+<div>
+<h3 class="font-headline font-bold text-primary dark:text-white leading-tight">System Admin</h3>
+<p class="font-body text-xs text-on-surface-variant">Osun Central Hub</p>
+</div>
+</div>
+<nav class="flex-1 px-4 space-y-1">
+<!-- Navigation Items -->
+<a class="flex items-center gap-4 px-4 py-3 text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800 rounded-xl transition-transform hover:translate-x-1" href="#">
+<span class="material-symbols-outlined">dashboard</span>
+<span class="font-body font-medium">Dashboard</span>
+</a>
+<a class="flex items-center gap-4 px-4 py-3 text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800 rounded-xl transition-transform hover:translate-x-1" href="#">
+<span class="material-symbols-outlined">person</span>
+<span class="font-body font-medium">Riders</span>
+</a>
+<a class="flex items-center gap-4 px-4 py-3 text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800 rounded-xl transition-transform hover:translate-x-1" href="#">
+<span class="material-symbols-outlined">directions_bike</span>
+<span class="font-body font-medium">Drivers</span>
+</a>
+<!-- Active Item: Approvals (as mapped to management context) -->
+<a class="flex items-center gap-4 px-4 py-3 bg-[#002651] text-white rounded-xl mx-2 my-1 opacity-80" href="#">
+<span class="material-symbols-outlined">verified_user</span>
+<span class="font-body font-medium">Approvals</span>
+</a>
+<a class="flex items-center gap-4 px-4 py-3 text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800 rounded-xl transition-transform hover:translate-x-1" href="#">
+<span class="material-symbols-outlined">payments</span>
+<span class="font-body font-medium">Pricing</span>
+</a>
+<a class="flex items-center gap-4 px-4 py-3 text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800 rounded-xl transition-transform hover:translate-x-1" href="#">
+<span class="material-symbols-outlined">gpp_maybe</span>
+<span class="font-body font-medium">Safety</span>
+</a>
+</nav>
+<div class="px-8 mt-auto pt-8">
+<span class="font-body text-[10px] uppercase tracking-widest text-slate-400">System Build</span>
+<p class="font-body text-xs text-slate-500 font-bold">v1.0.2</p>
+</div>
+</div>
+</aside>
+<!-- Main Content Canvas -->
+<main class="flex-1 flex flex-col min-w-0 overflow-hidden relative">
+<!-- TopAppBar Shell -->
+<header class="fixed top-0 w-full z-50 flex justify-between items-center px-6 h-16 bg-[#002651] dark:bg-slate-950 shadow-[0_12px_24px_rgba(26,60,107,0.08)]">
+<div class="flex items-center gap-4">
+<button class="md:hidden text-white">
+<span class="material-symbols-outlined">menu</span>
+</button>
+<h1 class="text-xl font-bold tracking-tight text-white font-headline">Urban Pulse</h1>
+</div>
+<div class="flex items-center gap-6">
+<div class="hidden md:flex items-center gap-6">
+<a class="text-[#FC820C] font-label font-medium text-sm transition-colors" href="#">Admin Panel</a>
+<a class="text-slate-300 hover:text-white font-label font-medium text-sm transition-colors" href="#">Logs</a>
+<a class="text-slate-300 hover:text-white font-label font-medium text-sm transition-colors" href="#">Audit</a>
+</div>
+<div class="w-10 h-10 rounded-full border-2 border-[#FC820C]/30 overflow-hidden">
+<img alt="User profile photo" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAFPMl0ZZUpvGDCPX3x0oFaJ7vU4uqknanEvlx9sdOfjd00XV10B3boa0oxOf9pNpBQJIWKPEVK-_8XBwLwcmB2a9aXdtFmXYKAZpxMG8Dzh0GHkSdTI9h3JLIr8vJe47eVG-SDQHQAm3RpPJhnQwmjemaE5vUGa-1IkWPeDvqOGuyXEg-_Qz2GZK78EtZI9c33K419zW1Sl8NEyQt8hQGYoYngcM0JXK1wAgJJtNkZ_Tqd7lNJAxeLQ_QYuBuJZV_IuezNYYsDSiSV"/>
+</div>
+</div>
+</header>
+<!-- Page Content Scroll Area -->
+<div class="flex-1 overflow-y-auto mt-16 p-6 lg:p-10 bg-background no-scrollbar">
+<!-- Header Section -->
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
+<div>
+<h2 class="text-4xl font-extrabold text-primary font-headline tracking-tight mb-2">Admin Accounts</h2>
+<p class="text-on-surface-variant font-body">Configure system permissions and manage internal access for Osun State hub operators.</p>
+</div>
+<button class="bg-secondary-container text-on-secondary-container h-[56px] px-8 rounded-xl font-headline font-bold flex items-center justify-center gap-2 hover:brightness-110 active:scale-95 transition-all shadow-[0_12px_24px_rgba(252,130,12,0.2)]">
+<span class="material-symbols-outlined">person_add</span>
+                    Add Admin
+                </button>
+</div>
+<!-- Dashboard Stats (Bento Style) -->
+<div class="grid grid-cols-1 md:grid-cols-4 gap-6 mb-10">
+<div class="md:col-span-1 bg-surface-container-lowest p-6 rounded-xl shadow-[0_8px_20px_rgba(26,60,107,0.04)]">
+<p class="text-on-surface-variant text-xs font-label font-semibold mb-1 uppercase tracking-wider">Total Admins</p>
+<p class="text-3xl font-headline font-extrabold text-primary">24</p>
+</div>
+<div class="md:col-span-1 bg-surface-container-lowest p-6 rounded-xl shadow-[0_8px_20px_rgba(26,60,107,0.04)]">
+<p class="text-on-surface-variant text-xs font-label font-semibold mb-1 uppercase tracking-wider">Active Now</p>
+<p class="text-3xl font-headline font-extrabold text-secondary-container">12</p>
+</div>
+<div class="md:col-span-2 bg-primary-container p-6 rounded-xl relative overflow-hidden flex items-center">
+<div class="z-10">
+<p class="text-on-primary-container text-xs font-label font-semibold mb-1 uppercase tracking-wider">System Security</p>
+<p class="text-xl font-headline font-bold text-white">2-Factor Authentication Required</p>
+</div>
+<span class="material-symbols-outlined text-6xl text-white/10 absolute right-4 bottom-0">shield</span>
+</div>
+</div>
+<!-- Table Container -->
+<div class="bg-surface-container-lowest rounded-xl shadow-[0_12px_24px_rgba(26,60,107,0.06)] overflow-hidden">
+<div class="overflow-x-auto">
+<table class="w-full text-left border-collapse">
+<thead>
+<tr class="bg-surface-container-low">
+<th class="px-6 py-5 text-xs font-label font-bold text-primary uppercase tracking-widest">Administrator</th>
+<th class="px-6 py-5 text-xs font-label font-bold text-primary uppercase tracking-widest">Email Address</th>
+<th class="px-6 py-5 text-xs font-label font-bold text-primary uppercase tracking-widest">Role</th>
+<th class="px-6 py-5 text-xs font-label font-bold text-primary uppercase tracking-widest">Last Login</th>
+<th class="px-6 py-5 text-xs font-label font-bold text-primary uppercase tracking-widest text-center">Access</th>
+<th class="px-6 py-5 text-xs font-label font-bold text-primary uppercase tracking-widest"></th>
+</tr>
+</thead>
+<tbody class="divide-y divide-surface-container-high/30">
+<!-- Row 1 -->
+<tr class="hover:bg-surface-container-low/50 transition-colors group">
+<td class="px-6 py-5">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-full bg-surface-container-high flex items-center justify-center font-headline font-bold text-primary">KO</div>
+<div>
+<p class="font-headline font-bold text-primary">Kamilu Ojo</p>
+<p class="text-xs text-on-surface-variant font-body">Osogbo Branch</p>
+</div>
+</div>
+</td>
+<td class="px-6 py-5 font-body text-sm">kamilu.ojo@urbanpulse.ng</td>
+<td class="px-6 py-5">
+<span class="inline-flex px-3 py-1 rounded-full text-[11px] font-bold uppercase tracking-tight bg-primary-container text-white">Hub Manager</span>
+</td>
+<td class="px-6 py-5 font-body text-sm text-on-surface-variant italic">2 mins ago</td>
+<td class="px-6 py-5">
+<div class="flex justify-center">
+<div class="relative inline-flex items-center cursor-pointer">
+<input checked="" class="sr-only peer" type="checkbox"/>
+<div class="w-11 h-6 bg-surface-container-high peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full rtl:peer-checked:after:-translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:start-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-secondary-container"></div>
+</div>
+</div>
+</td>
+<td class="px-6 py-5 text-right">
+<button class="text-primary hover:text-secondary-container transition-colors p-2">
+<span class="material-symbols-outlined">settings</span>
+</button>
+</td>
+</tr>
+<!-- Row 2 -->
+<tr class="hover:bg-surface-container-low/50 transition-colors group">
+<td class="px-6 py-5">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-full bg-surface-container-high flex items-center justify-center font-headline font-bold text-primary">AA</div>
+<div>
+<p class="font-headline font-bold text-primary">Ayo Adeyemi</p>
+<p class="text-xs text-on-surface-variant font-body">Safety Compliance</p>
+</div>
+</div>
+</td>
+<td class="px-6 py-5 font-body text-sm">adeyemi.a@urbanpulse.ng</td>
+<td class="px-6 py-5">
+<span class="inline-flex px-3 py-1 rounded-full text-[11px] font-bold uppercase tracking-tight bg-on-tertiary-container text-white">Safety Officer</span>
+</td>
+<td class="px-6 py-5 font-body text-sm text-on-surface-variant italic">Oct 24, 11:30 AM</td>
+<td class="px-6 py-5">
+<div class="flex justify-center">
+<div class="relative inline-flex items-center cursor-pointer">
+<input checked="" class="sr-only peer" type="checkbox"/>
+<div class="w-11 h-6 bg-surface-container-high peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full rtl:peer-checked:after:-translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:start-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-secondary-container"></div>
+</div>
+</div>
+</td>
+<td class="px-6 py-5 text-right">
+<button class="text-primary hover:text-secondary-container transition-colors p-2">
+<span class="material-symbols-outlined">settings</span>
+</button>
+</td>
+</tr>
+<!-- Row 3 -->
+<tr class="hover:bg-surface-container-low/50 transition-colors group bg-surface-container-low/20">
+<td class="px-6 py-5">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-full bg-surface-container-high flex items-center justify-center font-headline font-bold text-primary">TB</div>
+<div>
+<p class="font-headline font-bold text-primary">Tunde Balogun</p>
+<p class="text-xs text-on-surface-variant font-body">Financial Audit</p>
+</div>
+</div>
+</td>
+<td class="px-6 py-5 font-body text-sm">t.balogun@urbanpulse.ng</td>
+<td class="px-6 py-5">
+<span class="inline-flex px-3 py-1 rounded-full text-[11px] font-bold uppercase tracking-tight bg-secondary text-white">Billing Admin</span>
+</td>
+<td class="px-6 py-5 font-body text-sm text-on-surface-variant italic">Yesterday, 18:45</td>
+<td class="px-6 py-5">
+<div class="flex justify-center">
+<div class="relative inline-flex items-center cursor-pointer">
+<input class="sr-only peer" type="checkbox"/>
+<div class="w-11 h-6 bg-surface-container-high peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full rtl:peer-checked:after:-translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:start-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-secondary-container"></div>
+</div>
+</div>
+</td>
+<td class="px-6 py-5 text-right">
+<button class="text-primary hover:text-secondary-container transition-colors p-2">
+<span class="material-symbols-outlined">settings</span>
+</button>
+</td>
+</tr>
+<!-- Row 4 -->
+<tr class="hover:bg-surface-container-low/50 transition-colors group">
+<td class="px-6 py-5">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-full bg-surface-container-high flex items-center justify-center font-headline font-bold text-primary">SA</div>
+<div>
+<p class="font-headline font-bold text-primary">Sade Akinwale</p>
+<p class="text-xs text-on-surface-variant font-body">Support Lead</p>
+</div>
+</div>
+</td>
+<td class="px-6 py-5 font-body text-sm">sade.akin@urbanpulse.ng</td>
+<td class="px-6 py-5">
+<span class="inline-flex px-3 py-1 rounded-full text-[11px] font-bold uppercase tracking-tight bg-on-primary-container text-white">Support Admin</span>
+</td>
+<td class="px-6 py-5 font-body text-sm text-on-surface-variant italic">2 days ago</td>
+<td class="px-6 py-5">
+<div class="flex justify-center">
+<div class="relative inline-flex items-center cursor-pointer">
+<input checked="" class="sr-only peer" type="checkbox"/>
+<div class="w-11 h-6 bg-surface-container-high peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full rtl:peer-checked:after:-translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:start-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-secondary-container"></div>
+</div>
+</div>
+</td>
+<td class="px-6 py-5 text-right">
+<button class="text-primary hover:text-secondary-container transition-colors p-2">
+<span class="material-symbols-outlined">settings</span>
+</button>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>
+</main>
+<!-- Permissions Drawer (Right Side) -->
+<aside class="fixed right-0 top-0 bottom-0 w-96 bg-surface-container-lowest shadow-2xl z-[60] transform transition-transform duration-300 flex flex-col border-l border-surface-container-high/20">
+<div class="p-8 h-full flex flex-col">
+<div class="flex items-center justify-between mb-8">
+<h3 class="text-2xl font-headline font-extrabold text-primary">Permissions</h3>
+<button class="p-2 hover:bg-surface-container-low rounded-full transition-colors">
+<span class="material-symbols-outlined">close</span>
+</button>
+</div>
+<div class="flex items-center gap-4 mb-8 p-4 bg-surface-container-low rounded-xl">
+<div class="w-12 h-12 rounded-full bg-primary text-white flex items-center justify-center font-bold">KO</div>
+<div>
+<h4 class="font-headline font-bold text-primary">Kamilu Ojo</h4>
+<p class="text-xs font-body text-on-surface-variant">Editing Hub Manager access</p>
+</div>
+</div>
+<div class="flex-1 overflow-y-auto no-scrollbar space-y-6">
+<!-- Permission Group -->
+<div>
+<p class="text-[10px] font-label font-bold uppercase tracking-[0.2em] text-on-surface-variant mb-4">Core Access</p>
+<div class="space-y-3">
+<label class="flex items-start gap-3 p-3 rounded-xl hover:bg-surface-container-low transition-colors cursor-pointer group">
+<input checked="" class="mt-1 w-5 h-5 rounded border-outline-variant text-secondary-container focus:ring-secondary-container/20" type="checkbox"/>
+<div>
+<p class="text-sm font-headline font-bold text-primary">System Dashboard</p>
+<p class="text-xs font-body text-on-surface-variant">View global pulse and real-time metrics.</p>
+</div>
+</label>
+<label class="flex items-start gap-3 p-3 rounded-xl hover:bg-surface-container-low transition-colors cursor-pointer group">
+<input checked="" class="mt-1 w-5 h-5 rounded border-outline-variant text-secondary-container focus:ring-secondary-container/20" type="checkbox"/>
+<div>
+<p class="text-sm font-headline font-bold text-primary">User Management</p>
+<p class="text-xs font-body text-on-surface-variant">Suspend or approve new riders and drivers.</p>
+</div>
+</label>
+</div>
+</div>
+<!-- Permission Group -->
+<div>
+<p class="text-[10px] font-label font-bold uppercase tracking-[0.2em] text-on-surface-variant mb-4">Financials</p>
+<div class="space-y-3">
+<label class="flex items-start gap-3 p-3 rounded-xl hover:bg-surface-container-low transition-colors cursor-pointer group">
+<input class="mt-1 w-5 h-5 rounded border-outline-variant text-secondary-container focus:ring-secondary-container/20" type="checkbox"/>
+<div>
+<p class="text-sm font-headline font-bold text-primary">Refund Processing</p>
+<p class="text-xs font-body text-on-surface-variant">Authorize transaction reversals for customers.</p>
+</div>
+</label>
+<label class="flex items-start gap-3 p-3 rounded-xl hover:bg-surface-container-low transition-colors cursor-pointer group">
+<input checked="" class="mt-1 w-5 h-5 rounded border-outline-variant text-secondary-container focus:ring-secondary-container/20" type="checkbox"/>
+<div>
+<p class="text-sm font-headline font-bold text-primary">Dynamic Pricing</p>
+<p class="text-xs font-body text-on-surface-variant">Adjust surge multipliers based on demand.</p>
+</div>
+</label>
+</div>
+</div>
+<!-- Permission Group -->
+<div>
+<p class="text-[10px] font-label font-bold uppercase tracking-[0.2em] text-on-surface-variant mb-4">Security</p>
+<div class="space-y-3">
+<label class="flex items-start gap-3 p-3 rounded-xl hover:bg-surface-container-low transition-colors cursor-pointer group">
+<input class="mt-1 w-5 h-5 rounded border-outline-variant text-secondary-container focus:ring-secondary-container/20" type="checkbox"/>
+<div>
+<p class="text-sm font-headline font-bold text-primary">Audit Log Export</p>
+<p class="text-xs font-body text-on-surface-variant">Download detailed system event records.</p>
+</div>
+</label>
+</div>
+</div>
+</div>
+<div class="pt-8 mt-auto flex flex-col gap-3">
+<button class="w-full bg-primary text-white h-[56px] rounded-xl font-headline font-bold hover:bg-primary-container transition-all">
+                    Update Permissions
+                </button>
+<button class="w-full bg-transparent text-primary h-[48px] rounded-xl font-headline font-bold hover:bg-surface-container-low transition-all">
+                    Discard Changes
+                </button>
+</div>
+</div>
+</aside>
+<!-- Visual Overlays (Abstract Elements for Sophisticated Localism) -->
+<div class="fixed bottom-0 right-0 w-1/3 h-1/2 bg-gradient-to-tl from-[#FC820C]/5 to-transparent pointer-events-none -z-10"></div>
+<div class="fixed top-0 left-0 w-1/2 h-1/3 bg-gradient-to-br from-[#002651]/5 to-transparent pointer-events-none -z-10"></div>
+</body></html>

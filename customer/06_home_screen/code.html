@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>JLF Delivery - Home</title>
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Work+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<!-- Icons -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-dim": "#d9dadb",
+                    "surface-container-highest": "#e1e3e4",
+                    "primary-container": "#1a3c6b",
+                    "outline": "#747780",
+                    "on-surface-variant": "#43474f",
+                    "on-primary": "#ffffff",
+                    "on-tertiary-fixed": "#002204",
+                    "secondary-fixed": "#ffdcc6",
+                    "surface-bright": "#f8f9fa",
+                    "on-secondary-fixed": "#311300",
+                    "secondary-container": "#fc820c",
+                    "inverse-primary": "#a9c7ff",
+                    "on-primary-fixed": "#001b3d",
+                    "surface-container-high": "#e7e8e9",
+                    "surface-tint": "#405f90",
+                    "surface-variant": "#e1e3e4",
+                    "on-error-container": "#93000a",
+                    "background": "#f8f9fa",
+                    "tertiary-fixed": "#a3f69c",
+                    "on-secondary-container": "#5e2c00",
+                    "inverse-on-surface": "#f0f1f2",
+                    "tertiary-container": "#00470e",
+                    "on-primary-fixed-variant": "#274776",
+                    "surface": "#f8f9fa",
+                    "secondary": "#964900",
+                    "on-tertiary-container": "#69b966",
+                    "tertiary": "#002e06",
+                    "error": "#ba1a1a",
+                    "on-background": "#191c1d",
+                    "secondary-fixed-dim": "#ffb786",
+                    "on-error": "#ffffff",
+                    "surface-container-low": "#f3f4f5",
+                    "surface-container": "#edeeef",
+                    "on-tertiary-fixed-variant": "#005312",
+                    "error-container": "#ffdad6",
+                    "outline-variant": "#c4c6d0",
+                    "tertiary-fixed-dim": "#88d982",
+                    "primary-fixed": "#d6e3ff",
+                    "on-surface": "#191c1d",
+                    "inverse-surface": "#2e3132",
+                    "on-tertiary": "#ffffff",
+                    "primary-fixed-dim": "#a9c7ff",
+                    "primary": "#002651",
+                    "on-secondary-fixed-variant": "#723600",
+                    "on-secondary": "#ffffff",
+                    "on-primary-container": "#89a7dd",
+                    "surface-container-lowest": "#ffffff"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Plus Jakarta Sans"],
+                    "display": ["Plus Jakarta Sans"],
+                    "body": ["Work Sans"],
+                    "label": ["Work Sans"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .bg-map-pattern {
+            background-color: #edeeef;
+            background-image: radial-gradient(#1a3c6b22 1px, transparent 0);
+            background-size: 24px 24px;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background font-body text-on-surface overflow-hidden h-screen flex flex-col">
+<!-- TopAppBar -->
+<header class="w-full top-0 sticky bg-primary-container dark:bg-primary z-50 flex justify-between items-center px-4 h-16 w-full z-50">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full overflow-hidden border-2 border-on-primary/20">
+<img alt="user profile picture" class="w-full h-full object-cover" data-alt="A professional headshot of a friendly Nigerian man in his late 20s with a warm smile, wearing a casual polo shirt. The lighting is soft and natural, coming from a large window. The background is a minimalist, modern office space with clean lines and soft grey tones, perfectly complementing the sophisticated localism brand identity." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDEjJEtpZ_XG-HKZia7drdwhPZ56bS__uus58KAXHCagHFP0Jj4GM8FsrZXzCnbX63FAcw310gsWN4a4nAHx680cOG9pQL4j9nq7Xl-ktLh6aS_dkS5Yq8pBDjH0B9HfonmiFhUPZq4QXe0OhJYsTSToAzP0XaV010nmE5l19S5euV5MXl1r-_J0ReTJf8ukl1S3cNt-QYlHcJoNwUnqoQAf0qc309L53TsgsQEeUQwUJfsRJR3esDw1T0pZmxFqPD_IhdL-XZ-Q8NK"/>
+</div>
+<h1 class="font-headline font-bold text-xl text-on-primary">JLF Delivery</h1>
+</div>
+<button class="text-on-primary dark:text-on-primary hover:opacity-80 transition-opacity active:scale-95 transition-transform">
+<span class="material-symbols-outlined" data-icon="notifications">notifications</span>
+</button>
+</header>
+<main class="flex-1 relative overflow-hidden">
+<!-- Map Canvas (Placeholder for Google Map) -->
+<div class="absolute inset-0 bg-map-pattern" data-location="Osogbo, Nigeria" style="">
+<!-- Driver Icons (Simulated) -->
+<div class="absolute top-[30%] left-[25%] active:scale-90 transition-transform">
+<div class="bg-primary text-on-primary p-2 rounded-full shadow-lg border-2 border-white">
+<span class="material-symbols-outlined text-lg" data-icon="delivery_dining">delivery_dining</span>
+</div>
+</div>
+<div class="absolute top-[45%] right-[20%] active:scale-90 transition-transform">
+<div class="bg-primary text-on-primary p-2 rounded-full shadow-lg border-2 border-white">
+<span class="material-symbols-outlined text-lg" data-icon="moped">moped</span>
+</div>
+</div>
+<div class="absolute bottom-[40%] left-[40%] active:scale-90 transition-transform">
+<div class="bg-primary text-on-primary p-2 rounded-full shadow-lg border-2 border-white">
+<span class="material-symbols-outlined text-lg" data-icon="delivery_dining">delivery_dining</span>
+</div>
+</div>
+</div>
+<!-- Floating UI Over Map -->
+<div class="absolute inset-0 pointer-events-none flex flex-col p-4 gap-4">
+<!-- Search Bar Section -->
+<div class="w-full max-w-2xl mx-auto pointer-events-auto space-y-3">
+<div class="bg-surface-container-lowest rounded-xl shadow-[0_12px_24px_rgba(26,60,107,0.08)] flex items-center px-4 py-3 gap-3 border border-outline-variant/20">
+<span class="material-symbols-outlined text-primary" data-icon="location_on">location_on</span>
+<input class="flex-1 bg-transparent border-none focus:ring-0 text-body-lg placeholder:text-on-surface-variant font-medium" placeholder="Where should we deliver to?" type="text"/>
+<span class="material-symbols-outlined text-on-surface-variant" data-icon="tune">tune</span>
+</div>
+<!-- Category Chips -->
+<div class="flex gap-2 overflow-x-auto pb-2 no-scrollbar">
+<button class="flex items-center gap-2 bg-surface-container-lowest border border-outline-variant/10 px-5 py-2.5 rounded-full shadow-sm hover:bg-surface-container-high transition-colors whitespace-nowrap active:scale-95">
+<span class="material-symbols-outlined text-secondary-container" data-icon="restaurant" style="font-variation-settings: 'FILL' 1;">restaurant</span>
+<span class="font-label text-label-md font-bold text-primary">Food</span>
+</button>
+<button class="flex items-center gap-2 bg-surface-container-lowest border border-outline-variant/10 px-5 py-2.5 rounded-full shadow-sm hover:bg-surface-container-high transition-colors whitespace-nowrap active:scale-95">
+<span class="material-symbols-outlined text-secondary-container" data-icon="inventory_2" style="font-variation-settings: 'FILL' 1;">inventory_2</span>
+<span class="font-label text-label-md font-bold text-primary">Packages</span>
+</button>
+<button class="flex items-center gap-2 bg-surface-container-lowest border border-outline-variant/10 px-5 py-2.5 rounded-full shadow-sm hover:bg-surface-container-high transition-colors whitespace-nowrap active:scale-95">
+<span class="material-symbols-outlined text-secondary-container" data-icon="shopping_basket" style="font-variation-settings: 'FILL' 1;">shopping_basket</span>
+<span class="font-label text-label-md font-bold text-primary">Groceries</span>
+</button>
+<button class="flex items-center gap-2 bg-surface-container-lowest border border-outline-variant/10 px-5 py-2.5 rounded-full shadow-sm hover:bg-surface-container-high transition-colors whitespace-nowrap active:scale-95">
+<span class="material-symbols-outlined text-secondary-container" data-icon="medical_services" style="font-variation-settings: 'FILL' 1;">medical_services</span>
+<span class="font-label text-label-md font-bold text-primary">Pharmacy</span>
+</button>
+</div>
+</div>
+<!-- Spacer -->
+<div class="flex-1"></div>
+<!-- Recent Stores Horizontal Scroll -->
+<div class="w-full max-w-4xl mx-auto pointer-events-auto pb-24">
+<div class="flex justify-between items-end mb-3 px-2">
+<h2 class="font-headline font-extrabold text-primary text-xl tracking-tight">Recent Stores</h2>
+<button class="text-secondary font-bold text-sm">View All</button>
+</div>
+<div class="flex gap-4 overflow-x-auto no-scrollbar pb-4 -mx-4 px-4">
+<!-- Store Card 1 -->
+<div class="min-w-[280px] bg-surface-container-lowest rounded-xl overflow-hidden shadow-[0_12px_24px_rgba(26,60,107,0.08)] flex flex-col active:scale-[0.98] transition-transform">
+<div class="h-32 w-full relative">
+<img class="w-full h-full object-cover" data-alt="A gourmet food spread featuring colorful, freshly prepared Nigerian dishes like Jollof rice and grilled proteins. The scene is shot from a top-down perspective on a rustic wooden table with high-key natural light filtering in. The image is cropped asymmetrically to create a dynamic, editorial feel, using a warm color palette with deep navy accents in the plating." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCU-ElGMBxTELM7EYxFWJH1SZlKcX4_xPd3ly6cQ-C74_PfAXrP1tpT4B-QGk3Hdeozbv3ict0mOyzqYYYkozbvrS5b48LHeJjyCx4iSS_CxBxGJtG9WZTXKyrqFbUC9KVAWc3akGvONWZPWN6i_6e0jcsoRTk21O1EC9m4n85uX-XeGmbikAmb7cp5hjKfTONhInBv8lJdLP45-ZdoBZeMe0ZTdEmiYPZ3WOrcOIDm9zU8a_PzYUY4FtfQjlvzGY45zf8G7fE_LIa-"/>
+<div class="absolute top-2 right-2 bg-secondary-container text-on-secondary-container px-2 py-1 rounded-lg font-bold text-xs">4.8 ★</div>
+</div>
+<div class="p-4">
+<h3 class="font-headline font-bold text-primary">Mama Cass Kitchen</h3>
+<p class="text-on-surface-variant text-sm font-medium">Nigerian • 20-30 mins</p>
+</div>
+</div>
+<!-- Store Card 2 -->
+<div class="min-w-[280px] bg-surface-container-lowest rounded-xl overflow-hidden shadow-[0_12px_24px_rgba(26,60,107,0.08)] flex flex-col active:scale-[0.98] transition-transform">
+<div class="h-32 w-full relative">
+<img class="w-full h-full object-cover" data-alt="A vibrant grocery display with fresh tropical fruits and crisp green vegetables arranged in a high-end supermarket. The lighting is bright and modern, creating sharp highlights on the textures of the produce. The composition is artistic and clean, emphasizing a premium retail environment that aligns with the sophisticated localism aesthetic of the app." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDMFpBaZL_Ovxs9su9TNOIrQOmTT6ejeYr6zyjP5YPZP6UnUGI9PPrMrCc04SAtiqyfdgu51RiUI6zbpTrFquX2Jg5NXZAbO7fQvDhbSPWGML-aiiDp1q7xEFP9KLfKFwhlo2IiW-tusAkMvHUR3D-y_6-qK0kI4yxZwpTxFrNmB5EswH3r-xxF8KzHnRrlznhDD2Zzu0rz9WKHhTB5BM2kEy6KoKV0AfwOJVVn4T58GNpWdoMpyfbOysVAujZouh_tgtQC5FCzYssG"/>
+<div class="absolute top-2 right-2 bg-secondary-container text-on-secondary-container px-2 py-1 rounded-lg font-bold text-xs">4.5 ★</div>
+</div>
+<div class="p-4">
+<h3 class="font-headline font-bold text-primary">Shoprite Osogbo</h3>
+<p class="text-on-surface-variant text-sm font-medium">Groceries • 45-55 mins</p>
+</div>
+</div>
+<!-- Store Card 3 -->
+<div class="min-w-[280px] bg-surface-container-lowest rounded-xl overflow-hidden shadow-[0_12px_24px_rgba(26,60,107,0.08)] flex flex-col active:scale-[0.98] transition-transform">
+<div class="h-32 w-full relative">
+<img class="w-full h-full object-cover" data-alt="A masterfully crafted artisanal pizza with a perfectly charred crust and melting cheese, photographed in a high-contrast, moody lighting setup. The focus is sharp on the center toppings, with a soft blur in the background. The aesthetic is premium and hunger-inducing, utilizing rich tones of orange and deep shadows to convey quality and speed." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDQNEdWP_-6MmdnTUtt4NwarCaOdF7JZ2sYZMTOncJ8DsWG_YlLQzuMJOQn4Zneafd1ZQ5UhwtWZ7xF76yvbI31RLCCtJ2DiYNugk8ZJVq23zR4n9ldZRDH5wChrerAvMkk0LfCpFTlJ83rL6enOicGcwpP1HP9qI2B1UjZjEEnCCRGLBbqwWfpOSPuVuV0I7kU-vhx5plF7F6j9H8qEWertMI84Z49X10FcTy_bpvDfosr29VtfW3kRh8442Bs3OkZMz8FjYhNix4Q"/>
+<div class="absolute top-2 right-2 bg-secondary-container text-on-secondary-container px-2 py-1 rounded-lg font-bold text-xs">4.9 ★</div>
+</div>
+<div class="p-4">
+<h3 class="font-headline font-bold text-primary">Pizza House</h3>
+<p class="text-on-surface-variant text-sm font-medium">Italian • 15-25 mins</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 w-full z-50 backdrop-blur-md bg-primary-container/90 dark:bg-primary/95 shadow-[0_-12px_24px_rgba(26,60,107,0.08)] flex justify-around items-center px-6 py-3 pb-safe">
+<!-- Home (Active) -->
+<a class="flex flex-col items-center justify-center bg-secondary-container text-on-secondary-container rounded-xl px-4 py-1.5 active:scale-90 transition-all duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="home" style="font-variation-settings: 'FILL' 1;">home</span>
+<span class="font-label text-label-md font-bold">Home</span>
+</a>
+<!-- Orders (Inactive) -->
+<a class="flex flex-col items-center justify-center text-on-primary-fixed-variant hover:text-secondary-container transition-colors active:scale-90 transition-all duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="package_2">package_2</span>
+<span class="font-label text-label-md">Orders</span>
+</a>
+<!-- Profile (Inactive) -->
+<a class="flex flex-col items-center justify-center text-on-primary-fixed-variant hover:text-secondary-container transition-colors active:scale-90 transition-all duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+<span class="font-label text-label-md">Profile</span>
+</a>
+</nav>
+<!-- Navigation Drawer (Hidden by default, structure provided) -->
+<aside class="fixed inset-y-0 left-0 z-[60] flex flex-col p-6 h-full w-80 rounded-r-xl bg-surface shadow-xl -translate-x-full transition-transform duration-300">
+<div class="flex items-center gap-4 mb-8">
+<div class="w-12 h-12 rounded-full overflow-hidden bg-surface-container-high">
+<img alt="driver profile" class="w-full h-full object-cover" data-alt="Close up of a driver's profile image for a delivery app. The person is wearing a branded cap and a friendly expression. The lighting is clean and professional, using a bright white-mode background to emphasize the premium service quality." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCR9WFJaJkYLBhBPQcDoAeCgUIVC0inI0xbXol-7LXVxuaisewV4jWItqz3UiI_IKI5aggCeLTleTrmFA2Ce-p20drraYOsLDueS6xygEcq7DM45Si8t6aTS2GxiR4zgKvr6GJNkn4Y37YJT2g2vTBvJERHKGlcVCHnCmakO5sTPOM__1_BtxZ4JyFYuoWuw7mKJk-Z4jnPd2k4aEjXciLrlr3MKqRwK_-x5MDfs7BBXODUlOdPhkxIdGHsrhg4oAbn0JkzYwMf4tD4"/>
+</div>
+<div>
+<h2 class="font-headline font-black text-primary">Osun Rider</h2>
+<p class="font-body text-body-lg text-on-surface-variant">Verified Partner</p>
+<span class="text-secondary font-bold">4.9 ★</span>
+</div>
+</div>
+<nav class="space-y-2 flex-1">
+<a class="flex items-center gap-4 p-3 font-body text-body-lg text-on-surface-variant hover:bg-surface-container-high transition-colors rounded-lg" href="#">
+<span class="material-symbols-outlined" data-icon="sell">sell</span> Promotions
+            </a>
+<a class="flex items-center gap-4 p-3 font-body text-body-lg text-on-surface-variant hover:bg-surface-container-high transition-colors rounded-lg" href="#">
+<span class="material-symbols-outlined" data-icon="history">history</span> History
+            </a>
+<a class="flex items-center gap-4 p-3 font-body text-body-lg text-on-surface-variant hover:bg-surface-container-high transition-colors rounded-lg" href="#">
+<span class="material-symbols-outlined" data-icon="payments">payments</span> Payment
+            </a>
+<a class="flex items-center gap-4 p-3 font-body text-body-lg text-on-surface-variant hover:bg-surface-container-high transition-colors rounded-lg" href="#">
+<span class="material-symbols-outlined" data-icon="support_agent">support_agent</span> Support
+            </a>
+<a class="flex items-center gap-4 p-3 font-body text-body-lg text-on-surface-variant hover:bg-surface-container-high transition-colors rounded-lg" href="#">
+<span class="material-symbols-outlined" data-icon="shield">shield</span> Safety
+            </a>
+</nav>
+</aside>
+</body></html>

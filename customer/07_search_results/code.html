@@ -1,0 +1,296 @@
+<!DOCTYPE html><html class="light" lang="en" style=""><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Work+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-dim": "#d9dadb",
+                    "surface-container-highest": "#e1e3e4",
+                    "primary-container": "#1a3c6b",
+                    "outline": "#747780",
+                    "on-surface-variant": "#43474f",
+                    "on-primary": "#ffffff",
+                    "on-tertiary-fixed": "#002204",
+                    "secondary-fixed": "#ffdcc6",
+                    "surface-bright": "#f8f9fa",
+                    "on-secondary-fixed": "#311300",
+                    "secondary-container": "#fc820c",
+                    "inverse-primary": "#a9c7ff",
+                    "on-primary-fixed": "#001b3d",
+                    "surface-container-high": "#e7e8e9",
+                    "surface-tint": "#405f90",
+                    "surface-variant": "#e1e3e4",
+                    "on-error-container": "#93000a",
+                    "background": "#f8f9fa",
+                    "tertiary-fixed": "#a3f69c",
+                    "on-secondary-container": "#5e2c00",
+                    "inverse-on-surface": "#f0f1f2",
+                    "tertiary-container": "#00470e",
+                    "on-primary-fixed-variant": "#274776",
+                    "surface": "#f8f9fa",
+                    "secondary": "#964900",
+                    "on-tertiary-container": "#69b966",
+                    "tertiary": "#002e06",
+                    "error": "#ba1a1a",
+                    "on-background": "#191c1d",
+                    "secondary-fixed-dim": "#ffb786",
+                    "on-error": "#ffffff",
+                    "surface-container-low": "#f3f4f5",
+                    "surface-container": "#edeeef",
+                    "on-tertiary-fixed-variant": "#005312",
+                    "error-container": "#ffdad6",
+                    "outline-variant": "#c4c6d0",
+                    "tertiary-fixed-dim": "#88d982",
+                    "primary-fixed": "#d6e3ff",
+                    "on-surface": "#191c1d",
+                    "inverse-surface": "#2e3132",
+                    "on-tertiary": "#ffffff",
+                    "primary-fixed-dim": "#a9c7ff",
+                    "primary": "#002651",
+                    "on-secondary-fixed-variant": "#723600",
+                    "on-secondary": "#ffffff",
+                    "on-primary-container": "#89a7dd",
+                    "surface-container-lowest": "#ffffff"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Plus Jakarta Sans"],
+                    "display": ["Plus Jakarta Sans"],
+                    "body": ["Work Sans"],
+                    "label": ["Work Sans"]
+            }
+          }
+        }
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .hide-scrollbar::-webkit-scrollbar { display: none; }
+        .hide-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  <style data-stitch-cursor=""></style><style data-stitch-scroll-lock=""></style></head>
+<body class="bg-surface font-body text-on-surface">
+<!-- Top Navigation Anchor -->
+<nav class="bg-primary-container w-full top-0 sticky z-50 flex justify-between items-center px-4 h-16 shadow-lg">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-surface-container-highest overflow-hidden border-2 border-on-primary-container/20">
+<img alt="user profile" data-alt="A close-up portrait of a professional Nigerian man smiling warmly, set against a blurred urban background with soft afternoon lighting. The image follows a high-key light-mode aesthetic with crisp details and a sophisticated feel that matches a premium delivery application's user profile interface." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDlDwW6WaUVMc9XRvpSUhsiZorY7hbo4ZlX30JZ8kPytbfBhNOPtlUuAYAUx9siRp6J4j-3xvU6YgryBEyiSGaMtILhnBlSwzG9ds6b1S50ELGmsATvGZsD8eza1RsszMnaLkGkIgpNUcKRSKhHDRwPzIuqI5x2wM6lERXuNVwHs8hFfsyUQ-lWn_ewi7n5xezbnTnb8FxJZejtTNJtCIxmOqkWEdn6V85WmtQNLtHKYU1-4DRhoeTQz0InoSa658CD9C5UjlpJaw1z" class="">
+</div>
+<span class="font-headline font-bold text-xl text-on-primary">JLF Delivery</span>
+</div>
+<div class="flex items-center gap-4">
+<button class="text-on-primary-fixed-variant hover:opacity-80 transition-opacity active:scale-95 transition-transform">
+<span class="material-symbols-outlined">notifications</span>
+</button>
+</div>
+</nav>
+<main class="pb-24 max-w-5xl mx-auto">
+<!-- Search & View Toggle Section -->
+<header class="p-4 space-y-4">
+<div class="flex items-center gap-3">
+<div class="flex-1 bg-surface-container-high rounded-xl h-12 flex items-center px-4 gap-3">
+<span class="material-symbols-outlined text-outline">search</span>
+<input class="bg-transparent border-none focus:ring-0 text-body-lg font-medium w-full p-0" type="text" value="Premium Jollof">
+</div>
+<div class="flex bg-surface-container-high rounded-xl p-1">
+<button class="px-4 py-1.5 rounded-lg bg-surface-container-lowest shadow-sm text-primary font-bold transition-all">
+<span class="material-symbols-outlined align-middle mr-1">list</span>
+</button>
+<button class="px-4 py-1.5 rounded-lg text-outline hover:text-primary transition-all">
+<span class="material-symbols-outlined align-middle">map</span>
+</button>
+</div>
+</div>
+<!-- Filter Chips -->
+<div class="flex gap-2 overflow-x-auto hide-scrollbar py-2">
+<button class="flex items-center gap-1.5 px-4 py-2 bg-secondary-container text-on-secondary-container rounded-full font-label text-label-md whitespace-nowrap shadow-sm">
+<span class="material-symbols-outlined text-sm">distance</span> Distance
+                </button>
+<button class="flex items-center gap-1.5 px-4 py-2 bg-surface-container-lowest text-on-surface-variant rounded-full font-label text-label-md whitespace-nowrap outline-variant/20 outline outline-1">
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: &quot;FILL&quot; 1;">star</span> Rating
+                </button>
+<button class="flex items-center gap-1.5 px-4 py-2 bg-surface-container-lowest text-on-surface-variant rounded-full font-label text-label-md whitespace-nowrap outline-variant/20 outline outline-1">
+<span class="material-symbols-outlined text-sm">schedule</span> Time
+                </button>
+<button class="flex items-center gap-1.5 px-4 py-2 bg-surface-container-lowest text-on-surface-variant rounded-full font-label text-label-md whitespace-nowrap outline-variant/20 outline outline-1">
+<span class="material-symbols-outlined text-sm">payments</span> Price
+                </button>
+<button class="flex items-center gap-1.5 px-4 py-2 bg-surface-container-lowest text-on-surface-variant rounded-full font-label text-label-md whitespace-nowrap outline-variant/20 outline outline-1">
+<span class="material-symbols-outlined text-sm">filter_list</span> More
+                </button>
+</div>
+</header>
+<!-- Results Canvas (Bento-style staggered list) -->
+<section class="px-4 grid grid-cols-1 md:grid-cols-2 gap-6">
+<!-- Result Card 1 -->
+<div class="group relative bg-surface-container-lowest rounded-xl overflow-hidden shadow-[0_12px_24px_rgba(26,60,107,0.08)] transition-transform hover:-translate-y-1">
+<div class="relative h-48 w-full overflow-hidden">
+<img alt="Naija Bistro" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A vibrant, steaming plate of smoky Jollof rice served with grilled chicken and fried plantains on an elegant ceramic plate. The setting is a modern, upscale restaurant in Osogbo with warm, directional lighting highlighting the rich textures and deep oranges of the food, following a premium culinary photography style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCavhQdSHy6dUya5uYYoCNo1RS7qm_y3mkkaLg8zX16P1YoovYzEsRnPNsPcstBcZuvtkgpzOf1eZoYyx8DyvxU27da_Fi8vpwtLoyc00UYd6n6FlqWkemxMdh8J1i5N3wzpmOJi3ve2aF0ABZvYm8-r05tgLJj2Tgolj20SUEa5LopsM_EoVRJIc5bjBEm-UJwtVe34glVyNBou_TvdBbQkJMXa1BQpi60EzYPfKHC22d0ZMidOiutWh4T3aA6Vo5IEKRKd_KvAjZl">
+<div class="absolute top-4 left-4 bg-primary-container text-on-primary px-3 py-1 rounded-full text-label-md font-bold">
+                        3.2 km
+                    </div>
+<div class="absolute bottom-4 right-4 bg-secondary-container text-on-secondary-container px-3 py-1 rounded-lg text-label-md font-black shadow-lg">
+                        -15% OFF
+                    </div>
+</div>
+<div class="p-5">
+<div class="flex justify-between items-start mb-2">
+<div>
+<h3 class="font-headline font-bold text-headline-sm text-primary">The Bistro Hub</h3>
+<p class="text-on-surface-variant text-body-md">African • Grills • Desserts</p>
+</div>
+<div class="flex items-center bg-tertiary-fixed text-on-tertiary-fixed px-2 py-1 rounded-lg">
+<span class="material-symbols-outlined text-sm mr-1" style="font-variation-settings: &quot;FILL&quot; 1;">star</span>
+<span class="font-bold text-label-md">4.8</span>
+</div>
+</div>
+<div class="flex items-center gap-4 mt-4 pt-4 border-t border-surface-container-high">
+<div class="flex items-center gap-1.5 text-on-surface-variant">
+<span class="material-symbols-outlined text-sm">timer</span>
+<span class="text-label-md">25-35 min</span>
+</div>
+<div class="flex items-center gap-1.5 text-secondary font-bold">
+<span class="text-label-md font-headline">₦</span>
+<span class="text-label-md">850 Delivery Fee</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Result Card 2 (Asymmetric shift) -->
+<div class="group relative bg-surface-container-lowest rounded-xl overflow-hidden shadow-[0_12px_24px_rgba(26,60,107,0.08)] transition-transform hover:-translate-y-1 md:mt-8">
+<div class="relative h-48 w-full overflow-hidden">
+<img alt="Pizza Place" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A gourmet wood-fired pizza with melted mozzarella, fresh basil, and ripe cherry tomatoes sitting on a rustic wooden board. The lighting is bright and airy, typical of a modern Italian pizzeria with light-mode aesthetics, featuring soft shadows and high-contrast colors to emphasize freshness." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBaE70i5KqYp5xH7nVhad-o737AqqWQWw2TMdfmRlOdu8mCrZCr1WuuDBG1iflj49iK0jC3jOoNI8IMQkBa5ply10YvGKykiUgl24Jlu0Fek41yOf1DEM_dIt1CC85-qYbX9vw0mWVZNJaxiAgbzVGRb1OfxJfeYKIwywRe7GEcBn759WCvy-7oXBcSIE_oRYOe6AzJNdAKrrPZ38TFhrNmbfU0nPSuxYK-T1bkxsN3Ttxju44K-7CFgBQlmb25RVJQmZxpAdS1Qw60">
+<div class="absolute top-4 left-4 bg-primary-container text-on-primary px-3 py-1 rounded-full text-label-md font-bold">
+                        1.8 km
+                    </div>
+</div>
+<div class="p-5">
+<div class="flex justify-between items-start mb-2">
+<div>
+<h3 class="font-headline font-bold text-headline-sm text-primary">Slice of Osun</h3>
+<p class="text-on-surface-variant text-body-md">Pizza • Italian • Drinks</p>
+</div>
+<div class="flex items-center bg-tertiary-fixed text-on-tertiary-fixed px-2 py-1 rounded-lg">
+<span class="material-symbols-outlined text-sm mr-1" style="font-variation-settings: &quot;FILL&quot; 1;">star</span>
+<span class="font-bold text-label-md">4.5</span>
+</div>
+</div>
+<div class="flex items-center gap-4 mt-4 pt-4 border-t border-surface-container-high">
+<div class="flex items-center gap-1.5 text-on-surface-variant">
+<span class="material-symbols-outlined text-sm">timer</span>
+<span class="text-label-md">15-20 min</span>
+</div>
+<div class="flex items-center gap-1.5 text-secondary font-bold">
+<span class="text-label-md font-headline">₦</span>
+<span class="text-label-md">500 Delivery Fee</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Result Card 3 -->
+<div class="group relative bg-surface-container-lowest rounded-xl overflow-hidden shadow-[0_12px_24px_rgba(26,60,107,0.08)] transition-transform hover:-translate-y-1">
+<div class="relative h-48 w-full overflow-hidden">
+<img alt="Healthy Bowl" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A beautifully arranged Buddha bowl with quinoa, avocado, chickpeas, and fresh microgreens in a ceramic bowl. The lighting is crisp morning sunlight filtering through a window, creating a vibrant, health-conscious atmosphere with a clean, light-mode palette of greens and earthy tones." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCMnZ_LgeXiVz8hxDoy16rbaTylfAojkUquu5dm_-uSgyIOnrT4eNnpIEZrosFMRD0uQawps6mS2H0RPR9v9HoiuyeEvxYLRPROD15DItOVXmMoIJ2xsLhAqROAjVChBw1KNAYxivOPyrs7mWudtevWHzEUJ7AxQ4_Sip9Qf8Y2KlDne1LsOBVT6h7HtVDidi2K4Yu1Ty2O7M7PLyKmI8LJ-r4iHd1LLh180M-RHZ0win2kJlMXN-pVpZoW1dnI4U0F3YbIvdRM8dhz">
+<div class="absolute top-4 left-4 bg-primary-container text-on-primary px-3 py-1 rounded-full text-label-md font-bold">
+                        4.5 km
+                    </div>
+</div>
+<div class="p-5">
+<div class="flex justify-between items-start mb-2">
+<div>
+<h3 class="font-headline font-bold text-headline-sm text-primary">Green Leafy</h3>
+<p class="text-on-surface-variant text-body-md">Healthy • Salads • Juices</p>
+</div>
+<div class="flex items-center bg-tertiary-fixed text-on-tertiary-fixed px-2 py-1 rounded-lg">
+<span class="material-symbols-outlined text-sm mr-1" style="font-variation-settings: &quot;FILL&quot; 1;">star</span>
+<span class="font-bold text-label-md">4.9</span>
+</div>
+</div>
+<div class="flex items-center gap-4 mt-4 pt-4 border-t border-surface-container-high">
+<div class="flex items-center gap-1.5 text-on-surface-variant">
+<span class="material-symbols-outlined text-sm">timer</span>
+<span class="text-label-md">35-45 min</span>
+</div>
+<div class="flex items-center gap-1.5 text-secondary font-bold">
+<span class="text-label-md font-headline">₦</span>
+<span class="text-label-md">1,200 Delivery Fee</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Result Card 4 (Asymmetric shift) -->
+<div class="group relative bg-surface-container-lowest rounded-xl overflow-hidden shadow-[0_12px_24px_rgba(26,60,107,0.08)] transition-transform hover:-translate-y-1 md:mt-8">
+<div class="relative h-48 w-full overflow-hidden">
+<img alt="Burgers" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A juicy double cheeseburger with melting cheddar, caramelized onions, and crisp lettuce on a toasted brioche bun. The shot is high-impact with a shallow depth of field, using warm, glowing light to emphasize the premium quality of the ingredients against a clean, modern tabletop." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCEKSDflvy8CitOWApIqjFQ6PnSwjqQuvJjgJpfKM5Mf8nNIy4oHFLgVCPTeSYukZ3_J-K_QiP-rIcEDfEByqQoiJsAYPmEE4OssXvQh2mksWiuGSVV8tdSrXxJzFzS4450HaJ9NCMf4JbZSnjI0ORL74FnXrYHJvh47hC8U_zSZeWkgwDwBy9M9LZ9MwaVmtdibnzqqfE8r4ceGgnLMuj1s-rtH-fsIYNozSSKPEa3qCnRHUKKhvKKn4mNbnnHYomVn1gVTwy_RUf1">
+<div class="absolute top-4 left-4 bg-primary-container text-on-primary px-3 py-1 rounded-full text-label-md font-bold">
+                        0.9 km
+                    </div>
+</div>
+<div class="p-5">
+<div class="flex justify-between items-start mb-2">
+<div>
+<h3 class="font-headline font-bold text-headline-sm text-primary">Flame Burger Bar</h3>
+<p class="text-on-surface-variant text-body-md">Burgers • Fast Food • Shakes</p>
+</div>
+<div class="flex items-center bg-tertiary-fixed text-on-tertiary-fixed px-2 py-1 rounded-lg">
+<span class="material-symbols-outlined text-sm mr-1" style="font-variation-settings: &quot;FILL&quot; 1;">star</span>
+<span class="font-bold text-label-md">4.2</span>
+</div>
+</div>
+<div class="flex items-center gap-4 mt-4 pt-4 border-t border-surface-container-high">
+<div class="flex items-center gap-1.5 text-on-surface-variant">
+<span class="material-symbols-outlined text-sm">timer</span>
+<span class="text-label-md">10-15 min</span>
+</div>
+<div class="flex items-center gap-1.5 text-secondary font-bold">
+<span class="text-label-md font-headline">₦</span>
+<span class="text-label-md">FREE Delivery</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Map View Preview (Floats only when map is active, but here for UI demonstration) -->
+<div class="hidden fixed inset-0 z-10 bg-surface-container-low">
+<div class="w-full h-full grayscale opacity-50">
+<img alt="Osogbo City Map" class="w-full h-full object-cover" data-alt="A detailed, minimalist street map of Osogbo, Nigeria, rendered in a sophisticated monochromatic navy and grey palette. The map highlights major arterial roads and landmarks with clean geometric icons, reflecting a modern, high-tech digital mapping experience for a delivery app." data-location="Osogbo" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCedi9ZsfhXXRVnEypzLuOua0zjfJftZiZ5eshPEDlEjy8WjVK02GwluXtUJ3ChcOFrhHFSAvEVc4qnPHrZKY9SwmFKVKQ96q4EpJN6qpOtFj9_o-S8UD6q_XVD6Xs1dlarQWPvdFb6_NA0uauMDTOIEDa6MwddrKSNiHur-GoeikTXuEinIch5sesrflJpzvDC9QyJiPlb81UJXh0yhJczKG23tupNGuYD5YmVSq2crFa058JBcbgdOK7qrigytkqBqe2IzmYClV6A">
+</div>
+</div>
+<!-- Floating Navigation Shell -->
+<nav class="fixed bottom-0 w-full flex justify-around items-center px-6 py-3 pb-safe bg-primary-container/90 dark:bg-primary/95 backdrop-blur-md z-50 shadow-[0_-12px_24px_rgba(26,60,107,0.08)]">
+<button class="flex flex-col items-center justify-center text-on-primary-fixed-variant hover:text-secondary-container transition-colors active:scale-90 transition-all duration-200">
+<span class="material-symbols-outlined" style="color: rgb(245, 124, 0);">home</span>
+<span class="font-label text-label-md">Home</span>
+</button>
+<button class="flex flex-col items-center justify-center text-on-primary-fixed-variant hover:text-secondary-container transition-colors active:scale-90 transition-all duration-200">
+<span class="material-symbols-outlined">package_2</span>
+<span class="font-label text-label-md">Orders</span>
+</button>
+<button class="flex flex-col items-center justify-center bg-secondary-container text-on-secondary-container rounded-xl px-4 py-1.5 active:scale-90 transition-all duration-200">
+<span class="material-symbols-outlined">person</span>
+<span class="font-label text-label-md">Profile</span>
+</button>
+</nav>
+
+
+</body></html>

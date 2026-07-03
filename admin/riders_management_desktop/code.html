@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Urban Pulse - Rider Management</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Work+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-dim": "#d9dadb",
+                        "secondary-container": "#fc820c",
+                        "inverse-on-surface": "#f0f1f2",
+                        "tertiary-fixed": "#a3f69c",
+                        "surface-container": "#edeeef",
+                        "on-primary-container": "#89a7dd",
+                        "surface-container-low": "#f3f4f5",
+                        "inverse-surface": "#2e3132",
+                        "on-primary-fixed-variant": "#274776",
+                        "on-secondary-fixed-variant": "#723600",
+                        "background": "#f8f9fa",
+                        "surface-tint": "#405f90",
+                        "on-tertiary-fixed": "#002204",
+                        "primary": "#002651",
+                        "on-primary": "#ffffff",
+                        "surface-container-lowest": "#ffffff",
+                        "on-primary-fixed": "#001b3d",
+                        "surface-container-high": "#e7e8e9",
+                        "primary-container": "#1a3c6b",
+                        "on-tertiary-fixed-variant": "#005312",
+                        "on-surface": "#191c1d",
+                        "tertiary-container": "#00470e",
+                        "secondary": "#964900",
+                        "on-tertiary-container": "#69b966",
+                        "on-surface-variant": "#43474f",
+                        "on-error": "#ffffff",
+                        "surface": "#f8f9fa",
+                        "inverse-primary": "#a9c7ff",
+                        "error-container": "#ffdad6",
+                        "on-tertiary": "#ffffff",
+                        "surface-bright": "#f8f9fa",
+                        "secondary-fixed-dim": "#ffb786",
+                        "on-secondary": "#ffffff",
+                        "surface-variant": "#e1e3e4",
+                        "surface-container-highest": "#e1e3e4",
+                        "tertiary": "#002e06",
+                        "primary-fixed": "#d6e3ff",
+                        "on-error-container": "#93000a",
+                        "error": "#ba1a1a",
+                        "tertiary-fixed-dim": "#88d982",
+                        "primary-fixed-dim": "#a9c7ff",
+                        "outline-variant": "#c4c6d0",
+                        "on-secondary-container": "#5e2c00",
+                        "outline": "#747780",
+                        "on-background": "#191c1d",
+                        "secondary-fixed": "#ffdcc6",
+                        "on-secondary-fixed": "#311300"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Plus Jakarta Sans"],
+                        "display": ["Plus Jakarta Sans"],
+                        "body": ["Work Sans"],
+                        "label": ["Work Sans"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        body { font-family: 'Work Sans', sans-serif; }
+        h1, h2, h3, .font-headline { font-family: 'Plus Jakarta Sans', sans-serif; }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .custom-scrollbar::-webkit-scrollbar { width: 4px; }
+        .custom-scrollbar::-webkit-scrollbar-track { background: transparent; }
+        .custom-scrollbar::-webkit-scrollbar-thumb { background: #e7e8e9; border-radius: 10px; }
+    </style>
+</head>
+<body class="bg-background text-on-background min-h-screen flex">
+<!-- Sidebar Navigation Drawer -->
+<aside class="hidden md:flex flex-col h-screen w-80 bg-surface-container-lowest dark:bg-slate-900 shadow-2xl z-40 fixed left-0 top-0 border-r border-transparent">
+<div class="px-8 pt-8 pb-4">
+<h1 class="text-2xl font-black text-primary dark:text-white tracking-tight">Urban Pulse</h1>
+<p class="text-[10px] uppercase tracking-widest text-outline mt-1 font-bold">Osun Central Hub v1.0.2</p>
+</div>
+<div class="px-6 py-6 flex items-center space-x-4">
+<div class="w-12 h-12 rounded-2xl bg-primary-container overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="A professional portrait of a senior logistics administrator in a modern office. The lighting is soft and natural, reflecting a clean, corporate light-mode atmosphere. He is wearing a crisp navy suit that matches the brand's primary color palette. The background is a slightly blurred high-tech control center with glowing screens." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA39XvUknBngXdTY8Ts7HhfDC_hrIYe8pYaBqur6RBOZMroD5IRPU4ES3P8Eo8hTlcplUThIu95MxrvPLgqXUG0O_LbfRHQdK9tMWtDslWHUtn7ueOt-XilGvgMPCFkQ49GWwDXVyRhzykj33PSDXL5vUVAQx7CLaPs3-TEOZ5sVJeNbwrVg1naspsum_VahTwH76vTFegVcKAdvXKKXtgCHFWGd_es4kMeFwPjEHrUkuH2jfx3t2lC0UWrqrFjniNKd6CB3_L2FoXG"/>
+</div>
+<div>
+<p class="font-headline font-bold text-primary">System Admin</p>
+<p class="text-xs text-outline font-medium">Logistics Oversight</p>
+</div>
+</div>
+<nav class="flex-1 px-4 space-y-1 mt-4 overflow-y-auto custom-scrollbar">
+<a class="flex items-center space-x-3 px-4 py-3 text-outline hover:bg-surface-container-low hover:translate-x-1 transition-all rounded-xl" href="#">
+<span class="material-symbols-outlined">dashboard</span>
+<span class="font-medium">Dashboard</span>
+</a>
+<a class="flex items-center space-x-3 px-4 py-3 bg-primary text-on-primary rounded-xl shadow-lg shadow-primary/20" href="#">
+<span class="material-symbols-outlined">person</span>
+<span class="font-medium">Riders</span>
+</a>
+<a class="flex items-center space-x-3 px-4 py-3 text-outline hover:bg-surface-container-low hover:translate-x-1 transition-all rounded-xl" href="#">
+<span class="material-symbols-outlined">directions_bike</span>
+<span class="font-medium">Drivers</span>
+</a>
+<a class="flex items-center space-x-3 px-4 py-3 text-outline hover:bg-surface-container-low hover:translate-x-1 transition-all rounded-xl" href="#">
+<span class="material-symbols-outlined">verified_user</span>
+<span class="font-medium">Approvals</span>
+</a>
+<a class="flex items-center space-x-3 px-4 py-3 text-outline hover:bg-surface-container-low hover:translate-x-1 transition-all rounded-xl" href="#">
+<span class="material-symbols-outlined">payments</span>
+<span class="font-medium">Pricing</span>
+</a>
+<a class="flex items-center space-x-3 px-4 py-3 text-outline hover:bg-surface-container-low hover:translate-x-1 transition-all rounded-xl" href="#">
+<span class="material-symbols-outlined">gpp_maybe</span>
+<span class="font-medium">Safety</span>
+</a>
+</nav>
+<div class="p-6 border-t border-surface-container">
+<button class="w-full flex items-center justify-center space-x-2 py-3 bg-surface-container-high rounded-xl text-primary font-bold text-sm hover:bg-surface-dim transition-colors">
+<span class="material-symbols-outlined text-sm">logout</span>
+<span>Sign Out</span>
+</button>
+</div>
+</aside>
+<!-- Main Content Area -->
+<main class="flex-1 md:ml-80 min-h-screen flex flex-col relative">
+<!-- TopAppBar -->
+<header class="h-16 px-8 flex items-center justify-between bg-primary-container z-30 sticky top-0 shadow-[0_12px_24px_rgba(26,60,107,0.08)]">
+<div class="flex items-center space-x-4">
+<button class="md:hidden text-white">
+<span class="material-symbols-outlined">menu</span>
+</button>
+<h2 class="text-xl font-bold tracking-tight text-white font-headline">Riders Management</h2>
+</div>
+<div class="flex items-center space-x-6">
+<div class="hidden lg:flex items-center space-x-4">
+<span class="text-slate-300 text-sm font-medium">Active Now: <span class="text-secondary-container">142 Riders</span></span>
+</div>
+<div class="w-10 h-10 rounded-full border-2 border-secondary-container p-0.5">
+<img class="w-full h-full rounded-full object-cover" data-alt="Close up avatar of a smiling technology professional in a bright, modern studio. High-key lighting highlights clean features and a sharp blue shirt, fitting the Urban Pulse branding of Deep Navy and professional efficiency. The look is energetic and trustworthy." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCq1EKzEdYAqp3M7lTJhpYvvx0uh8NKVoJvc-KVxERqn_gjra0CvWtGT4NlCS1ORdJFS8DvBLYkPM4GflV8TyDX1cWRLkxjgeUVJKpGS3wdSqIsqBCXqEu5U2nKe_RxvSxyP4AvSNJV0Unpf7NzPwr0QcREPNdG3qI-p5odyrcmmxkO-z_ACRpzY6mtgh9C8THrSriCuN99wQ3aQf9hwNuzoagx1NmyLh8s-ZMB-1kzsJtryLbrzt1xLx87jcUcPtz7mJY1Ov3hnzqU"/>
+</div>
+</div>
+</header>
+<!-- Content Canvas -->
+<div class="p-8 pb-32">
+<!-- Stats Bento Grid Header -->
+<div class="grid grid-cols-1 md:grid-cols-4 gap-6 mb-8">
+<div class="bg-surface-container-lowest p-6 rounded-[2rem] shadow-sm flex flex-col justify-between">
+<span class="material-symbols-outlined text-primary bg-surface-container-low w-10 h-10 flex items-center justify-center rounded-full">group</span>
+<div class="mt-4">
+<p class="text-outline text-xs font-bold uppercase tracking-widest">Total Riders</p>
+<h3 class="text-3xl font-black text-primary font-headline">1,842</h3>
+</div>
+</div>
+<div class="bg-surface-container-lowest p-6 rounded-[2rem] shadow-sm flex flex-col justify-between">
+<span class="material-symbols-outlined text-secondary bg-secondary-fixed w-10 h-10 flex items-center justify-center rounded-full">electric_bike</span>
+<div class="mt-4">
+<p class="text-outline text-xs font-bold uppercase tracking-widest">On Duty</p>
+<h3 class="text-3xl font-black text-primary font-headline">612</h3>
+</div>
+</div>
+<div class="bg-surface-container-lowest p-6 rounded-[2rem] shadow-sm flex flex-col justify-between">
+<span class="material-symbols-outlined text-tertiary-container bg-tertiary-fixed w-10 h-10 flex items-center justify-center rounded-full">star</span>
+<div class="mt-4">
+<p class="text-outline text-xs font-bold uppercase tracking-widest">Avg Rating</p>
+<h3 class="text-3xl font-black text-primary font-headline">4.82</h3>
+</div>
+</div>
+<div class="bg-primary-container p-6 rounded-[2rem] shadow-xl text-white flex flex-col justify-between">
+<span class="material-symbols-outlined text-secondary-container w-10 h-10 flex items-center justify-center rounded-full">trending_up</span>
+<div class="mt-4">
+<p class="text-slate-300 text-xs font-bold uppercase tracking-widest">Growth</p>
+<h3 class="text-3xl font-black font-headline">+12% <span class="text-sm font-normal text-slate-400">MoM</span></h3>
+</div>
+</div>
+</div>
+<!-- Management Table Section -->
+<section class="bg-surface-container-lowest rounded-[2.5rem] shadow-[0_12px_24px_rgba(26,60,107,0.08)] overflow-hidden">
+<!-- Filters Bar -->
+<div class="p-6 md:p-8 flex flex-col md:flex-row md:items-center justify-between gap-4 bg-white">
+<div class="relative flex-1 max-w-md">
+<span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-outline">search</span>
+<input class="w-full pl-12 pr-4 py-4 bg-surface-container-low border-none rounded-2xl focus:ring-2 focus:ring-secondary-container text-sm font-medium" placeholder="Search by name, phone or ID..." type="text"/>
+</div>
+<div class="flex items-center gap-3">
+<button class="flex items-center space-x-2 px-5 py-4 bg-surface-container-high rounded-2xl text-primary text-sm font-bold hover:bg-surface-dim transition-colors">
+<span class="material-symbols-outlined text-lg">filter_list</span>
+<span>Filters</span>
+</button>
+<button class="flex items-center space-x-2 px-5 py-4 bg-secondary-container text-white rounded-2xl text-sm font-bold shadow-lg shadow-secondary-container/30 hover:scale-105 transition-transform active:scale-95">
+<span class="material-symbols-outlined text-lg">add</span>
+<span>Add Rider</span>
+</button>
+</div>
+</div>
+<!-- Responsive Table Wrapper -->
+<div class="overflow-x-auto">
+<table class="w-full text-left border-collapse">
+<thead>
+<tr class="bg-surface-container-low">
+<th class="px-8 py-5 text-xs font-black text-outline uppercase tracking-widest">Rider Name</th>
+<th class="px-8 py-5 text-xs font-black text-outline uppercase tracking-widest">Phone</th>
+<th class="px-8 py-5 text-xs font-black text-outline uppercase tracking-widest">Registered Date</th>
+<th class="px-8 py-5 text-xs font-black text-outline uppercase tracking-widest">Order Count</th>
+<th class="px-8 py-5 text-xs font-black text-outline uppercase tracking-widest">Avg Rating</th>
+<th class="px-8 py-5 text-xs font-black text-outline uppercase tracking-widest">Status</th>
+<th class="px-8 py-5 text-xs font-black text-outline uppercase tracking-widest">Actions</th>
+</tr>
+</thead>
+<tbody class="divide-y-0">
+<!-- Rider Row 1 -->
+<tr class="group hover:bg-surface-container-low/50 transition-colors cursor-pointer">
+<td class="px-8 py-6">
+<div class="flex items-center space-x-4">
+<div class="w-10 h-10 rounded-xl overflow-hidden shadow-sm">
+<img class="w-full h-full object-cover" data-alt="A portrait of a young Nigerian delivery rider in a bright orange safety vest. He is smiling confidently, with an urban Osogbo street blurred in the golden hour sunlight behind him. The image emphasizes warmth, reliability, and local energy." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDVGdobtvduOJkoySNWLMPj0uVm0YucPBpXKx6SF9K4F-fBAz9QyWcV_wHhtvNXcvSpJl3RPd1H5fZbXqB8R7n0tA6R-R2ipVMFmQhPaasTj0hhpkWTPsiqmmz8USGFJeJH0pdhXy_NIA6lWClAtriw70G3vBvY6DXNVc7N158RWsAFm62TRfdiKosL_5AYpKx3E2AIQc9ou4x9DmHadf0AMDwY9CzLFUUKFoiwwg9hQmvzU8L9jfr6y-e0cUFgWcJbg_7KJ87YG0Uz"/>
+</div>
+<div>
+<p class="font-headline font-bold text-primary">Adeyemi Okafor</p>
+<p class="text-[10px] text-outline font-bold tracking-tighter">ID: URB-8291</p>
+</div>
+</div>
+</td>
+<td class="px-8 py-6 text-sm font-medium text-primary-container">+234 812 345 6789</td>
+<td class="px-8 py-6 text-sm text-outline">Oct 12, 2023</td>
+<td class="px-8 py-6 font-bold text-primary">1,284</td>
+<td class="px-8 py-6">
+<div class="flex items-center space-x-1 text-secondary-container">
+<span class="material-symbols-outlined text-lg" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="text-sm font-bold text-primary">4.9</span>
+</div>
+</td>
+<td class="px-8 py-6">
+<span class="px-3 py-1 bg-tertiary-fixed text-on-tertiary-fixed-variant text-[10px] font-black uppercase tracking-widest rounded-full">Active</span>
+</td>
+<td class="px-8 py-6">
+<button class="w-8 h-8 flex items-center justify-center text-outline hover:text-primary transition-colors">
+<span class="material-symbols-outlined">more_vert</span>
+</button>
+</td>
+</tr>
+<!-- Rider Row 2 (Zebra) -->
+<tr class="bg-surface-container-low/30 group hover:bg-surface-container-low/50 transition-colors cursor-pointer">
+<td class="px-8 py-6">
+<div class="flex items-center space-x-4">
+<div class="w-10 h-10 rounded-xl overflow-hidden shadow-sm">
+<img class="w-full h-full object-cover" data-alt="A clean headshot of a mature logistics rider with a professional demeanor. He is wearing a dark navy Urban Pulse branded polo shirt. The lighting is crisp and editorial, highlighting a sense of experience and trust. High-quality light-mode photography." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBTcjYy1Qk7YeTzm37SBFu1-OGDuhxZH8XqUSqQEQfBshmqB9PVnhwDDvGK8bcXz0vuX7rIhJ_wvM1g8nMSsUnRZbAIuDH-R32Jw9QlEB018Ut5u-SPqQREJbeQpqh4Awij5tGEZ7NRs4ri7Mx9HjWGSA5CUk19pYFoukAScKo3vKoFI9FM4BshzoiVLephvblKK2fGPOas5ma1NnkRtCYmQtyMkAKIcx1PghoIgtlYjd3XXm5EoSB9aIUrYFlKzjLWdMFjD7oHS0OE"/>
+</div>
+<div>
+<p class="font-headline font-bold text-primary">Ibrahim Suleiman</p>
+<p class="text-[10px] text-outline font-bold tracking-tighter">ID: URB-4410</p>
+</div>
+</div>
+</td>
+<td class="px-8 py-6 text-sm font-medium text-primary-container">+234 901 223 3445</td>
+<td class="px-8 py-6 text-sm text-outline">Dec 02, 2023</td>
+<td class="px-8 py-6 font-bold text-primary">856</td>
+<td class="px-8 py-6">
+<div class="flex items-center space-x-1 text-secondary-container">
+<span class="material-symbols-outlined text-lg" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="text-sm font-bold text-primary">4.7</span>
+</div>
+</td>
+<td class="px-8 py-6">
+<span class="px-3 py-1 bg-surface-container text-outline text-[10px] font-black uppercase tracking-widest rounded-full">Off Duty</span>
+</td>
+<td class="px-8 py-6">
+<button class="w-8 h-8 flex items-center justify-center text-outline hover:text-primary transition-colors">
+<span class="material-symbols-outlined">more_vert</span>
+</button>
+</td>
+</tr>
+<!-- Rider Row 3 -->
+<tr class="group hover:bg-surface-container-low/50 transition-colors cursor-pointer">
+<td class="px-8 py-6">
+<div class="flex items-center space-x-4">
+<div class="w-10 h-10 rounded-xl overflow-hidden shadow-sm">
+<img class="w-full h-full object-cover" data-alt="A youthful rider with a focused expression, wearing a high-visibility jacket with orange accents. He is standing next to a modern delivery bike. The visual style is sharp and modern, emphasizing the kinetic pulse of the city. Soft daylight lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBNWoCMCgYNPeHg7EJEAlFqdLRxNR2tZPVmNqITf7KbuConKCI_2Yx-WlKNw5kWPnn-ZL-fAmrilgK-KmkzLqegritBlyCs3fAP2fXS9UpMu-P6ElEkKwv58FrK_vgKj29l3-4CxjwYu4Q9q3SFxCsFaGEysxley5apm-kQrTQz-A8ktaCp22Mjhm89J-nyNE8zieNkmKKXvyxj-MWIvZietRmRQYnKCsUMPVcPm__gVhlWvcV5Ir7lsFX-shlXca-EbcHBgCLBZiqY"/>
+</div>
+<div>
+<p class="font-headline font-bold text-primary">Chidi Benson</p>
+<p class="text-[10px] text-outline font-bold tracking-tighter">ID: URB-1022</p>
+</div>
+</div>
+</td>
+<td class="px-8 py-6 text-sm font-medium text-primary-container">+234 803 889 0012</td>
+<td class="px-8 py-6 text-sm text-outline">Jan 15, 2024</td>
+<td class="px-8 py-6 font-bold text-primary">142</td>
+<td class="px-8 py-6">
+<div class="flex items-center space-x-1 text-secondary-container">
+<span class="material-symbols-outlined text-lg" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="text-sm font-bold text-primary">4.2</span>
+</div>
+</td>
+<td class="px-8 py-6">
+<span class="px-3 py-1 bg-error-container text-on-error-container text-[10px] font-black uppercase tracking-widest rounded-full">Suspended</span>
+</td>
+<td class="px-8 py-6">
+<button class="w-8 h-8 flex items-center justify-center text-outline hover:text-primary transition-colors">
+<span class="material-symbols-outlined">more_vert</span>
+</button>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<!-- Pagination -->
+<div class="p-6 md:p-8 flex items-center justify-between border-t border-surface-container-low">
+<p class="text-sm text-outline font-medium">Showing <span class="text-primary">1-10</span> of 1,842 riders</p>
+<div class="flex items-center space-x-2">
+<button class="w-10 h-10 flex items-center justify-center rounded-xl bg-surface-container-low text-outline hover:bg-surface-dim transition-colors">
+<span class="material-symbols-outlined">chevron_left</span>
+</button>
+<button class="w-10 h-10 flex items-center justify-center rounded-xl bg-primary text-white font-bold text-sm">1</button>
+<button class="w-10 h-10 flex items-center justify-center rounded-xl bg-surface-container-low text-outline hover:bg-surface-dim transition-colors">2</button>
+<button class="w-10 h-10 flex items-center justify-center rounded-xl bg-surface-container-low text-outline hover:bg-surface-dim transition-colors">3</button>
+<button class="w-10 h-10 flex items-center justify-center rounded-xl bg-surface-container-low text-outline hover:bg-surface-dim transition-colors">
+<span class="material-symbols-outlined">chevron_right</span>
+</button>
+</div>
+</div>
+</section>
+</div>
+<!-- Detailed Rider Profile Drawer (Always visible for demonstration as requested) -->
+<div class="fixed right-0 top-0 h-screen w-full max-w-md bg-white shadow-2xl z-[60] flex flex-col border-l border-transparent">
+<!-- Header -->
+<div class="p-8 flex items-center justify-between bg-primary-container text-white">
+<div class="flex items-center space-x-4">
+<button class="w-10 h-10 flex items-center justify-center rounded-full bg-white/10 hover:bg-white/20 transition-colors">
+<span class="material-symbols-outlined">close</span>
+</button>
+<h3 class="text-xl font-bold font-headline">Rider Details</h3>
+</div>
+<span class="px-4 py-1.5 bg-tertiary-fixed text-on-tertiary-fixed-variant text-[10px] font-black uppercase tracking-widest rounded-full">Active</span>
+</div>
+<!-- Content Area -->
+<div class="flex-1 overflow-y-auto custom-scrollbar">
+<!-- Profile Summary -->
+<div class="p-8 flex flex-col items-center text-center border-b border-surface-container-low">
+<div class="relative mb-6">
+<div class="w-32 h-32 rounded-[2.5rem] overflow-hidden border-4 border-surface-container-low shadow-xl">
+<img class="w-full h-full object-cover" data-alt="Detailed portrait of a Nigerian delivery rider in his late 20s. He has a warm smile and is wearing the Urban Pulse company uniform, which consists of a deep navy polo with an orange reflective logo. The background shows a modern tech-enabled logistics office with soft bokeh." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB_juePSqIPUhw2nX2dPvmtglrKHs2dKB-EbuZuW5-jQLfSYbf2wHXQQrAVc-PqtPyp8e7R3vSjL0X-UyDdJ61EvwPGbCVbeC-26Gs0FGORqXsS_tM3V6azrwK0XXXZEHnmdzjbyewHodYub5BGu_zeKUltZH5KaZembsbAYts3tqbDjzeSNNDPc59Hl9uVdKAVng2XY6s7uj21oCzUWx39jSAMwwIu8ZuLosuvRXPbduNRBYel3d3dBUx6xABKJRM-pHGwVvTyH2wp"/>
+</div>
+<div class="absolute -bottom-2 -right-2 bg-secondary-container text-white p-2 rounded-2xl shadow-lg">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">verified</span>
+</div>
+</div>
+<h4 class="text-2xl font-black text-primary font-headline">Adeyemi Okafor</h4>
+<p class="text-outline font-medium">Joined Oct 12, 2023 (6 Months)</p>
+<div class="flex space-x-8 mt-8 w-full">
+<div class="flex-1 text-center">
+<p class="text-[10px] font-black uppercase tracking-widest text-outline mb-1">Ratings</p>
+<p class="text-xl font-bold text-primary">4.9 <span class="text-xs text-secondary-container">★</span></p>
+</div>
+<div class="w-px h-10 bg-surface-container-high self-center"></div>
+<div class="flex-1 text-center">
+<p class="text-[10px] font-black uppercase tracking-widest text-outline mb-1">Completed</p>
+<p class="text-xl font-bold text-primary">1,284</p>
+</div>
+<div class="w-px h-10 bg-surface-container-high self-center"></div>
+<div class="flex-1 text-center">
+<p class="text-[10px] font-black uppercase tracking-widest text-outline mb-1">Earnings</p>
+<p class="text-xl font-bold text-primary">₦420k</p>
+</div>
+</div>
+</div>
+<!-- Info Sections -->
+<div class="p-8 space-y-8">
+<div>
+<h5 class="text-xs font-black uppercase tracking-widest text-primary mb-4 flex items-center space-x-2">
+<span class="material-symbols-outlined text-sm">badge</span>
+<span>Contact Information</span>
+</h5>
+<div class="grid grid-cols-1 gap-4">
+<div class="bg-surface-container-low p-4 rounded-2xl">
+<p class="text-[10px] text-outline uppercase font-bold tracking-widest mb-1">Mobile Number</p>
+<p class="font-bold text-primary">+234 812 345 6789</p>
+</div>
+<div class="bg-surface-container-low p-4 rounded-2xl">
+<p class="text-[10px] text-outline uppercase font-bold tracking-widest mb-1">Email Address</p>
+<p class="font-bold text-primary">a.okafor@urbanpulse.ng</p>
+</div>
+</div>
+</div>
+<div>
+<h5 class="text-xs font-black uppercase tracking-widest text-primary mb-4 flex items-center space-x-2">
+<span class="material-symbols-outlined text-sm">electric_bike</span>
+<span>Vehicle Details</span>
+</h5>
+<div class="bg-surface-container-low p-5 rounded-2xl flex items-center space-x-4">
+<div class="w-12 h-12 bg-white rounded-xl flex items-center justify-center">
+<span class="material-symbols-outlined text-primary">motorcycle</span>
+</div>
+<div>
+<p class="font-bold text-primary">Honda CG125 - Black</p>
+<p class="text-xs text-outline">Plate: OS-441-ABC</p>
+</div>
+</div>
+</div>
+<div>
+<h5 class="text-xs font-black uppercase tracking-widest text-primary mb-4 flex items-center space-x-2">
+<span class="material-symbols-outlined text-sm">history</span>
+<span>Performance Record</span>
+</h5>
+<div class="space-y-3">
+<div class="flex items-center justify-between p-3 border-b border-surface-container-low">
+<span class="text-sm font-medium">Cancellation Rate</span>
+<span class="text-sm font-bold text-tertiary-container">1.2%</span>
+</div>
+<div class="flex items-center justify-between p-3 border-b border-surface-container-low">
+<span class="text-sm font-medium">On-Time Arrival</span>
+<span class="text-sm font-bold text-primary">96.8%</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Footer Actions -->
+<div class="p-8 bg-surface-container-low grid grid-cols-2 gap-4">
+<button class="flex items-center justify-center space-x-2 py-4 border-2 border-primary text-primary rounded-2xl font-bold hover:bg-primary hover:text-white transition-all active:scale-95">
+<span class="material-symbols-outlined text-lg">block</span>
+<span>Suspend</span>
+</button>
+<button class="flex items-center justify-center space-x-2 py-4 bg-error text-white rounded-2xl font-bold shadow-lg shadow-error/20 hover:scale-105 transition-transform active:scale-95">
+<span class="material-symbols-outlined text-lg">gpp_maybe</span>
+<span>Ban Rider</span>
+</button>
+</div>
+</div>
+<!-- Overlay (Visible when drawer is open) -->
+<div class="fixed inset-0 bg-primary/20 backdrop-blur-sm z-50 pointer-events-none"></div>
+</main>
+<!-- BottomNavBar (Mobile Only) -->
+<nav class="md:hidden fixed bottom-0 w-full z-50 flex justify-around items-center px-4 pb-4 pt-2 bg-[#1A3C6B]/90 backdrop-blur-xl rounded-t-[2rem]">
+<a class="flex flex-col items-center justify-center text-white/70 px-5 py-2 hover:text-white transition-all" href="#">
+<span class="material-symbols-outlined">explore</span>
+<span class="text-[11px] font-semibold font-label mt-1">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-[#FC820C] text-[#002651] rounded-2xl px-5 py-2 scale-90 duration-200" href="#">
+<span class="material-symbols-outlined">receipt_long</span>
+<span class="text-[11px] font-semibold font-label mt-1">Orders</span>
+</a>
+<a class="flex flex-col items-center justify-center text-white/70 px-5 py-2 hover:text-white transition-all" href="#">
+<span class="material-symbols-outlined">payments</span>
+<span class="text-[11px] font-semibold font-label mt-1">Earnings</span>
+</a>
+<a class="flex flex-col items-center justify-center text-white/70 px-5 py-2 hover:text-white transition-all" href="#">
+<span class="material-symbols-outlined">person</span>
+<span class="text-[11px] font-semibold font-label mt-1">Profile</span>
+</a>
+</nav>
+</body></html>

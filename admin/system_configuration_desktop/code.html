@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Global Pricing Configuration | JLF Logistics Admin</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Work+Sans:wght@300;400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-dim": "#d9dadb",
+                        "secondary-container": "#fc820c",
+                        "inverse-on-surface": "#f0f1f2",
+                        "tertiary-fixed": "#a3f69c",
+                        "surface-container": "#edeeef",
+                        "on-primary-container": "#89a7dd",
+                        "surface-container-low": "#f3f4f5",
+                        "inverse-surface": "#2e3132",
+                        "on-primary-fixed-variant": "#274776",
+                        "on-secondary-fixed-variant": "#723600",
+                        "background": "#f8f9fa",
+                        "surface-tint": "#405f90",
+                        "on-tertiary-fixed": "#002204",
+                        "primary": "#002651",
+                        "on-primary": "#ffffff",
+                        "surface-container-lowest": "#ffffff",
+                        "on-primary-fixed": "#001b3d",
+                        "surface-container-high": "#e7e8e9",
+                        "primary-container": "#1a3c6b",
+                        "on-tertiary-fixed-variant": "#005312",
+                        "on-surface": "#191c1d",
+                        "tertiary-container": "#00470e",
+                        "secondary": "#964900",
+                        "on-tertiary-container": "#69b966",
+                        "on-surface-variant": "#43474f",
+                        "on-error": "#ffffff",
+                        "surface": "#f8f9fa",
+                        "inverse-primary": "#a9c7ff",
+                        "error-container": "#ffdad6",
+                        "on-tertiary": "#ffffff",
+                        "surface-bright": "#f8f9fa",
+                        "secondary-fixed-dim": "#ffb786",
+                        "on-secondary": "#ffffff",
+                        "surface-variant": "#e1e3e4",
+                        "surface-container-highest": "#e1e3e4",
+                        "tertiary": "#002e06",
+                        "primary-fixed": "#d6e3ff",
+                        "on-error-container": "#93000a",
+                        "error": "#ba1a1a",
+                        "tertiary-fixed-dim": "#88d982",
+                        "primary-fixed-dim": "#a9c7ff",
+                        "outline-variant": "#c4c6d0",
+                        "on-secondary-container": "#5e2c00",
+                        "outline": "#747780",
+                        "on-background": "#191c1d",
+                        "secondary-fixed": "#ffdcc6",
+                        "on-secondary-fixed": "#311300"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Plus Jakarta Sans"],
+                        "display": ["Plus Jakarta Sans"],
+                        "body": ["Work Sans"],
+                        "label": ["Work Sans"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        body { font-family: 'Work Sans', sans-serif; }
+        h1, h2, h3, h4, .font-headline { font-family: 'Plus Jakarta Sans', sans-serif; }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+        .glass-panel { backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); }
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+    </style>
+</head>
+<body class="bg-background text-on-background min-h-screen">
+<!-- SideNavBar (Authority JSON) -->
+<aside class="fixed left-0 top-0 h-screen w-64 hidden lg:flex flex-col bg-primary-container shadow-[12px_0_24px_rgba(26,60,107,0.08)] py-6 z-50">
+<div class="px-6 mb-10">
+<h1 class="text-2xl font-headline font-bold text-on-primary">JLF Delivery</h1>
+<p class="text-label-md text-on-primary-container opacity-80">Osogbo Logistics Hub</p>
+</div>
+<nav class="flex-1 flex flex-col gap-1">
+<a class="flex items-center gap-3 text-on-primary-container hover:text-white px-4 py-3 mx-2 hover:bg-primary/50 transition-colors duration-200" href="#">
+<span class="material-symbols-outlined">dashboard</span>
+<span class="text-label-md">Dashboard</span>
+</a>
+<a class="flex items-center gap-3 text-on-primary-container hover:text-white px-4 py-3 mx-2 hover:bg-primary/50 transition-colors duration-200" href="#">
+<span class="material-symbols-outlined">local_shipping</span>
+<span class="text-label-md">Shipments</span>
+</a>
+<a class="flex items-center gap-3 text-on-primary-container hover:text-white px-4 py-3 mx-2 hover:bg-primary/50 transition-colors duration-200" href="#">
+<span class="material-symbols-outlined">garage</span>
+<span class="text-label-md">Fleet</span>
+</a>
+<a class="flex items-center gap-3 text-on-primary-container hover:text-white px-4 py-3 mx-2 hover:bg-primary/50 transition-colors duration-200" href="#">
+<span class="material-symbols-outlined">person_pin_circle</span>
+<span class="text-label-md">Drivers</span>
+</a>
+<!-- ACTIVE TAB: Finances -->
+<a class="flex items-center gap-3 bg-secondary-container text-on-secondary-container rounded-xl px-4 py-3 mx-2 scale-95 transition-transform duration-150" href="#">
+<span class="material-symbols-outlined">payments</span>
+<span class="text-label-md font-bold">Finances</span>
+</a>
+<a class="flex items-center gap-3 text-on-primary-container hover:text-white px-4 py-3 mx-2 hover:bg-primary/50 transition-colors duration-200" href="#">
+<span class="material-symbols-outlined">settings</span>
+<span class="text-label-md">Settings</span>
+</a>
+</nav>
+<div class="px-4 mt-auto">
+<button class="w-full bg-error text-on-error py-4 rounded-xl flex items-center justify-center gap-2 font-bold mb-6">
+<span class="material-symbols-outlined">emergency</span>
+                Emergency SOS
+            </button>
+<div class="flex flex-col gap-1">
+<a class="flex items-center gap-3 text-on-primary-container px-4 py-3 hover:text-white" href="#">
+<span class="material-symbols-outlined">contact_support</span>
+<span class="text-label-md">Support</span>
+</a>
+<a class="flex items-center gap-3 text-on-primary-container px-4 py-3 hover:text-white" href="#">
+<span class="material-symbols-outlined">logout</span>
+<span class="text-label-md">Logout</span>
+</a>
+</div>
+</div>
+</aside>
+<!-- TopNavBar (Authority JSON) -->
+<header class="fixed top-0 right-0 left-0 lg:left-64 z-40 bg-surface flex justify-between items-center px-6 py-4 bg-surface-container-low">
+<div class="flex items-center gap-4">
+<span class="lg:hidden material-symbols-outlined text-primary cursor-pointer">menu</span>
+<h2 class="text-xl font-headline font-black text-primary uppercase tracking-tight">JLF Logistics Admin</h2>
+</div>
+<div class="flex items-center gap-6">
+<div class="hidden md:flex items-center bg-surface-container-high px-4 py-2 rounded-full w-64">
+<span class="material-symbols-outlined text-on-surface-variant text-sm mr-2">search</span>
+<input class="bg-transparent border-none focus:ring-0 text-sm w-full font-body" placeholder="Search parameters..." type="text"/>
+</div>
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-on-surface-variant cursor-pointer hover:text-secondary">notifications</span>
+<span class="material-symbols-outlined text-on-surface-variant cursor-pointer hover:text-secondary">help_outline</span>
+<div class="w-10 h-10 rounded-full bg-primary-fixed overflow-hidden ring-2 ring-primary/10">
+<img alt="Admin User" data-alt="A professional headshot of a senior logistics administrator with a warm yet focused expression, set against a clean, modern office environment. The lighting is bright and high-key, reflecting a light-mode UI aesthetic. The composition uses high-end photography standards with a shallow depth of field to emphasize the person's expertise." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDJ5S7C-5mLdjAUncZ1sWm2ejKoGW9JPCcyVTxwFMPFPmUBtXU0g07_ZA77fAN7yipfvc4yyIMWjtx5rKUGgbeB3FvwM1Xy2sJpm4lQpqidVy6Ly9fuN8oCORxHWZ1kY5ht_EufZMonRR00HA8vX4vDCDPQNNWNDHvgQiY8f9xLsXlxddXInha1fIjpE4ZnqCjBCkZzKgNq252ZI96mA0Syxa8QkP4edUrxjQ8gAmdgpfcEGaDKo9I06NCCWDDkH2rL7Y0pOqIGiR93"/>
+</div>
+</div>
+</div>
+</header>
+<!-- Main Content Canvas -->
+<main class="lg:ml-64 pt-24 pb-12 px-6 lg:px-10">
+<!-- Header & Action Row -->
+<div class="flex flex-col md:flex-row md:items-end justify-between mb-10 gap-6">
+<div>
+<nav class="flex items-center gap-2 text-label-md text-on-surface-variant mb-2">
+<span>Finances</span>
+<span class="material-symbols-outlined text-sm">chevron_right</span>
+<span class="text-primary font-bold">Configuration</span>
+</nav>
+<h1 class="text-4xl lg:text-5xl font-headline font-extrabold text-primary tracking-tight">Global Pricing Configuration</h1>
+<p class="text-body-lg text-on-surface-variant mt-2 max-w-2xl">Manage real-time logistics rates, platform incentives, and policy-driven fees for the Osun state ecosystem.</p>
+</div>
+<button class="bg-secondary-container text-on-secondary-container px-8 py-4 rounded-xl font-bold flex items-center gap-3 shadow-lg hover:scale-[1.02] transition-transform">
+<span class="material-symbols-outlined">save</span>
+                Save Configurations
+            </button>
+</div>
+<!-- Bento Grid Layout -->
+<div class="grid grid-cols-12 gap-6">
+<!-- Rate Table: Vehicle Types -->
+<div class="col-span-12 lg:col-span-8 space-y-6">
+<div class="bg-surface-container-lowest p-8 rounded-xl shadow-[12px_0_24px_rgba(26,60,107,0.08)]">
+<div class="flex items-center justify-between mb-8">
+<h3 class="text-headline-md font-headline font-bold text-primary">Vehicle Rate Tables</h3>
+<div class="flex gap-2">
+<span class="bg-surface-container-high px-4 py-1 rounded-full text-label-md font-bold text-primary">Live Version 4.2</span>
+</div>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+<!-- Vehicle Card: Motorbike -->
+<div class="group bg-surface-container-low p-6 rounded-xl hover:bg-primary-container hover:text-on-primary transition-all duration-300">
+<div class="flex justify-between items-start mb-4">
+<div class="p-3 bg-secondary-container text-on-secondary-container rounded-lg">
+<span class="material-symbols-outlined">pedal_bike</span>
+</div>
+<div class="text-right">
+<span class="text-label-md opacity-70 block">Base Fare</span>
+<span class="text-headline-sm font-headline font-bold">₦450.00</span>
+</div>
+</div>
+<h4 class="text-title-lg font-bold mb-4">Motorbike Express</h4>
+<div class="space-y-3">
+<div class="flex justify-between text-body-lg border-b border-outline-variant/10 pb-2">
+<span>Per KM Fee</span>
+<span class="font-bold">₦85.00</span>
+</div>
+<div class="flex justify-between text-body-lg">
+<span>Waiting (per min)</span>
+<span class="font-bold">₦15.00</span>
+</div>
+</div>
+</div>
+<!-- Vehicle Card: Mini Van -->
+<div class="group bg-surface-container-low p-6 rounded-xl hover:bg-primary-container hover:text-on-primary transition-all duration-300">
+<div class="flex justify-between items-start mb-4">
+<div class="p-3 bg-secondary-container text-on-secondary-container rounded-lg">
+<span class="material-symbols-outlined">airport_shuttle</span>
+</div>
+<div class="text-right">
+<span class="text-label-md opacity-70 block">Base Fare</span>
+<span class="text-headline-sm font-headline font-bold">₦1,200.00</span>
+</div>
+</div>
+<h4 class="text-title-lg font-bold mb-4">Mini Van Delivery</h4>
+<div class="space-y-3">
+<div class="flex justify-between text-body-lg border-b border-outline-variant/10 pb-2">
+<span>Per KM Fee</span>
+<span class="font-bold">₦150.00</span>
+</div>
+<div class="flex justify-between text-body-lg">
+<span>Waiting (per min)</span>
+<span class="font-bold">₦40.00</span>
+</div>
+</div>
+</div>
+<!-- Vehicle Card: Heavy Truck -->
+<div class="group bg-surface-container-low p-6 rounded-xl hover:bg-primary-container hover:text-on-primary transition-all duration-300">
+<div class="flex justify-between items-start mb-4">
+<div class="p-3 bg-secondary-container text-on-secondary-container rounded-lg">
+<span class="material-symbols-outlined">local_shipping</span>
+</div>
+<div class="text-right">
+<span class="text-label-md opacity-70 block">Base Fare</span>
+<span class="text-headline-sm font-headline font-bold">₦8,500.00</span>
+</div>
+</div>
+<h4 class="text-title-lg font-bold mb-4">Heavy Duty Truck</h4>
+<div class="space-y-3">
+<div class="flex justify-between text-body-lg border-b border-outline-variant/10 pb-2">
+<span>Per KM Fee</span>
+<span class="font-bold">₦450.00</span>
+</div>
+<div class="flex justify-between text-body-lg">
+<span>Waiting (per min)</span>
+<span class="font-bold">₦120.00</span>
+</div>
+</div>
+</div>
+<!-- Vehicle Card: Trailer -->
+<div class="group bg-surface-container-low p-6 rounded-xl hover:bg-primary-container hover:text-on-primary transition-all duration-300">
+<div class="flex justify-between items-start mb-4">
+<div class="p-3 bg-secondary-container text-on-secondary-container rounded-lg">
+<span class="material-symbols-outlined">rv_hookup</span>
+</div>
+<div class="text-right">
+<span class="text-label-md opacity-70 block">Base Fare</span>
+<span class="text-headline-sm font-headline font-bold">₦15,000.00</span>
+</div>
+</div>
+<h4 class="text-title-lg font-bold mb-4">Articulated Trailer</h4>
+<div class="space-y-3">
+<div class="flex justify-between text-body-lg border-b border-outline-variant/10 pb-2">
+<span>Per KM Fee</span>
+<span class="font-bold">₦650.00</span>
+</div>
+<div class="flex justify-between text-body-lg">
+<span>Waiting (per min)</span>
+<span class="font-bold">₦250.00</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Cancellation & Peak Rules -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div class="bg-surface-container-lowest p-8 rounded-xl shadow-lg border-l-4 border-error">
+<div class="flex items-center gap-3 mb-6">
+<span class="material-symbols-outlined text-error">cancel_presentation</span>
+<h3 class="text-title-lg font-headline font-bold text-primary">Cancellation Rules</h3>
+</div>
+<div class="space-y-4">
+<div class="flex items-center justify-between p-4 bg-surface-container-low rounded-lg">
+<span class="text-body-lg">Pre-Dispatch Window</span>
+<span class="text-title-md font-bold">5 Mins</span>
+</div>
+<div class="flex items-center justify-between p-4 bg-surface-container-low rounded-lg">
+<span class="text-body-lg">Post-Dispatch Fee</span>
+<span class="text-title-md font-bold text-error">₦250.00</span>
+</div>
+<div class="flex items-center justify-between p-4 bg-surface-container-low rounded-lg">
+<span class="text-body-lg">No-Show Penalty</span>
+<span class="text-title-md font-bold text-error">50% Base</span>
+</div>
+</div>
+</div>
+<div class="bg-primary-container text-on-primary p-8 rounded-xl shadow-lg relative overflow-hidden">
+<div class="relative z-10">
+<div class="flex items-center gap-3 mb-6">
+<span class="material-symbols-outlined text-secondary-container">trending_up</span>
+<h3 class="text-title-lg font-headline font-bold">Peak Hour Multipliers</h3>
+</div>
+<div class="space-y-4">
+<div class="flex items-center justify-between p-3 border-b border-on-primary/10">
+<span class="text-label-md">Morning Rush (07-09)</span>
+<span class="font-bold text-secondary-container">1.4x</span>
+</div>
+<div class="flex items-center justify-between p-3 border-b border-on-primary/10">
+<span class="text-label-md">Night Shift (22-04)</span>
+<span class="font-bold text-secondary-container">1.8x</span>
+</div>
+<div class="flex items-center justify-between p-3">
+<span class="text-label-md">Rain Surge Trigger</span>
+<span class="font-bold text-secondary-container">2.0x</span>
+</div>
+</div>
+</div>
+<div class="absolute -right-10 -bottom-10 opacity-10 scale-150">
+<span class="material-symbols-outlined text-[120px]">bolt</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Configuration: Platform Commission -->
+<div class="col-span-12 lg:col-span-4 space-y-6">
+<div class="bg-surface-container-lowest p-8 rounded-xl shadow-[12px_0_24px_rgba(26,60,107,0.08)]">
+<h3 class="text-headline-sm font-headline font-bold text-primary mb-6">Platform Commission</h3>
+<div class="mb-8">
+<label class="text-label-md font-bold text-on-surface-variant block mb-4">Standard Fleet Commission (%)</label>
+<div class="relative h-12 bg-surface-container-high rounded-full flex items-center px-4">
+<div class="absolute left-0 h-full bg-secondary-container rounded-full w-[15%] flex items-center justify-end pr-4">
+<span class="text-on-secondary-container font-black">15%</span>
+</div>
+</div>
+<p class="text-label-md mt-2 text-on-surface-variant italic">Applied to all independent drivers by default.</p>
+</div>
+<div class="space-y-6">
+<div class="p-6 bg-surface-container-low rounded-xl">
+<div class="flex items-center justify-between mb-4">
+<span class="font-bold text-primary">Priority Partners</span>
+<span class="bg-tertiary-fixed text-on-tertiary-fixed px-2 py-1 rounded text-xs font-bold">12.5%</span>
+</div>
+<div class="w-full bg-surface-container-high h-2 rounded-full overflow-hidden">
+<div class="bg-primary h-full w-[12.5%]"></div>
+</div>
+</div>
+<div class="p-6 bg-surface-container-low rounded-xl">
+<div class="flex items-center justify-between mb-4">
+<span class="font-bold text-primary">Eco-Friendly Fleet</span>
+<span class="bg-tertiary-fixed text-on-tertiary-fixed px-2 py-1 rounded text-xs font-bold">10%</span>
+</div>
+<div class="w-full bg-surface-container-high h-2 rounded-full overflow-hidden">
+<div class="bg-primary h-full w-[10%]"></div>
+</div>
+</div>
+</div>
+<div class="mt-10 p-6 bg-primary-container/5 rounded-xl border-t-4 border-secondary-container">
+<h4 class="text-title-md font-bold text-primary mb-2">Service Levies</h4>
+<ul class="space-y-3">
+<li class="flex justify-between text-body-lg">
+<span>Insurance Levy</span>
+<span class="font-bold">₦120.00</span>
+</li>
+<li class="flex justify-between text-body-lg">
+<span>Tech Infrastructure Fee</span>
+<span class="font-bold">₦50.00</span>
+</li>
+</ul>
+</div>
+</div>
+<!-- Visual Anchor -->
+<div class="rounded-xl overflow-hidden h-64 relative shadow-xl">
+<img alt="Logistics Flow" class="w-full h-full object-cover" data-alt="A dynamic wide shot of the Osogbo cityscape at dusk with streaking vehicle lights symbolizing motion and logistics flow. The image features modern architectural elements against a rich navy sky, mirroring the primary color palette of the UI. The lighting is sophisticated, with warm orange glows from street lamps providing high-contrast accents similar to the system's secondary container color." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBM9g7zbX0X5f322IuBHvj8Str7uiAeUIFnq2iTTK4vt9HyarnP4Z0Uvldfcmrh3w2e7Y6HmIgbKcH_eQP1IYnrugK31XmmKkfAOI43Azxs6o5Sgug-eoMv62a1hAPRyrFFbTm1HBdxsagkjgrHdh3TvObUF0YEDkOIpv9SPt5vBU2sA3gH-MYSKe7Tn1OIbIFm3H6fBGB5cv6Fu7KjYQI-AVWMxXOi675VwkWB4YtWJG-zA6079swR9bKwIFFXbPJakCRCxocnKNdv"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary-container to-transparent flex items-end p-6">
+<div>
+<p class="text-white font-headline font-bold text-xl leading-tight">Optimizing Osun's Delivery Backbone</p>
+<p class="text-on-primary-container text-sm">Real-time pricing adjustments based on urban kinetic data.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- 'Old vs New' Diff Modal Overlay -->
+<div class="fixed inset-0 bg-primary-container/60 backdrop-blur-md z-[60] flex items-center justify-center p-6">
+<div class="bg-surface-container-lowest w-full max-w-4xl rounded-2xl shadow-2xl overflow-hidden flex flex-col max-h-[921px]">
+<!-- Modal Header -->
+<div class="bg-primary-container text-on-primary p-8 flex justify-between items-center">
+<div>
+<h2 class="text-3xl font-headline font-extrabold tracking-tight">Review Pricing Changes</h2>
+<p class="text-on-primary-container">Proposed Update: Version 4.3 (Staging)</p>
+</div>
+<button class="w-12 h-12 flex items-center justify-center rounded-full bg-white/10 hover:bg-white/20 transition-colors">
+<span class="material-symbols-outlined">close</span>
+</button>
+</div>
+<!-- Modal Content (Diff View) -->
+<div class="flex-1 overflow-y-auto no-scrollbar p-8">
+<div class="grid grid-cols-2 gap-8">
+<!-- Current State -->
+<div>
+<h3 class="text-label-md font-bold text-on-surface-variant uppercase tracking-widest mb-6">Current Configuration</h3>
+<div class="space-y-4">
+<div class="p-5 bg-surface-container rounded-xl border-l-4 border-on-surface-variant/20">
+<p class="text-label-md text-on-surface-variant">Motorbike Base Fare</p>
+<p class="text-2xl font-headline font-bold text-on-surface-variant">₦450.00</p>
+</div>
+<div class="p-5 bg-surface-container rounded-xl border-l-4 border-on-surface-variant/20">
+<p class="text-label-md text-on-surface-variant">Fleet Commission</p>
+<p class="text-2xl font-headline font-bold text-on-surface-variant">15%</p>
+</div>
+<div class="p-5 bg-surface-container rounded-xl border-l-4 border-on-surface-variant/20">
+<p class="text-label-md text-on-surface-variant">Rain Surge Multiplier</p>
+<p class="text-2xl font-headline font-bold text-on-surface-variant">2.0x</p>
+</div>
+</div>
+</div>
+<!-- Proposed State -->
+<div>
+<h3 class="text-label-md font-bold text-secondary uppercase tracking-widest mb-6">New Configuration</h3>
+<div class="space-y-4">
+<div class="p-5 bg-secondary-container/10 rounded-xl border-l-4 border-secondary-container">
+<p class="text-label-md text-secondary">Motorbike Base Fare</p>
+<div class="flex items-center gap-3">
+<p class="text-2xl font-headline font-bold text-primary">₦550.00</p>
+<span class="text-xs bg-green-100 text-green-800 px-2 py-0.5 rounded-full font-bold">+22%</span>
+</div>
+</div>
+<div class="p-5 bg-secondary-container/10 rounded-xl border-l-4 border-secondary-container">
+<p class="text-label-md text-secondary">Fleet Commission</p>
+<div class="flex items-center gap-3">
+<p class="text-2xl font-headline font-bold text-primary">12.5%</p>
+<span class="text-xs bg-green-100 text-green-800 px-2 py-0.5 rounded-full font-bold">-16%</span>
+</div>
+</div>
+<div class="p-5 bg-secondary-container/10 rounded-xl border-l-4 border-secondary-container">
+<p class="text-label-md text-secondary">Rain Surge Multiplier</p>
+<div class="flex items-center gap-3">
+<p class="text-2xl font-headline font-bold text-primary">2.2x</p>
+<span class="text-xs bg-green-100 text-green-800 px-2 py-0.5 rounded-full font-bold">+10%</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="mt-10 p-6 bg-surface-container-high rounded-xl">
+<h4 class="text-title-md font-bold text-primary mb-3">Reason for Change</h4>
+<p class="text-body-lg text-on-surface-variant leading-relaxed">Adjusting base fares to counteract recent fuel inflation in the Osogbo region while decreasing platform commission to maintain driver retention rates during the transition.</p>
+</div>
+</div>
+<!-- Modal Footer -->
+<div class="p-8 bg-surface-container-low flex justify-end gap-4">
+<button class="px-8 py-4 rounded-xl text-primary font-bold hover:bg-surface-container transition-colors">Discard Draft</button>
+<button class="bg-secondary-container text-on-secondary-container px-10 py-4 rounded-xl font-black shadow-lg hover:scale-[1.05] transition-all">Confirm &amp; Publish Live</button>
+</div>
+</div>
+</div>
+<!-- BottomNavBar (Hidden for MacBook Pro Web Frame as per Shell Rules) -->
+<nav class="fixed bottom-0 left-0 w-full hidden lg:hidden flex justify-around items-center px-4 py-3 bg-primary-container/90 backdrop-blur-xl z-50 rounded-t-xl shadow-2xl">
+<a class="flex flex-col items-center justify-center text-on-primary-container p-2" href="#">
+<span class="material-symbols-outlined">home</span>
+<span class="text-label-md font-label">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-primary-container p-2" href="#">
+<span class="material-symbols-outlined">package_2</span>
+<span class="text-label-md font-label">Orders</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-secondary-container text-on-secondary-container rounded-xl p-2 scale-90 transition-all" href="#">
+<span class="material-symbols-outlined">payments</span>
+<span class="text-label-md font-label">Finances</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-primary-container p-2" href="#">
+<span class="material-symbols-outlined">menu</span>
+<span class="text-label-md font-label">Menu</span>
+</a>
+</nav>
+</body></html>

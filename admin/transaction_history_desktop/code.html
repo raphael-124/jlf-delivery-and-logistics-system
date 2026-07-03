@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Transaction History | JLF Logistics Admin</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&amp;family=Work+Sans:wght@300;400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-dim": "#d9dadb",
+                        "secondary-container": "#fc820c",
+                        "inverse-on-surface": "#f0f1f2",
+                        "tertiary-fixed": "#a3f69c",
+                        "surface-container": "#edeeef",
+                        "on-primary-container": "#89a7dd",
+                        "surface-container-low": "#f3f4f5",
+                        "inverse-surface": "#2e3132",
+                        "on-primary-fixed-variant": "#274776",
+                        "on-secondary-fixed-variant": "#723600",
+                        "background": "#f8f9fa",
+                        "surface-tint": "#405f90",
+                        "on-tertiary-fixed": "#002204",
+                        "primary": "#002651",
+                        "on-primary": "#ffffff",
+                        "surface-container-lowest": "#ffffff",
+                        "on-primary-fixed": "#001b3d",
+                        "surface-container-high": "#e7e8e9",
+                        "primary-container": "#1a3c6b",
+                        "on-tertiary-fixed-variant": "#005312",
+                        "on-surface": "#191c1d",
+                        "tertiary-container": "#00470e",
+                        "secondary": "#964900",
+                        "on-tertiary-container": "#69b966",
+                        "on-surface-variant": "#43474f",
+                        "on-error": "#ffffff",
+                        "surface": "#f8f9fa",
+                        "inverse-primary": "#a9c7ff",
+                        "error-container": "#ffdad6",
+                        "on-tertiary": "#ffffff",
+                        "surface-bright": "#f8f9fa",
+                        "secondary-fixed-dim": "#ffb786",
+                        "on-secondary": "#ffffff",
+                        "surface-variant": "#e1e3e4",
+                        "surface-container-highest": "#e1e3e4",
+                        "tertiary": "#002e06",
+                        "primary-fixed": "#d6e3ff",
+                        "on-error-container": "#93000a",
+                        "error": "#ba1a1a",
+                        "tertiary-fixed-dim": "#88d982",
+                        "primary-fixed-dim": "#a9c7ff",
+                        "outline-variant": "#c4c6d0",
+                        "on-secondary-container": "#5e2c00",
+                        "outline": "#747780",
+                        "on-background": "#191c1d",
+                        "secondary-fixed": "#ffdcc6",
+                        "on-secondary-fixed": "#311300"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Plus Jakarta Sans"],
+                        "display": ["Plus Jakarta Sans"],
+                        "body": ["Work Sans"],
+                        "label": ["Work Sans"]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body { font-family: 'Work Sans', sans-serif; }
+        h1, h2, h3 { font-family: 'Plus Jakarta Sans', sans-serif; }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-panel {
+            background: rgba(26, 60, 107, 0.9);
+            backdrop-filter: blur(20px);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background min-h-screen">
+<!-- SideNavBar Shell -->
+<aside class="fixed left-0 top-0 h-screen w-64 hidden lg:flex flex-col bg-primary-container shadow-[12px_0_24px_rgba(26,60,107,0.08)] py-6 z-50">
+<div class="px-6 mb-10">
+<h1 class="text-2xl font-headline font-bold text-on-primary">JLF Delivery</h1>
+<p class="text-on-primary-container text-label-md">Osogbo Logistics Hub</p>
+</div>
+<nav class="flex-1 space-y-1">
+<a class="flex items-center gap-3 text-on-primary-container hover:text-white px-4 py-3 mx-2 transition-colors duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="dashboard">dashboard</span>
+<span class="font-medium">Dashboard</span>
+</a>
+<a class="flex items-center gap-3 text-on-primary-container hover:text-white px-4 py-3 mx-2 transition-colors duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="local_shipping">local_shipping</span>
+<span class="font-medium">Shipments</span>
+</a>
+<a class="flex items-center gap-3 text-on-primary-container hover:text-white px-4 py-3 mx-2 transition-colors duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="garage">garage</span>
+<span class="font-medium">Fleet</span>
+</a>
+<a class="flex items-center gap-3 text-on-primary-container hover:text-white px-4 py-3 mx-2 transition-colors duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="person_pin_circle">person_pin_circle</span>
+<span class="font-medium">Drivers</span>
+</a>
+<!-- Active State: Finances maps to Transaction History -->
+<a class="flex items-center gap-3 bg-secondary-container text-on-secondary-container rounded-xl px-4 py-3 mx-2 scale-95 transition-transform duration-150" href="#">
+<span class="material-symbols-outlined" data-icon="payments" style="font-variation-settings: 'FILL' 1;">payments</span>
+<span class="font-bold">Finances</span>
+</a>
+<a class="flex items-center gap-3 text-on-primary-container hover:text-white px-4 py-3 mx-2 transition-colors duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="settings">settings</span>
+<span class="font-medium">Settings</span>
+</a>
+</nav>
+<div class="mt-auto px-4 space-y-1 border-t border-white/10 pt-4">
+<button class="w-full bg-secondary-container text-on-secondary-container py-3 rounded-xl font-bold flex items-center justify-center gap-2 mb-4">
+<span class="material-symbols-outlined text-sm" data-icon="emergency">emergency</span>
+                Emergency SOS
+            </button>
+<a class="flex items-center gap-3 text-on-primary-container hover:text-white px-4 py-2" href="#">
+<span class="material-symbols-outlined" data-icon="contact_support">contact_support</span>
+<span>Support</span>
+</a>
+<a class="flex items-center gap-3 text-on-primary-container hover:text-white px-4 py-2" href="#">
+<span class="material-symbols-outlined" data-icon="logout">logout</span>
+<span>Logout</span>
+</a>
+</div>
+</aside>
+<!-- TopNavBar Shell -->
+<header class="fixed top-0 right-0 left-0 lg:left-64 z-40 bg-surface px-6 py-4 flex justify-between items-center bg-surface-container-low">
+<div class="flex items-center gap-4">
+<h2 class="text-xl font-headline font-black text-primary">JLF Logistics Admin</h2>
+<div class="hidden md:flex items-center bg-surface-container-high px-4 py-2 rounded-full w-96">
+<span class="material-symbols-outlined text-outline" data-icon="search">search</span>
+<input class="bg-transparent border-none focus:ring-0 text-sm w-full ml-2" placeholder="Search transactions, IDs, or drivers..." type="text"/>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<button class="p-2 text-on-surface-variant hover:text-secondary transition-colors">
+<span class="material-symbols-outlined" data-icon="notifications">notifications</span>
+</button>
+<button class="p-2 text-on-surface-variant hover:text-secondary transition-colors">
+<span class="material-symbols-outlined" data-icon="help_outline">help_outline</span>
+</button>
+<div class="w-10 h-10 rounded-full bg-primary-container flex items-center justify-center overflow-hidden">
+<img alt="Administrator Profile Image" class="w-full h-full object-cover" data-alt="A professional portrait of a West African male administrator in a modern office setting. He is wearing a sharp navy blue blazer and looking confidently at the camera. The background is a brightly lit, high-end corporate environment with glass partitions and soft bokeh highlights, reflecting a premium and authoritative professional atmosphere." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAKPXa6mZKqg7-3sHRjHWeGBFxB8bMxx0u1YTPN53rOeg7THhetbqJ86l2iyJGQ24eI-4kTvNrnkMe4UaOGFsb1DMhQ-SKnky4kqPnuvkhv0WIr36d52zaOM0B3EHwFbxXUJ74V-TRVqLVTTpDvEUh5PQK3D2FfbUAvZs38r5mtZCP_y4xunu9dToIS2ZfLxbGxTD2dm5kchwA2njBQ2aomCMc1Bym1BcxuIHV168eNGJFnaQknZXnMfIHG9guJoduwfF3UXxvGzSHg"/>
+</div>
+</div>
+</header>
+<!-- Main Content Canvas -->
+<main class="pt-24 pb-20 lg:pl-64 lg:pb-8 px-6 min-h-screen">
+<div class="max-w-7xl mx-auto">
+<!-- Page Header & Exports -->
+<div class="flex flex-col md:flex-row justify-between items-start md:items-center mb-8 gap-4">
+<div>
+<h3 class="text-3xl font-headline font-extrabold text-primary tracking-tight">Finances &amp; Settlements</h3>
+<p class="text-on-surface-variant body-lg">Detailed breakdown of logistics revenue and driver payouts.</p>
+</div>
+<div class="flex gap-3">
+<button class="flex items-center gap-2 bg-surface-container-lowest text-primary px-6 py-3 rounded-xl border border-outline-variant/20 font-semibold hover:bg-surface-container transition-colors">
+<span class="material-symbols-outlined" data-icon="picture_as_pdf">picture_as_pdf</span>
+                        PDF Export
+                    </button>
+<button class="flex items-center gap-2 bg-secondary-container text-on-secondary-container px-6 py-3 rounded-xl font-bold shadow-[0_12px_24px_rgba(252,130,12,0.15)] hover:opacity-90 transition-all">
+<span class="material-symbols-outlined" data-icon="download">download</span>
+                        Export Excel
+                    </button>
+</div>
+</div>
+<!-- Bento Summary Grid -->
+<div class="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-4 gap-6 mb-8">
+<!-- Total Volume -->
+<div class="md:col-span-2 bg-primary-container text-white p-8 rounded-3xl relative overflow-hidden flex flex-col justify-between shadow-[12px_0_24px_rgba(26,60,107,0.08)]">
+<div class="relative z-10">
+<p class="text-on-primary-container font-medium mb-1">Total Transaction Volume</p>
+<h4 class="text-5xl font-display font-black">₦12,450,200.00</h4>
+<div class="flex items-center gap-2 mt-4 text-tertiary-fixed font-semibold">
+<span class="material-symbols-outlined" data-icon="trending_up">trending_up</span>
+<span>+14.2% vs last month</span>
+</div>
+</div>
+<div class="absolute -right-10 -bottom-10 w-48 h-48 bg-white/5 rounded-full blur-3xl"></div>
+</div>
+<!-- Total Commission -->
+<div class="bg-surface-container-lowest p-6 rounded-3xl border border-outline-variant/10 shadow-sm flex flex-col justify-between">
+<div>
+<div class="w-12 h-12 bg-secondary/10 text-secondary rounded-2xl flex items-center justify-center mb-4">
+<span class="material-symbols-outlined" data-icon="account_balance_wallet" style="font-variation-settings: 'FILL' 1;">account_balance_wallet</span>
+</div>
+<p class="text-on-surface-variant label-md">Platform Commission</p>
+<h4 class="text-2xl font-headline font-bold text-primary">₦1,867,530.00</h4>
+</div>
+<p class="text-sm text-outline mt-2">15% fixed rate applied</p>
+</div>
+<!-- Driver Payouts -->
+<div class="bg-surface-container-lowest p-6 rounded-3xl border border-outline-variant/10 shadow-sm flex flex-col justify-between">
+<div>
+<div class="w-12 h-12 bg-primary/10 text-primary rounded-2xl flex items-center justify-center mb-4">
+<span class="material-symbols-outlined" data-icon="payments" style="font-variation-settings: 'FILL' 1;">payments</span>
+</div>
+<p class="text-on-surface-variant label-md">Driver Net Payout</p>
+<h4 class="text-2xl font-headline font-bold text-primary">₦10,582,670.00</h4>
+</div>
+<p class="text-sm text-outline mt-2">Paid to 142 drivers</p>
+</div>
+</div>
+<!-- Transaction Table Section -->
+<div class="bg-surface-container-lowest rounded-[2rem] overflow-hidden shadow-[12px_24px_48px_rgba(26,60,107,0.04)]">
+<div class="px-8 py-6 flex justify-between items-center border-b border-surface-container">
+<h5 class="text-lg font-headline font-bold text-primary">Recent Transactions</h5>
+<div class="flex items-center gap-4">
+<select class="bg-surface-container-high border-none rounded-xl text-sm font-medium text-primary px-4 py-2 focus:ring-2 focus:ring-primary/20">
+<option>All Routes</option>
+<option>Osogbo - Lagos</option>
+<option>Osogbo - Ibadan</option>
+</select>
+<button class="p-2 text-primary hover:bg-surface-container rounded-lg transition-colors">
+<span class="material-symbols-outlined" data-icon="filter_list">filter_list</span>
+</button>
+</div>
+</div>
+<div class="overflow-x-auto">
+<table class="w-full border-collapse">
+<thead>
+<tr class="bg-surface-container-low text-left">
+<th class="px-8 py-5 text-label-md font-bold text-outline uppercase tracking-wider">Transaction ID</th>
+<th class="px-6 py-5 text-label-md font-bold text-outline uppercase tracking-wider">Driver</th>
+<th class="px-6 py-5 text-label-md font-bold text-outline uppercase tracking-wider">Gross Amount</th>
+<th class="px-6 py-5 text-label-md font-bold text-outline uppercase tracking-wider">Commission (15%)</th>
+<th class="px-6 py-5 text-label-md font-bold text-outline uppercase tracking-wider">Driver Net</th>
+<th class="px-8 py-5 text-label-md font-bold text-outline uppercase tracking-wider">Status</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-surface-container-high">
+<!-- Table Row 1 -->
+<tr class="hover:bg-surface-container-low/50 transition-colors">
+<td class="px-8 py-5">
+<div class="font-bold text-primary">#TRX-88219</div>
+<div class="text-xs text-outline">Oct 24, 2023 • 14:20</div>
+</td>
+<td class="px-6 py-5">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded-full bg-surface-container-high overflow-hidden">
+<img alt="Driver Avatar" class="w-full h-full object-cover" data-alt="A close-up portrait of a cheerful African man wearing a yellow delivery uniform. He has a warm smile and is positioned against a vibrant, sunlit outdoor background in Nigeria. The image is captured with professional lighting, emphasizing the premium and reliable nature of the service." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCETuTWwdli9cK11yTW5U0CiRpfgx5TYkD9NilaeoaAJgi7wQO1zASVjv-cxlwR7lTVECyp_QnLowCFTr7M9eI0o_JAPZizUahQ5xri1-ATryBnxpFB-GEyCMtAbjgdRU_fUDNaHXC8dKspI66zjze3-0DyJSpQ1F9q0ZLOQ3qKHUQTc3dLrXnxvTFLdT-YuqmNE-zOvwJEqiiCUplY2jb_H0jBT_IJw7_zc0MKGIRKRfP0XxPNcwIGgJoU_2l-awP4YWJlVt_DPmUQ"/>
+</div>
+<div class="text-sm font-semibold text-primary">Adebayo Samuel</div>
+</div>
+</td>
+<td class="px-6 py-5 font-bold text-primary">₦45,000</td>
+<td class="px-6 py-5 text-secondary font-medium">-₦6,750</td>
+<td class="px-6 py-5 text-tertiary font-bold">₦38,250</td>
+<td class="px-8 py-5">
+<span class="px-3 py-1 bg-tertiary-fixed text-on-tertiary-fixed rounded-full text-xs font-bold uppercase">Settled</span>
+</td>
+</tr>
+<!-- Table Row 2 -->
+<tr class="hover:bg-surface-container-low/50 transition-colors">
+<td class="px-8 py-5">
+<div class="font-bold text-primary">#TRX-88220</div>
+<div class="text-xs text-outline">Oct 24, 2023 • 15:45</div>
+</td>
+<td class="px-6 py-5">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded-full bg-surface-container-high overflow-hidden">
+<img alt="Driver Avatar" class="w-full h-full object-cover" data-alt="Portrait of a focused professional female delivery driver in Osogbo, wearing a branded logistics polo shirt. She is standing next to a modern white delivery van under the bright Nigerian afternoon sun. The lighting is warm and high-key, conveying a sense of efficiency and trustworthiness." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBUmEIL3GTchDH5oWYh_mPFZj_PbuFetSy66ReWwU8Gk5k9kUADUHCClaQ14-U9nLc__IurR7po4NGdaOUwsMeZlhH-Oof-rtsrc6SjBRBa-NAb0sBcuHQOppos0S-VTmwq2vvi6qAo0FThGqqkTPCGpmwo1itPwgY2na8hQPTH0jD7GUR3RtLjcUrT164ogrbx2vuyOHCUZDSP5nRCBNoTzs9CebacE7RSGZptXEGdvviWF2VsUyC-vWOg6Q0is-Me2HKraWVYisWk"/>
+</div>
+<div class="text-sm font-semibold text-primary">Oyinlola Bello</div>
+</div>
+</td>
+<td class="px-6 py-5 font-bold text-primary">₦120,500</td>
+<td class="px-6 py-5 text-secondary font-medium">-₦18,075</td>
+<td class="px-6 py-5 text-tertiary font-bold">₦102,425</td>
+<td class="px-8 py-5">
+<span class="px-3 py-1 bg-secondary-fixed text-on-secondary-fixed rounded-full text-xs font-bold uppercase">Pending</span>
+</td>
+</tr>
+<!-- Table Row 3 -->
+<tr class="hover:bg-surface-container-low/50 transition-colors">
+<td class="px-8 py-5">
+<div class="font-bold text-primary">#TRX-88221</div>
+<div class="text-xs text-outline">Oct 24, 2023 • 16:12</div>
+</td>
+<td class="px-6 py-5">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded-full bg-surface-container-high overflow-hidden">
+<img alt="Driver Avatar" class="w-full h-full object-cover" data-alt="A high-resolution headshot of an experienced delivery professional. He has a friendly expression and is wearing a crisp corporate uniform. The lighting is soft and directional, creating a clean, professional aesthetic that aligns with a high-end light-mode user interface." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAlnpHNa4UPNtuzzNj3zba5LyPE6bwQtVbYecIK7FZcTGkxaXBkAaZs_sB_zHmmPNhtZkqrQxT3bXeYwy5EaVeHGyvTlDOo8IKuA_tvFUc_8KGAJADwLv6zEdW2FzsjcFlgT8WGaHhG0Ql19EnOm_MZzdBx05GWKw4_6QsKgHNhH6w9fkiLWb5EN1jGepLL-Y-dR3s-J6Cbz3AgbSLUbFFYdLMlWTiIm8GjUDycio0bz6NMBkYx87psv83kjg_UEYbHEtqlO2zVyJCt"/>
+</div>
+<div class="text-sm font-semibold text-primary">Emeka Okafor</div>
+</div>
+</td>
+<td class="px-6 py-5 font-bold text-primary">₦22,300</td>
+<td class="px-6 py-5 text-secondary font-medium">-₦3,345</td>
+<td class="px-6 py-5 text-tertiary font-bold">₦18,955</td>
+<td class="px-8 py-5">
+<span class="px-3 py-1 bg-tertiary-fixed text-on-tertiary-fixed rounded-full text-xs font-bold uppercase">Settled</span>
+</td>
+</tr>
+<!-- Table Row 4 -->
+<tr class="hover:bg-surface-container-low/50 transition-colors">
+<td class="px-8 py-5">
+<div class="font-bold text-primary">#TRX-88222</div>
+<div class="text-xs text-outline">Oct 24, 2023 • 17:30</div>
+</td>
+<td class="px-6 py-5">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded-full bg-surface-container-high overflow-hidden">
+<img alt="Driver Avatar" class="w-full h-full object-cover" data-alt="A portrait of a male courier standing in front of a modern logistics warehouse in Osun state. He is holding a digital tablet and wearing a branded navy vest. The background shows organized logistics activity with soft natural lighting, conveying a narrative of modern African digital infrastructure." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCllgnKgYo8x3FHGhj7gQX3cPyPG9erc5dwCz0AKLd3mMWqZ4ahwOr4_MZbWX_wRdg4FjwoCa6KgOZRdZ7TLQP7rTSOH6Vk1EHGZrhqUY2eHrhW8fs_AuykRB0cwj1nO7nFCfSxIzmginKjl2KsZwOzhh-B3au-T8wsj7AFpDFU_XXB0vxt5bv6ha7F9nDtk7GxWZ0vGL2HdoQ5Rtqj4-XvBqgm8BID0fnG8NCaSMe49CZx7qWvJTyRiNJc7xRGsxEkqH7HVgqscbLk"/>
+</div>
+<div class="text-sm font-semibold text-primary">John Obinna</div>
+</div>
+</td>
+<td class="px-6 py-5 font-bold text-primary">₦8,900</td>
+<td class="px-6 py-5 text-secondary font-medium">-₦1,335</td>
+<td class="px-6 py-5 text-tertiary font-bold">₦7,565</td>
+<td class="px-8 py-5">
+<span class="px-3 py-1 bg-error-container text-on-error-container rounded-full text-xs font-bold uppercase">Disputed</span>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="px-8 py-6 bg-surface-container-low flex justify-between items-center">
+<p class="text-sm text-outline font-medium">Showing 1-10 of 1,240 transactions</p>
+<div class="flex gap-2">
+<button class="w-10 h-10 flex items-center justify-center rounded-xl bg-surface-container-lowest border border-outline-variant/20 text-primary hover:bg-primary hover:text-white transition-all">
+<span class="material-symbols-outlined" data-icon="chevron_left">chevron_left</span>
+</button>
+<button class="w-10 h-10 flex items-center justify-center rounded-xl bg-primary text-white font-bold">1</button>
+<button class="w-10 h-10 flex items-center justify-center rounded-xl bg-surface-container-lowest border border-outline-variant/20 text-primary hover:bg-primary hover:text-white transition-all">2</button>
+<button class="w-10 h-10 flex items-center justify-center rounded-xl bg-surface-container-lowest border border-outline-variant/20 text-primary hover:bg-primary hover:text-white transition-all">3</button>
+<button class="w-10 h-10 flex items-center justify-center rounded-xl bg-surface-container-lowest border border-outline-variant/20 text-primary hover:bg-primary hover:text-white transition-all">
+<span class="material-symbols-outlined" data-icon="chevron_right">chevron_right</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- BottomNavBar Shell (Mobile Only) -->
+<nav class="fixed bottom-0 left-0 w-full flex justify-around items-center px-4 py-3 bg-primary-container/90 backdrop-blur-xl lg:hidden z-50 rounded-t-xl shadow-2xl">
+<a class="flex flex-col items-center justify-center text-on-primary-container p-2" href="#">
+<span class="material-symbols-outlined" data-icon="home">home</span>
+<span class="text-label-md font-label">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-primary-container p-2" href="#">
+<span class="material-symbols-outlined" data-icon="package_2">package_2</span>
+<span class="text-label-md font-label">Orders</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-primary-container p-2" href="#">
+<span class="material-symbols-outlined" data-icon="map">map</span>
+<span class="text-label-md font-label">Map</span>
+</a>
+<!-- Active: Menu usually holds the core hub features on mobile -->
+<a class="flex flex-col items-center justify-center bg-secondary-container text-on-secondary-container rounded-xl p-2 scale-90 transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="menu" style="font-variation-settings: 'FILL' 1;">menu</span>
+<span class="text-label-md font-label">Menu</span>
+</a>
+</nav>
+</body></html>
