@@ -1,16 +1,37 @@
-# React + Vite
+# JLF Delivery and Logistics System
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Delivery and logistics platform UI for Osun State, Nigeria, built around the "Urban Kineticism" design system (`osun_kinetic/DESIGN.md`).
 
-Currently, two official plugins are available:
+The repository contains three independent React + Vite applications, one per user role:
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+| Portal | Location | Purpose |
+| ------ | -------- | ------- |
+| Admin | `admin/admin-portal` | Operations dashboard: orders, dispatch, fleet tracking, drivers/riders, financials, pricing zones, promos, roles and system settings |
+| Customer | `customer/customer-portal` | Customer app: sign up/login, OTP, home, search, order tracking |
+| Rider & Driver | `rider-and-driver/rider-and-driver-portal` | Rider/driver app: login, deliveries, status updates, chat, ratings, documents |
 
-## React Compiler
+The numbered folders (e.g. `customer/06_home_screen`, `admin/admin_login_desktop`) are exported design screens (`code.html` + `screen.png`) that the portals were built from.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Running a portal
 
-## Expanding the Oxlint configuration
+Each portal is its own app. From the portal directory:
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+```bash
+cd admin/admin-portal   # or customer/customer-portal, rider-and-driver/rider-and-driver-portal
+npm install
+npm run dev
+```
+
+Other scripts: `npm run build`, `npm run lint` (oxlint), `npm run preview`.
+
+## Tech Stack
+
+- **React 19** + **Vite**
+- **Tailwind CSS 4** (`@tailwindcss/vite`)
+- **Leaflet** for maps
+- **Oxlint** for linting
+
+## Notes
+
+- Authentication in the portals is a client-side demo only (there is no backend in this repository); the admin login uses hardcoded demo credentials.
+- The root `package.json` is a leftover workspace config; the portals each have their own dependencies.
