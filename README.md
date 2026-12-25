@@ -12,6 +12,19 @@ The repository contains three independent React + Vite applications, one per use
 
 The numbered folders (e.g. `customer/06_home_screen`, `admin/admin_login_desktop`) are exported design screens (`code.html` + `screen.png`) that the portals were built from.
 
+## Screenshots
+
+### Admin portal — Overview Dashboard
+![Admin overview dashboard](admin/overview_dashboard_desktop/screen.png)
+
+### Customer app — Home Screen
+![Customer home screen](customer/06_home_screen/screen.png)
+
+### Rider & Driver app — Home / Online
+![Rider home online screen](rider-and-driver/home_online/screen.png)
+
+More design screens are available inside `admin/`, `customer/`, and `rider-and-driver/` (each folder includes `screen.png` and `code.html`).
+
 ## Running a portal
 
 Each portal is its own app. From the portal directory:
