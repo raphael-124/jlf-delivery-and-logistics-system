@@ -35,3 +35,11 @@ Other scripts: `npm run build`, `npm run lint` (oxlint), `npm run preview`.
 
 - Authentication in the portals is a client-side demo only (there is no backend in this repository); the admin login uses hardcoded demo credentials.
 - The root `package.json` is a leftover workspace config; the portals each have their own dependencies.
+
+## Contributing
+
+Contributions are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md) for how to get started. Feel free to open an issue for bugs, ideas, or questions.
+
+## Support
+
+If you find this project useful, consider giving it a ⭐ on GitHub — it helps others discover it.
